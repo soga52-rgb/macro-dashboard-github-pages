@@ -1,0 +1,64 @@
+{
+  "generated_at": "2026-12-02T00:40:39+08:00",
+  "source": "Google Sheets Today Daily Source",
+  "mode": "today_daily_source",
+  "data_status": "complete",
+  "daily_summary": {
+    "date": "2026-11-30",
+    "headline": "通膨預期降溫與匯市分歧",
+    "executive_summary": "市場目前最重視油價走跌與就業數據前夕的通膨預期修正，推動美國10年期公債殖利率回落至4.92%。然而資產傳導出現分歧，美元指數受非農前防禦性配置支撐升至104.45並壓制金價，日圓與台幣等亞洲貨幣則受長端利率下滑與區域資金支撐逆勢偏強，形成局部修正因子。",
+    "market_signals": [
+      "美債殖利率降",
+      "原油價格下行",
+      "美元指數偏強"
+    ],
+    "macro_chain": "[原油走跌與通膨預期降溫] -> [美國10年期公債殖利率降至4.92%] -> [美元指數逆勢偏強至104.45] -> [亞洲貨幣因利率下滑局部偏強 / 黃金受強美元壓制走跌]",
+    "divergence": "今日核心主線為原油下跌帶動的綜合通膨預期降溫，推動美債利率下行；但分歧訊號在於匯市傳導不完整，強勢美元並未全面壓制亞洲貨幣，日圓與台幣因美債利率滑落而逆勢偏強，後續是否轉向整體亞幣貶值仍待觀察。",
+    "market_snapshot": "WTI｜82.51｜下行｜油價下行，可能緩和能源通膨壓力；若由需求疲弱造成，亦需視為成長降溫訊號。\nBrent｜88.03｜下行｜油價下行，可能緩和能源通膨壓力；若由需求疲弱造成，亦需視為成長降溫訊號。\nUS10Y｜4.92%｜下行｜長端利率與綜合通膨預期回落，反映能源成本修正與非農前防禦買盤。\nDXY｜104.45｜偏強｜反映關鍵數據公布前的美元流動性防守需求，匯率與利率傳導出現分歧。\nGold｜3653.20｜下行｜受強勢美元直接壓制，避險情緒未明顯擴散至貴金屬。\nUSDJPY｜159.54｜偏強｜日圓偏強，美債利率回落提供利差緩衝，但仍需觀察強美元壓迫。",
+    "news_evidence": [
+      "WTI與布蘭特原油雙雙下挫，減緩短期能源通膨預期，推動美債買盤回流。",
+      "美國10年期公債殖利率下滑至4.92%，反映市場在非農前夕重新評估利率維持高檔的空間。",
+      "美元指數維持在104.45高檔震盪，顯示在重磅數據發布前市場存在防禦性美元流動性需求。",
+      "亞洲貨幣日圓與台幣逆勢偏強，反映長端美債殖利率回落對區域匯市帶來的局部支撐效應。"
+    ],
+    "watchpoints": [
+      "即將公布的美國非農就業與薪資增長數據，若超預期強勁恐引發美債殖利率反彈。",
+      "美元指數能否有效突破104.5關卡，進一步對亞洲貨幣形成外溢貶值壓力。",
+      "WTI原油是否失守80美元心理關卡，擴大通膨降溫與全球需求放緩的敘事。"
+    ],
+    "visual_note": {
+      "title": "通膨預期修正下的殖利率回落與匯市分歧傳導",
+      "file_id": "1FhRs0BOCjASlKa3zq1r_FJxL17OlVuwa",
+      "url": "https://drive.google.com/file/d/1FhRs0BOCjASlKa3zq1r_FJxL17OlVuwa/view?usp=drivesdk",
+      "model": "gemini-3.1-flash-image"
+    },
+    "news_narrative": {
+      "title": "通膨預期降溫與跨資產分歧",
+      "support_level": "中",
+      "cards": [
+        {
+          "label": "驗證結果",
+          "text": "部分支持"
+        },
+        {
+          "label": "摘要",
+          "text": "市場聚焦原油走跌與即將公布的非農數據，綜合通膨預期下行推動美國10年期公債殖利率降至4.92%。然而交叉資產傳導出現分歧：美元指數受避險或部位調整支撐升至104.45，壓抑黃金回落；日圓、台幣等亞洲貨幣則受亞股大漲與美債利率走低帶動逆勢轉強，形成局部修正因子。"
+        },
+        {
+          "label": "支持新聞",
+          "text": "1. 新聞重點：EIA公布9月原油產出與需求雖增，但WTI與布蘭特原油實際雙雙下挫，市場焦點轉向即將公布的美國非農就業數據與科技財報效應。\n2. 市場影響：壓低綜合通膨預期並帶動公債買盤，促使美國10年期公債殖利率下行，但未能即時扭轉美元指數的多頭慣性，金價亦同步承壓。\n3. 驗證結論：資產走勢對通膨預期降溫呈部分支持，美債利率與油價走勢連貫，但美元走強及亞洲貨幣逆勢偏強顯示匯市傳導出現分歧。"
+        },
+        {
+          "label": "異常訊號",
+          "text": "1. 美債殖利率回落未能壓低美元指數，美元維持偏強震盪，反映市場在關鍵非農就業公布前偏向防禦性配置或受跨資產再平衡買盤支撐，視為利率傳導至匯率的分歧現象。\n2. 美元指數走強通常壓抑非美貨幣，但日圓、台幣與韓元同步走強，反映亞洲市場受股市反彈及美債殖利率下滑的跨國資金流入支撐，成為匯市的局部修正因子。\n3. 金價與公債殖利率同步下行呈現脫鉤，主因強勢美元壓制以美元計價的大宗商品，避險情緒未明顯向貴金屬擴散。"
+        },
+        {
+          "label": "觀察重點",
+          "text": "1. 即將公布的美國非農就業與薪資增長數據，若顯著降溫將確認降息預期，若超預期強勁恐引發殖利率報復性反彈。\n2. 美元指數能否突破104.5關鍵阻力，或在12月面臨季節性拉回壓力。\n3. WTI原油是否跌破80美元支撐，進一步擴大通膨降溫與全球需求放緩的敘事。\n4. 亞股反彈帶動的亞洲貨幣強勢能否持續，或隨強勢美元回流而重啟貶值壓力。"
+        }
+      ],
+      "news_links_json": "[\n  {\n    \"rank\": 1,\n    \"theme\": \"Rates｜Treasury Yields / 美債殖利率\",\n    \"source\": \"MarketWatch\",\n    \"title\": \"U.S. Treasury Yields Rise as Risk Sentiment Improves, Oil Gains - MarketWatch\",\n    \"url\": \"https://news.google.com/rss/articles/CBMiugFBVV95cUxNTXMycmZLX1dsT0FDT3Bsa3hfeE0xNzFzZjc4eGZfblo5RGJTR3QzeVNnSW0wV2REQ0ppQWZLZVpsSThqYWR1a29LMXlLRTV3WUVlQ3RvbkpWTmV2Yk5HSDI1NEpiYWZvYzRfTElXQS1QZmU2Y3FhSjB6NmY5OHEwLVpxcGV3a1ZhcGp0LUFaMnFRck9HbjdSd2JvbFVwSjVkTUI2WkY5SWcxT3FUV01jQVlINkhSamdOaEE?oc=5\",\n    \"published_at\": \"Mon, 30 Nov 2026 07:11:00 GMT\",\n    \"score\": 111,\n    \"matched_keywords\": \"美債殖利率:treasury/yield/yields | 能源與原物料:oil | 變數:TREASURY_YIELDS | 類型:REACTION | 來源角色:MARKET_REACTION\"\n  },\n  {\n    \"rank\": 2,\n    \"theme\": \"Labor｜Nonfarm Payrolls / 非農就業\",\n    \"source\": \"鉅亨網\",\n    \"title\": \"亞股早盤／日經漲1.6%、韓股升2.7%市場關注輝達與美國非農 - 鉅亨網\",\n    \"url\": \"https://news.google.com/rss/articles/CBMiT0FVX3lxTE1uY0Q1NHlBV1lqc3NJSlBZSVZSRmZOdTVXQjdWLXQ5N3JJN3gzTjRaZVNzVWhfY28tVDI5Mk9udTZwQWhoQXcwbmZJbThueGc?oc=5\",\n    \"published_at\": \"Mon, 30 Nov 2026 02:30:09 GMT\",\n    \"score\": 107,\n    \"matched_keywords\": \"就業與成長:payrolls | 變數:PAYROLLS | 類型:DATA | 來源角色:CNYES_MACRO\"\n  },\n  {\n    \"rank\": 3,\n    \"theme\": \"Asset｜Gold / 黃金\",\n    \"source\": \"Reuters\",\n    \"title\": \"Gold loses lustre but bullish outlook remains untarnished - Reuters\",\n    \"url\": \"https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaFFLeHY1WEREa1J0cXN1YjRIWnNBLUEzWHZ1QUlSWHlSRFhwTC1DeWR3bmJzQjFxdHpsYkpmWnNnM0hMVUxwWVhXWW5ZcmItZXVXTVhaajdSSmRvcjRHeG1SbmthbDkzWmgyQTVobmVTQnBITTdYbGRKQ0pPZW13SllGVVFuY2NCYjVwQ0FZZXo5NHIwYkxTbXFVLXdKcmgwbG1UTFB5Y3lxWU0?oc=5\",\n    \"published_at\": \"Mon, 30 Nov 2026 03:39:00 GMT\",\n    \"score\": 99.2,\n    \"matched_keywords\": \"能源與原物料:gold | 風險情緒／避險資金:gold | 變數:GOLD | 類型:BACKUP | 來源角色:WIRE_CONFIRMATION\"\n  },\n  {\n    \"rank\": 4,\n    \"theme\": \"FX｜Dollar / FX / 美元與匯率\",\n    \"source\": \"鉅亨網\",\n    \"title\": \"美元連漲3個月後 將面臨12月季節性拉回考驗 - 鉅亨網\",\n    \"url\": \"https://news.google.com/rss/articles/CBMiT0FVX3lxTE0yQ1R2ME5xbFJiUTZLMzFXQU1pc2VlSFpwc3ZYUy1UX3NxOHNVMmtlRWxRbjUyNGV6TmpzM1plSGRBX2NWVXpNeXRpXzk5dms?oc=5\",\n    \"published_at\": \"Mon, 30 Nov 2026 09:10:06 GMT\",\n    \"score\": 91.6,\n    \"matched_keywords\": \"美元與亞洲匯率:dollar | 變數:DOLLAR_FX | 類型:DATA | 來源角色:CNYES_MACRO\"\n  },\n  {\n    \"rank\": 5,\n    \"theme\": \"Energy｜EIA Crude Inventories / 原油庫存\",\n    \"source\": \"Reuters\",\n    \"title\": \"US crude output, oil demand rose in September, EIA says - Reuters\",\n    \"url\": \"https://news.google.com/rss/articles/CBMipAFBVV95cUxNZFpUeHlRY18ybWY2aWlGX2RZMEhZYzNPUDZIa1pjVzR0UkxSR2J3SkRWOXZtakZFSUl6SEl5VnVXX1dabW5WaGxidlAzeEM4OEh1QTE1VGRmQTQ3QUVqZUItQ0Y5OXFYYWpWbmRvQnNfdHEzT3FUU0ZtNW5EaHJ1el90Rkt4aUQzblBMLWRfN3hPZXc1LUh1S2NQUFFlQlRkc283aA?oc=5\",\n    \"published_at\": \"Mon, 30 Nov 2026 18:27:02 GMT\",\n    \"score\": 84.6,\n    \"matched_keywords\": \"能源與原物料:oil/crude/energy | 變數:EIA_CRUDE | 類型:BACKUP | 來源角色:WIRE_CONFIRMATION\"\n  }\n]"
+    },
+    "raw_daily_summary_package": "日期：2026-11-30\n今日主線：通膨預期降溫與匯市分歧\n\nExecutive Summary：\n市場目前最重視油價走跌與就業數據前夕的通膨預期修正，推動美國10年期公債殖利率回落至4.92%。然而資產傳導出現分歧，美元指數受非農前防禦性配置支撐升至104.45並壓制金價，日圓與台幣等亞洲貨幣則受長端利率下滑與區域資金支撐逆勢偏強，形成局部修正因子。\n\n今日核心訊號：\n- 美債殖利率降\n- 原油價格下行\n- 美元指數偏強\n\n核心資產重點：\nWTI｜82.51｜下行｜油價下行，可能緩和能源通膨壓力；若由需求疲弱造成，亦需視為成長降溫訊號。\nBrent｜88.03｜下行｜油價下行，可能緩和能源通膨壓力；若由需求疲弱造成，亦需視為成長降溫訊號。\nUS10Y｜4.92%｜下行｜長端利率與綜合通膨預期回落，反映能源成本修正與非農前防禦買盤。\nDXY｜104.45｜偏強｜反映關鍵數據公布前的美元流動性防守需求，匯率與利率傳導出現分歧。\nGold｜3653.20｜下行｜受強勢美元直接壓制，避險情緒未明顯擴散至貴金屬。\nUSDJPY｜159.54｜偏強｜日圓偏強，美債利率回落提供利差緩衝，但仍需觀察強美元壓迫。\n\n矛盾 / 背離：\n今日核心主線為原油下跌帶動的綜合通膨預期降溫，推動美債利率下行；但分歧訊號在於匯市傳導不完整，強勢美元並未全面壓制亞洲貨幣，日圓與台幣因美債利率滑落而逆勢偏強，後續是否轉向整體亞幣貶值仍待觀察。\n\n總經傳導鏈：\n[原油走跌與通膨預期降溫] -> [美國10年期公債殖利率降至4.92%] -> [美元指數逆勢偏強至104.45] -> [亞洲貨幣因利率下滑局部偏強 / 黃金受強美元壓制走跌]\n\n新聞佐證：\n- WTI與布蘭特原油雙雙下挫，減緩短期能源通膨預期，推動美債買盤回流。\n- 美國10年期公債殖利率下滑至4.92%，反映市場在非農前夕重新評估利率維持高檔的空間。\n- 美元指數維持在104.45高檔震盪，顯示在重磅數據發布前市場存在防禦性美元流動性需求。\n- 亞洲貨幣日圓與台幣逆勢偏強，反映長端美債殖利率回落對區域匯市帶來的局部支撐效應。\n\n待觀察問題：\n- 即將公布的美國非農就業與薪資增長數據，若超預期強勁恐引發美債殖利率反彈。\n- 美元指數能否有效突破104.5關卡，進一步對亞洲貨幣形成外溢貶值壓力。\n- WTI原油是否失守80美元心理關卡，擴大通膨降溫與全球需求放緩的敘事。"
+  }
+}

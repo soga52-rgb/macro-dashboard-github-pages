@@ -1,0 +1,14 @@
+{
+  "generated_at": "2026-12-02T00:41:41+08:00",
+  "date": "2026-11-30",
+  "audio_file": "assets/audio/daily_ai_presenter_2026-11-30.mp3",
+  "audio_exists": false,
+  "audio_generated_this_run": false,
+  "enabled": true,
+  "voice": "zh-TW-YunJheNeural",
+  "rate": "-8%",
+  "volume": "+0%",
+  "pitch": "-5Hz",
+  "status": "failed",
+  "error": "The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md"
+}
