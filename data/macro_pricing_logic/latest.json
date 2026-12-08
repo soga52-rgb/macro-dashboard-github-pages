@@ -1,164 +1,166 @@
 {
-  "generated_at": "2026-12-07T17:00:52+08:00",
-  "date": "2026-12-04",
+  "generated_at": "2026-12-08T19:19:57+08:00",
+  "date": "2026-12-07",
   "mode": "macro_pricing_logic_v4",
   "logic": {
     "pricing_context": {
-      "market_was_pricing": "市場先前主要定價聯準會將維持高利率更久（Higher for longer），長端公債殖利率居高不下。",
-      "new_information": "11月非農就業意外減少6000人大幅低於預期，且原油價格出現分歧（WTI下行至83.15美元、布蘭特上行至91.63美元）。",
-      "pricing_question": "就業爆冷是否足以驅動聯準會政策重心由抗通膨轉向防衰退，並引發殖利率與美元指數的傳導背離？"
+      "market_was_pricing": "市場先前主要定價通膨黏性與聯準會維持高利率更久的政策路徑。",
+      "new_information": "美國11月非農就業人數意外減少6000人，大幅低於預期；WTI與Brent原油期貨分別回落至81.23與89.44美元。",
+      "pricing_question": "就業爆冷與油價下行是否足以實質削弱通膨預期，並推動聯準會轉向寬鬆定價？"
     },
     "input_material_mapping": {
       "inflation_materials": [
-        "WTI原油下行至83.15美元",
-        "布蘭特原油上行至91.63美元，能源通膨多空拉鋸"
+        "美國11月非農就業人數意外減少6000人",
+        "WTI原油期貨下行至81.23美元",
+        "Brent原油期貨下行至89.44美元"
       ],
       "rate_materials": [
-        "11月非農就業意外減少6000人",
-        "美國10年期公債殖利率回落至5.02%"
+        "美國10年期公債殖利率下行至5.004%",
+        "就業爆冷引發勞動力市場放緩與成長擔憂",
+        "市場調降聯準會維持高利率更久的預期"
       ],
       "dollar_materials": [
-        "美元指數維持104.94高檔偏強",
-        "市場存在避險流動性需求支撐美元"
+        "美元指數回落至104.64",
+        "美債殖利率走跌壓抑美元利差優勢"
       ],
       "gold_materials": [
-        "黃金走高至3783美元",
-        "美債殖利率回落降低實質利率壓力，同時疊加避險買盤"
+        "黃金期貨/現貨升破3805美元",
+        "受美債殖利率下行與美元走弱推升"
       ],
       "asia_fx_materials": [
-        "日圓走升",
-        "台幣承壓",
-        "韓圜資料不足"
+        "日圓升值至160.33",
+        "台幣升值至32.97",
+        "美元走弱直接減輕亞幣外部壓力"
       ],
-      "mapping_summary": "非農就業爆冷為今日最核心催化劑，推動利率下行與黃金走強，但美元因避險需求維持高檔，使得對亞洲貨幣的傳導呈現日圓升與台幣壓力的分歧。"
+      "mapping_summary": "非農就業爆冷與油價回落共同打擊通膨與高利率預期，促使美債殖利率與美元走弱，資金流向黃金與亞洲貨幣。"
     },
     "inflation_expectation": {
       "energy": {
-        "direction": "mixed",
-        "importance": "medium",
+        "direction": "down",
+        "importance": "high",
         "evidence": [
-          "WTI原油下行至83.15美元",
-          "布蘭特原油上行至91.63美元"
+          "WTI原油下行至81.23美元",
+          "Brent原油下行至89.44美元"
         ],
-        "judgment": "油價走勢分歧，能源通膨呈現多空拉鋸，對總體通膨方向影響互相抵銷。"
+        "judgment": "能源價格走跌直接減緩通膨二次反撲的壓力。"
       },
       "supply_chain": {
         "direction": "unclear",
         "importance": "low",
         "evidence": [],
-        "judgment": "今日資料未提及供應鏈相關訊息，無法判斷。"
+        "judgment": "本日摘要未提供供應鏈相關數據或新聞。"
       },
       "price_data": {
         "direction": "unclear",
-        "importance": "low",
+        "importance": "medium",
         "evidence": [],
-        "judgment": "摘要未提供最新CPI、PPI或PCE數據，尚待後續數據公布驗證。"
+        "judgment": "CPI與PPI等通膨硬數據尚待公布，目前缺乏直接數據。"
       },
       "demand": {
         "direction": "down",
         "importance": "medium",
         "evidence": [
-          "WTI原油下行至83.15美元，反映總體需求邊際降溫疑慮"
+          "非農就業爆冷反映潛在需求與經濟活動可能放緩"
         ],
-        "judgment": "部分原油價格下行與就業爆冷互相印證，顯示市場對整體經濟需求降溫的預期有所增加。"
+        "judgment": "就業市場放緩隱含總體需求降溫壓力。"
       },
       "labor_market": {
         "direction": "down",
         "importance": "high",
         "evidence": [
-          "11月非農就業意外減少6000人"
+          "11月非農就業人數意外減少6000人"
         ],
-        "judgment": "非農就業人數意外負成長顯著反映勞動市場邊際放緩，為推動通膨預期與利率預期下行的主導力量。"
+        "judgment": "就業人數轉負顯著削弱薪資與服務業通膨的支撐力道。"
       },
       "policy_expectation": {
         "direction": "down",
-        "importance": "high",
+        "importance": "medium",
         "evidence": [
-          "市場削弱對高利率維持更久的預期，帶動降息定價提前"
+          "市場調降聯準會維持高利率的政策路徑預期"
         ],
-        "judgment": "勞動市場急凍直接壓低市場對聯準會維持限制性利率時間的評估。"
+        "judgment": "就業降溫促使市場修正對貨幣政策持續緊縮的預估。"
       },
       "summary": {
         "overall_direction": "down",
-        "strength": "medium",
-        "dominant_force": "11月非農就業意外減少6000人反映勞動市場邊際冷卻",
-        "offsetting_force": "布蘭特原油上行至91.63美元提供能源通膨抗力",
-        "judgment": "勞動市場顯著降溫壓過能源價格分歧，整體通膨與政策利率預期呈現邊際向下修正。"
+        "strength": "strong",
+        "dominant_force": "非農就業人數意外減少與原油價格回落",
+        "offsetting_force": "通膨硬數據（CPI/PPI）尚未公布驗證",
+        "judgment": "勞動力市場數據轉弱配合能源價格下行，今日通膨預期呈現明顯下修正。"
       }
     },
     "rate_pricing": {
       "direction": "down",
-      "link_with_inflation_expectation": "與通膨預期向下同向。就業冷卻與降息預期升溫直接傳導至美債殖利率。",
-      "fed_policy_signal": "非農爆冷使市場預估聯準會政策天秤可能由抗通膨轉向防衰退，降息時程提前。",
-      "treasury_supply_demand": "摘要未提及公債供給變化，殖利率下行主要由需求與降息預期帶動。",
-      "term_premium": "高利率維持更久的預期受削弱，壓低期限溢價。",
-      "safe_haven_bond_buying": "就業爆冷引發市場對經濟成長降溫的擔憂，部分避險資金流入債市。",
-      "growth_concern_or_cut_expectation": "非農就業意外減少直接激發成長降溫疑慮與提前降息定價。",
-      "dominant_force": "非農就業爆冷引發的降息預期升溫與經濟成長疑慮",
-      "judgment": "美國10年期公債殖利率回落至5.02%，主因勞動市場數據爆冷削弱了高利率維持更久的市場共識。"
+      "link_with_inflation_expectation": "同向。通膨預期因就業放緩與油價下跌而轉弱，順暢傳導至利率定價，推升降息預期。",
+      "fed_policy_signal": "市場解讀勞動力市場降溫將迫使聯準會軟化偏鷹立場或提早考慮降息。",
+      "treasury_supply_demand": "資料未特別提及公債供給，買盤主要由宏觀降溫預期驅動。",
+      "term_premium": "資料不足。",
+      "safe_haven_bond_buying": "就業爆冷引發部分經濟放緩疑慮，帶動防禦性買債資金流入。",
+      "growth_concern_or_cut_expectation": "非農意外減少6000人顯著拉升市場對成長降溫與未來降息的預期。",
+      "dominant_force": "就業爆冷引發的降息預期升溫與成長疑慮",
+      "judgment": "美債殖利率受就業降溫衝擊下行至5.004%，反應市場顯著調降高利率維持更久的期待。"
     },
     "dollar_pricing": {
-      "direction": "up",
-      "link_with_rates": "與利率下行反向背離。美債殖利率回落，但美元指數維持104.94高檔。",
-      "safe_haven_dollar": "就業急凍引發成長降溫疑慮，啟動市場對美元的避險流動性需求。",
-      "liquidity_demand": "市場存在避險流動性偏好，使資金暫留美元。",
-      "other_currency_weakness": "非美貨幣相對弱勢與利差結構仍提供美元底層支撐。",
-      "us_relative_growth_or_policy": "美國經濟相對韌性預期雖受打擊，但避險屬性暫時主導市場行為。",
-      "dominant_force": "避險流動性需求壓過利差縮小的下行壓力",
-      "judgment": "美元指數未隨公債殖利率下行而補跌，反映避險需求主導了短線定價，致使美元保持偏強態勢。"
+      "direction": "down",
+      "link_with_rates": "同向。美債殖利率下行削弱美元相對利差優勢，推動美元指數回落至104.64。",
+      "safe_haven_dollar": "就業數據爆冷並未引發流動性危機式避險，利差收斂力量壓過避險需求。",
+      "liquidity_demand": "市場未出現美元流動性緊縮訊號。",
+      "other_currency_weakness": "主要非美貨幣相對獲得喘息空間。",
+      "us_relative_growth_or_policy": "美國就業轉弱削弱了「美國經濟相對獨強」的定價敘事。",
+      "dominant_force": "美債殖利率走跌與美聯儲維持高利率預期降溫",
+      "judgment": "美債殖利率下行壓抑美元利差動能，美元指數順勢承壓走弱至104.64。"
     },
     "gold_pricing": {
       "direction": "up",
-      "rate_or_real_rate_pressure": "10年期公債殖利率下行至5.02%，使實質利率壓抑減輕，利多黃金。",
-      "dollar_effect": "美元維持104.94高檔未壓制金價，顯示避險情緒與利率下行力道更強。",
-      "safe_haven_demand": "就業爆冷引發的經濟前景疑慮激發黃金避險買盤。",
-      "central_bank_buying": "資料未提供央行買盤新數據。",
-      "geopolitical_risk": "資料未提供地緣政治新事件。",
-      "dominant_force": "美債殖利率回落減輕持有成本與避險需求升溫共振",
-      "judgment": "黃金走高至3783美元，受惠於美債殖利率下行與就業爆冷帶動的避險情緒共同支撐。"
+      "rate_or_real_rate_pressure": "名目利率與實質利率預期同步下行，顯著降低黃金的持有機會成本。",
+      "dollar_effect": "美元指數走弱至104.64，為計價貨幣層面提供直接上行支撐。",
+      "safe_haven_demand": "就業市場放緩帶來部分經濟下行風險的防禦性配置買盤。",
+      "central_bank_buying": "資料未特別提及。",
+      "geopolitical_risk": "資料未特別提及。",
+      "dominant_force": "利率預期下行與美元走弱共振",
+      "judgment": "美債殖利率與美元同步走低，形成對黃金的正面共振，驅動金價衝破3805美元。"
     },
     "asia_fx_pricing": {
       "twd": {
-        "reaction": "台幣承壓",
+        "reaction": "升值至32.97",
         "consistent_with_dollar_pressure": "yes",
-        "local_correction_factor": "美元指數維持104.94高檔偏強，持續對台幣構成壓迫，阻礙寬鬆傳導。",
-        "judgment": "台幣走勢貼合美元強勢壓力，未能享受到美債殖利率下行的寬鬆紅利。"
+        "local_correction_factor": "美元走弱減輕外部資金流出壓力，本地無明顯反向力量。",
+        "judgment": "台幣反應符合美元走弱的基準傳導，呈現偏強升值。"
       },
       "jpy": {
-        "reaction": "日圓走升",
-        "consistent_with_dollar_pressure": "no",
-        "local_correction_factor": "美債殖利率顯著回落帶動美日利差收窄，修正了日圓壓力。",
-        "judgment": "日圓對美債殖利率下行反應較敏感，利差收窄力道壓過強勢美元的壓迫。"
+        "reaction": "升值至160.33",
+        "consistent_with_dollar_pressure": "yes",
+        "local_correction_factor": "美日利差縮小顯著減輕日圓貶值壓力。",
+        "judgment": "美債殖利率回落成為日圓回升的主要外部驅動因素。"
       },
       "krw": {
         "reaction": "待確認",
         "consistent_with_dollar_pressure": "unclear",
-        "local_correction_factor": "摘要未提供韓圜相關數據與新聞。",
-        "judgment": "資料不足，尚待確認。"
+        "local_correction_factor": "每日摘要未提供韓圜相關數據。",
+        "judgment": "資料不足，無法對韓圜進行明確定價判斷。"
       }
     },
     "market_contradiction": {
-      "baseline_expectation": "按固定傳導路徑，非農就業爆冷應帶動美債殖利率下行與降息預期升溫，美元指數應同步走弱，從而緩和亞洲貨幣壓力。",
-      "actual_reaction": "美債殖利率下行至5.02%並推升黃金，但美元指數未同步回落反維持在104.94高檔偏強，亞幣亦出現日圓升、台幣承壓的分歧。",
-      "most_non_obvious_link": "美債殖利率回落與美元指數偏強之間的傳導背離。",
-      "possible_explanation": "就業數據驟降激發了市場對總體經濟降溫的避險流動性需求，資金買入美元避險，其影響壓過了利差縮小的打壓。",
-      "is_correction_or_new_mainline": "offsetting_force",
-      "how_to_integrate_into_main_theme": "將美元偏強視為『避險流動性需求』的抵銷力量，解釋為何利率端的寬鬆訊號無法順暢傳導至外匯市場。",
+      "baseline_expectation": "若市場先前定價高利率長久維持，就業數據微幅波動不應引發跨資產如此迅速且大幅度的寬鬆共振。",
+      "actual_reaction": "單一就業爆冷數據（減少6000人）迅速觸發美債殖利率、美元下行，並帶動黃金突破3805美元與亞幣同步大升。",
+      "most_non_obvious_link": "就業減少6000人是否足以代表整體勞動力市場已進入實質轉折，抑或市場過度放大單月數據？",
+      "possible_explanation": "市場先前在高利率定價上累積過多倉位，就業數據轉負成為獲利了結與快速重新定價降息路徑的觸發劑。",
+      "is_correction_or_new_mainline": "new_mainline_signal",
+      "how_to_integrate_into_main_theme": "將就業數據爆冷作為啟動點，解釋其如何通過調降政策利率預期，一舉推倒殖利率、美元，並激勵黃金與亞幣的鏈條反應。",
       "presenter_story_angle": {
-        "opening_question": "當美債殖利率因就業爆冷而大幅回落時，為什麼美元指數沒有同步補跌，反而繼續壓制台幣等亞洲貨幣？",
-        "normal_script": "正常邏輯下，就業爆冷會推升降息預期，帶動美債殖利率與美元指數同步走弱。",
-        "where_it_breaks": "然而今日美元指數仍維持在104.94高檔，與下行的10年期公債殖利率出現背離。",
-        "why_it_matters": "這顯示市場不僅在定價政策降息，同時也在定價成長降溫帶來的避險需求，致使利率向外匯市場的寬鬆傳導受到阻礙。",
-        "next_watch": "後續需觀察最新CPI/PPI數據以及美元指數是否隨殖利率走跌而出現補跌。"
+        "opening_question": "當11月非農就業人數意外減少6000人，市場究竟是在定價通膨警報解除，還是提前消化經濟衰退風險？",
+        "normal_script": "正常邏輯下，就業爆冷 -> 降息預期升溫 -> 殖利率走低 -> 美元回落 -> 亞幣與黃金走強。",
+        "where_it_breaks": "若後續公布的CPI與PPI通膨數據依舊頑強，今日由就業驅動的降息定價將面臨極大修正壓力。",
+        "why_it_matters": "這決定了今日黃金突破3805美元與亞幣回升是趨勢性轉折，還是僅為數據發布後的短線過度反應。",
+        "next_watch": "即將公布的CPI與PPI通膨硬數據，以及聯聯儲官員對非農爆冷的最新表態。"
       }
     },
     "pricing_assessment": {
-      "dominant_market_force": "11月非農就業意外減少6000人，引發勞動市場降溫疑慮與美債殖利率回落。",
-      "offsetting_force": "美元指數受避險流動性需求支撐維持高檔，抵銷了利率對外匯的寬鬆傳導。",
-      "most_non_obvious_signal": "美債殖利率下行與美元指數持續偏強的走勢背離。",
-      "market_question": "聯準會政策重心是否正式由抗通膨轉向防衰退，且美元避險買盤能否持續抵消利差縮小的下行壓力？",
-      "one_sentence_takeaway": "就業爆冷推升降息預期並壓低美債殖利率，但美元避險買盤尚在阻礙外匯寬鬆傳導。",
-      "next_watch": "即將公布的CPI與PPI硬數據，以及聯準會官員對於就業爆冷後的政策表態。"
+      "dominant_market_force": "非農就業意外爆冷驅動的降息預期升溫與美債殖利率走跌",
+      "offsetting_force": "通膨硬數據尚未驗證通膨是否實質回落",
+      "most_non_obvious_signal": "就業轉負數據觸發跨資產無縫共振（殖利率跌、美元跌、黃金亞幣漲）",
+      "market_question": "就業市場放緩能否獲得後續通膨數據的印證，從而確立聯準會的轉向路徑？",
+      "one_sentence_takeaway": "非農就業爆冷主導今日市場，驅動美債殖利率與美元同步走弱，並促成黃金與亞幣的寬鬆定價共振。",
+      "next_watch": "CPI與PPI通膨硬數據、聯準會官員公開談話、WTI油價80美元關卡守穩狀況。"
     }
   }
 }
