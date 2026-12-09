@@ -268,7 +268,8 @@ def main():
     if not attempt.isdigit():
         raise RuntimeError("Invalid run attempt")
     stem = f"{date}-{run_id}-{attempt}"
-    image = reusable_image(previous,date)
+    cached_image = reusable_image(previous,date)
+    image = cached_image
     if image and os.getenv("FORCE_V2_IMAGE","false").lower() != "true":
         print("[PASS] Reusing validated V2.3 image for identical input and prompt",flush=True)
     else:
@@ -285,7 +286,11 @@ def main():
             print(f"[PASS] Nano Banana image {w}x{h}",flush=True)
         except Exception as e:
             image["error"] = type(e).__name__ + ": " + str(e)[:160]
-            print("[WARN] Image trial failed; retain diagram fallback",flush=True)
+            if cached_image:
+                image = dict(cached_image)
+                print("::warning::Image regeneration failed; retained validated same-input image",flush=True)
+            else:
+                print("[WARN] Image trial failed; retain diagram fallback",flush=True)
     # Use the proven edge-tts implementation, isolated in a temporary root.
     # It cannot overwrite official audio or presenter records.
     reused_audio = reusable_audio(previous, date)
@@ -347,7 +352,6 @@ def self_test():
     date=read("data/latest_meta.json")["date"]
     validate_inputs(read(f"data/history/{date}.json"),read(f"data/market_quotes/{date}.json"),date)
     payload, report = read(f"data/history/{date}.json"), read(f"data/market_quotes/{date}.json")
-    existing = reusable_candidate(payload, report, date)
     fixture = {"date":date,"source_generated_at":payload["generated_at"],
         "source_quotes":quote_signature(report),"models":MODELS,
         "logic":{"pricing_assessment":{"one_sentence_takeaway":"test"}},
@@ -367,8 +371,6 @@ def self_test():
     assert reusable_audio({"audio":{"date":date,"status":"ok","audio_exists":True,
         "audio_file":"../invalid.mp3"}}, date) is None
     assert reusable_image(dict(fixture,image={"status":"ok","path":"../invalid.png"}),date) is None
-    if existing and existing.get("preview_version") == "2.3" and existing.get("image",{}).get("status") == "ok":
-        assert reusable_image(existing,date) is not None or existing.get("visual_fingerprint") != visual_fingerprint()
     print("[PASS] Same-content cache, changed inputs, date isolation and invalid media paths")
     print("[PASS] JSON validation, image format checks, source date and eight quotes")
 

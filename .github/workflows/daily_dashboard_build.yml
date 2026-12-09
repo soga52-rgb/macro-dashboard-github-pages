@@ -53,11 +53,13 @@ jobs:
         run: python scripts/build_daily_dashboard.py
 
       - name: Export V2 market quotes
+        id: export_quotes
         continue-on-error: true
         run: node scripts/export_market_quotes.mjs
 
       - name: Generate daily V2.3 AI report
         id: v2_ai
+        if: steps.export_quotes.outcome == 'success'
         continue-on-error: true
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -76,9 +78,9 @@ jobs:
           python scripts/build_v2_ai_preview.py
 
       - name: Report V2 generation failure
-        if: steps.v2_ai.outcome == 'failure'
+        if: steps.export_quotes.outcome != 'success' || steps.v2_ai.outcome == 'failure'
         run: |
-          echo "::warning::V2 AI generation failed; publishing the existing daily dashboard and available data only."
+          echo "::warning::V2 quote export or AI generation failed; publishing the existing daily dashboard and available data only."
           echo "### V2 AI generation failed; legacy dashboard preserved" >> "$GITHUB_STEP_SUMMARY"
 
       - name: Commit generated site
