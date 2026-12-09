@@ -1,7 +1,7 @@
 {
   "date": "2026-12-08",
-  "generated_at": "2026-12-09T15:56:49.721693+08:00",
-  "source_generated_at": "2026-12-09T15:29:27+08:00",
+  "generated_at": "2026-12-09T16:10:56.974049+08:00",
+  "source_generated_at": "2026-12-09T16:10:11+08:00",
   "source_quotes": [
     [
       "WTI",
@@ -290,5 +290,7 @@
     ],
     "status": "ok"
   },
+  "input_fingerprint": "da8061f96475d5d848b1e5d0fb64213f1038edb15ac3aa4ddf777c1ab9ad82e0",
+  "visual_fingerprint": "400c46fac51f7fbb838757a31d388c7cc27726e48e90e592f915642fe9712135",
   "preview_version": "2.3"
 }

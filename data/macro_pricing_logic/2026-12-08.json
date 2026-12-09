@@ -1,35 +1,38 @@
 {
-  "generated_at": "2026-12-09T15:30:07+08:00",
+  "generated_at": "2026-12-09T16:10:56+08:00",
   "date": "2026-12-08",
   "mode": "macro_pricing_logic_v4",
   "logic": {
     "pricing_context": {
-      "market_was_pricing": "市場已提前對聯準會緊縮政策進行定價，並持續觀察高利率對資產價格的壓抑效果。",
-      "new_information": "聯準會決策前夕預期升息1碼；美國10年期公債殖利率持平於5.004%；美元指數攀升至104.75；金價承壓回落至3783.6美元；西德州原油與布蘭特原油分別漲至82.28美元與90.72美元；日圓走弱。",
-      "pricing_question": "長端公債殖利率在5%關卡橫盤觀望，能否在聯準會決議發布後跟進油價上行與升息預期突破盤整？"
+      "market_was_pricing": "市場普遍提前定價聯準會即將升息1碼的緊縮政策與利差優勢。",
+      "new_information": "原油價格上行（WTI 82.28美元、布蘭特 90.72美元）增添能源成本壓力，但美國10年期公債殖利率於5.004%關卡呈持平橫盤。",
+      "pricing_question": "在緊縮預期與能源通膨修正因子共振下，長端美債殖利率能否有效突破5%整數關卡？"
     },
     "input_material_mapping": {
       "inflation_materials": [
-        "西德州原油（WTI）升至82.28美元、布蘭特原油達90.72美元，推升能源成本",
-        "市場普遍預期聯準會即將升息1碼，緊縮政策預期持續"
+        "WTI原油升至82.28美元",
+        "布蘭特原油達90.72美元",
+        "能源成本上行增加短期通膨壓力"
       ],
       "rate_materials": [
-        "美國10年期公債殖利率收於5.004%，在5%整數關卡呈現持平停滯與觀望情緒",
-        "聯準會利率決議前夕，市場對緊縮路徑進行觀望"
+        "市場普遍預期聯準會即將升息1碼",
+        "美國10年期公債殖利率收於5.004%",
+        "殖利率在5%整數關卡面臨買盤支撐與決策前觀望情緒"
       ],
       "dollar_materials": [
-        "美元指數（DXY）走強至104.75高檔",
-        "升息預期與利差優勢支撐美元偏強"
+        "升息預期與利差優勢支撐美元偏強",
+        "美元指數走強並徘徊於104.75高檔"
       ],
       "gold_materials": [
-        "黃金價格回檔至3783.6美元",
-        "強勢美元與實質利率壓力壓抑無孳息資產"
+        "強美元與實質利率壓力促使金價回檔至3783.6美元",
+        "無孳息資產估值承壓"
       ],
       "asia_fx_materials": [
-        "美元走強對日圓產生壓力，日圓呈現走弱",
-        "摘要未提供台幣與韓圜具體價格與變化數據"
+        "日圓受美元走強影響表現走弱",
+        "台幣數據與新聞未提及，資料不足",
+        "韓圜數據與新聞未提及，資料不足"
       ],
-      "mapping_summary": "今日素材集中於聯準會決策前夕的升息1碼預期，推升美元與實質利率壓力，壓抑黃金並使日圓承壓；原油走揚帶來能源通膨修正因子，但長端美債殖利率於5%關卡保持觀望。"
+      "mapping_summary": "升息預期推升美元並壓制黃金與日圓；原油價格上行增添通膨壓力，但長端債市在5%關卡呈現觀望停滯。"
     },
     "inflation_expectation": {
       "energy": {
@@ -37,123 +40,123 @@
         "importance": "high",
         "evidence": [
           "WTI原油升至82.28美元",
-          "布蘭特原油升至90.72美元"
+          "布蘭特原油達90.72美元"
         ],
-        "judgment": "油價上揚推升短期能源成本，為通膨預期注入上行力量。"
+        "judgment": "能源價格走高直接推升能源成本，對短期綜合通膨預期形成上行壓力。"
       },
       "supply_chain": {
         "direction": "unclear",
         "importance": "low",
         "evidence": [],
-        "judgment": "今日摘要未提供供應鏈或運價相關新數據。"
+        "judgment": "每日摘要未提供供應鏈或運價相關資訊。"
       },
       "price_data": {
         "direction": "unclear",
         "importance": "low",
         "evidence": [],
-        "judgment": "今日摘要未提供CPI、PPI或PCE等最新官方數據。"
+        "judgment": "每日摘要未提供CPI、PPI或PCE等具體物價數據。"
       },
       "demand": {
         "direction": "unclear",
         "importance": "low",
         "evidence": [],
-        "judgment": "今日摘要未提供PMI或零售銷售等終端需求數據。"
+        "judgment": "每日摘要未提供PMI或零售銷售等需求面數據。"
       },
       "labor_market": {
         "direction": "unclear",
         "importance": "low",
         "evidence": [],
-        "judgment": "今日摘要未提供就業市場數據。"
+        "judgment": "每日摘要未提供就業市場相關數據。"
       },
       "policy_expectation": {
         "direction": "up",
         "importance": "medium",
         "evidence": [
-          "市場預期聯準會即將升息1碼"
+          "市場普遍預期聯準會即將升息1碼"
         ],
-        "judgment": "緊縮政策預期持續支撐市場對高利率環境的心理定價。"
+        "judgment": "升息預期反映市場對持續緊縮以壓制通膨之政策路徑進行定價。"
       },
       "summary": {
         "overall_direction": "up",
         "strength": "medium",
-        "dominant_force": "油價走高（布蘭特原油90.72美元）與聯準會升息1碼預期",
-        "offsetting_force": "缺乏總體價格數據（CPI/PCE）進行全面驗證",
-        "judgment": "能源價格上行與央行緊縮預期共同支撐短期通膨預期偏向推升，惟傳導範圍仍待後續數據驗證。"
+        "dominant_force": "油價顯著上行（WTI 82.28美元、布蘭特 90.72美元）帶來能源成本上行壓力。",
+        "offsetting_force": "缺乏其他總體物價與需求數據佐證，且長端債券殖利率並未即刻跟進。",
+        "judgment": "油價推升短期通膨預期，但因缺乏更多物價數據且長端債市未即時跟進，通膨預期強度暫定為中等。"
       }
     },
     "rate_pricing": {
       "direction": "mixed",
-      "link_with_inflation_expectation": "雖然油價上行推升通膨預期，但長端10年期美債殖利率未即刻跟進衝高，而是於5.004%持平。",
-      "fed_policy_signal": "市場預期聯準會即將升息1碼，緊縮預期明確。",
-      "treasury_supply_demand": "殖利率在5%整數關卡面臨買盤支撐與觀望情緒，限制了進一步上行空間。",
-      "term_premium": "決策前夕市場傾向觀望，期限溢價變動暫時停滯。",
-      "safe_haven_bond_buying": "5%殖利率高位誘發部分鎖利買盤，暫時阻擋殖利率大幅向上衝破。",
-      "growth_concern_or_cut_expectation": "高利率對經濟潛在成長拉力使長端殖利率在5%關卡展現一定程度的拉回與停滯。",
-      "dominant_force": "聯準會利率決議前夕的市場謹慎觀望情緒與5%整數關卡的逢高買盤。",
-      "judgment": "利率定價呈現分歧與觀望，升息預期支撐高利率底色，但10年期殖利率於5.004%盤整，暫未全面展現鷹派突破。"
+      "link_with_inflation_expectation": "部分背離。儘管油價推升通膨預期，長端殖利率未即刻跟進反應，而是持平於5.004%。",
+      "fed_policy_signal": "升息1碼預期發酵，持續對政策利率端施加緊縮壓力。",
+      "treasury_supply_demand": "10年期殖利率收於5.004%，顯示5%整數關卡吸引買盤或面臨觀望停滯。",
+      "term_premium": "每日摘要未提供期限溢價變動之具體數據。",
+      "safe_haven_bond_buying": "每日摘要未提及避險買債需求。",
+      "growth_concern_or_cut_expectation": "每日摘要未顯示降息預期或顯著成長擔憂，主因為市場提前定價緊縮預期後進入決策前觀望。",
+      "dominant_force": "聯準會利率決議前夕的緊縮定價消化與5%整數心理關卡觀望。",
+      "judgment": "長端殖利率於5.004%橫盤，顯示市場在升息1碼預期與5%整數關卡支撐/觀望力量間達成短線平衡。"
     },
     "dollar_pricing": {
       "direction": "up",
-      "link_with_rates": "美元方向與整體高利率環境及升息預期同向，美債殖利率維持高位（5.004%）提供利差支撐。",
-      "safe_haven_dollar": "摘要未特別強調避險效應，主要由政策利差驅動。",
-      "liquidity_demand": "資料未特別提及流動性緊縮需求。",
-      "other_currency_weakness": "日圓走弱顯現非美貨幣相對承壓。",
-      "us_relative_growth_or_policy": "聯準會即將升息1碼的政策路徑相較其他央行保持強勢緊縮姿態。",
-      "dominant_force": "聯準會升息預期與高利率形成的利差優勢。",
-      "judgment": "美元指數攀升至104.75，主要受聯準會緊縮預期與高利差優勢驅動，走勢與高利率底色保持連貫。"
+      "link_with_rates": "方向一致。升息1碼預期與利差優勢帶動美元指數維持偏強姿態。",
+      "safe_haven_dollar": "每日摘要未特別提及避險需求推升美元。",
+      "liquidity_demand": "每日摘要未提及美元流動性緊縮問題。",
+      "other_currency_weakness": "日圓走弱凸顯美日利差下的相對弱勢。",
+      "us_relative_growth_or_policy": "聯準會即將升息1碼的相對政策緊縮強度與利差優勢。",
+      "dominant_force": "聯準會升息預期與利差優勢。",
+      "judgment": "美元指數走強至104.75高檔，主導因子為聯準會升息預期與利差吸引力。"
     },
     "gold_pricing": {
       "direction": "down",
-      "rate_or_real_rate_pressure": "美國10年期殖利率維持在5.004%高位，實質利率壓力壓抑無孳息資產估值。",
-      "dollar_effect": "美元指數走強至104.75，對黃金計價形成直接壓制。",
-      "safe_haven_demand": "高利率環境壓過潛在避險需求，黃金未能獲得足夠支撐。",
-      "central_bank_buying": "摘要未提及央行買盤數據。",
-      "geopolitical_risk": "摘要未提及顯著地緣政治防禦買盤。",
-      "dominant_force": "強勢美元（DXY 104.75）與高實質利率壓力。",
-      "judgment": "金價回檔至3783.6美元，主要受強勢美元與高殖利率構成的成本壓抑所主導。"
+      "rate_or_real_rate_pressure": "實質利率壓力與高利率環境壓抑無孳息資產估值。",
+      "dollar_effect": "美元指數走強至104.75，對金價形成直接估值壓制。",
+      "safe_haven_demand": "每日摘要未提及避險需求支撐金價。",
+      "central_bank_buying": "每日摘要未提及央行買盤數據。",
+      "geopolitical_risk": "每日摘要未提及地緣政治推升金價之訊號。",
+      "dominant_force": "強勢美元與實質利率上行壓力。",
+      "judgment": "金價回檔至3783.6美元，反映市場主要受強勢美元與高利率環境壓制。"
     },
     "asia_fx_pricing": {
       "twd": {
-        "reaction": "待確認",
+        "reaction": "資料不足",
         "consistent_with_dollar_pressure": "unclear",
-        "local_correction_factor": "今日摘要未提供台幣具體價格數據與動向。",
-        "judgment": "資料不足，無法獨立評估台幣走勢，理論上受美元走強影響面臨貶值壓力。"
+        "local_correction_factor": "每日摘要未提供台幣匯率數據與市場資訊。",
+        "judgment": "資料不足，待確認。"
       },
       "jpy": {
         "reaction": "走弱",
         "consistent_with_dollar_pressure": "yes",
-        "local_correction_factor": "美日利差在高利率環境下維持擴大。",
-        "judgment": "日圓走弱完全符合美元走強（104.75）與美債殖利率居高不下（5.004%）的傳導路徑。"
+        "local_correction_factor": "美日利差優勢壓制日圓表現。",
+        "judgment": "日圓走弱完全符合美元走強與升息預期帶動的利差傳導路徑。"
       },
       "krw": {
-        "reaction": "待確認",
+        "reaction": "資料不足",
         "consistent_with_dollar_pressure": "unclear",
-        "local_correction_factor": "今日摘要未提供韓圜具體價格數據與動向。",
-        "judgment": "資料不足，無法獨立評估韓圜走勢，理論上受美元強勢影響面臨壓力。"
+        "local_correction_factor": "每日摘要未提供韓圜匯率數據與市場資訊。",
+        "judgment": "資料不足，待確認。"
       }
     },
     "market_contradiction": {
-      "baseline_expectation": "在油價上揚（布蘭特原油達90.72美元）推升通膨預期，且市場預期聯準會升息1碼的背景下，美國10年期公債殖利率應順勢向上突破5%關卡。",
-      "actual_reaction": "美元指數（104.75）與金價（3783.6美元）均順利完成緊縮定價，但美國10年期公債殖利率卻在5.004%呈持平停滯。",
-      "most_non_obvious_link": "油價與升息預期雙推通膨，長端美債殖利率卻未即時上行突破。",
-      "possible_explanation": "市場在聯準會決策前夕採取謹慎觀望態度，同時5%的整數殖利率高位吸引了逢低買債或鎖利資金，對衝了通膨預期的即刻推升。",
-      "is_correction_or_new_mainline": "correction_factor",
-      "how_to_integrate_into_main_theme": "將長端殖利率的停滯視為決策前的「觀望修正因子」，不破壞美元強勢與金價承壓的主線，反映市場在決議發布前不願意盲目追高長端利率。",
+      "baseline_expectation": "若油價顯著走高（布蘭特達到90.72美元）且升息1碼預期確立，通膨預期與緊縮預期應共振推升美債10年期殖利率突破5%整數關卡。",
+      "actual_reaction": "美債10年期殖利率僅收於5.004%，在5%整數大關呈現持平橫盤，未跟進原油價格的上行趨勢。",
+      "most_non_obvious_link": "原油價格強勢上行與美債長端殖利率於5%關卡停滯之間的動能背離。",
+      "possible_explanation": "市場已提前消化升息1碼預期，且在聯準會利率決議公佈前夕，5%整數心理關卡吸引買盤進場或引發觀望，使殖利率暫時陷入停滯；油價上行暫被市場劃為短線修正因子。",
+      "is_correction_or_new_mainline": "offsetting_force",
+      "how_to_integrate_into_main_theme": "將油價上行定調為「通膨修正因子」，主線仍由「決策前的緊縮定價與5%關卡觀望」所主導，說明通膨壓力尚未實質打破長端債市的觀望格局。",
       "presenter_story_angle": {
-        "opening_question": "為什麼油價衝破90美元且升息預期發酵，美債10年期殖利率卻卡在5%不動？",
-        "normal_script": "按標準邏輯，油價大漲與聯準會升息預期應同時推高公債殖利率、美元並打壓黃金。",
-        "where_it_breaks": "今日美元順利升至104.75、黃金回檔至3783.6美元，但10年期美債殖利率卻在5.004%橫盤持平，未跟進突破。",
-        "why_it_matters": "這顯示長端債市在5%大關前陷入決策前夕的謹慎觀望，買盤進場阻擋了殖利率無限制衝高。",
-        "next_watch": "觀察聯準會會後聲明是否釋出延續緊縮路徑，引導10年期殖利率做出一向性突破。"
+        "opening_question": "當原油價格站上90美元、升息預期明確，為何美國10年期公債殖利率卻在5%大關前陷入橫盤？",
+        "normal_script": "升息預期順暢傳導至匯市與商品市場，推升美元指數至104.75，並壓制金價至3783.6美元與日圓表現。",
+        "where_it_breaks": "然而傳導鏈在長端債市出現停滯，10年期美債殖利率未隨油價衝高，僅收於5.004%。",
+        "why_it_matters": "這顯示市場在聯準會決議前對5%關卡高度敏感，將油價走高暫視為修正因子而非引發新一輪拋售的依據。",
+        "next_watch": "觀察聯準會聲明是否釋出更鷹派的政策指引，以及布蘭特原油能否守穩90美元大關。"
       }
     },
     "pricing_assessment": {
-      "dominant_market_force": "聯準會升息1碼預期主導的緊縮定價，帶動美元走強（104.75）並壓抑金價（3783.6美元）。",
-      "offsetting_force": "原油價格上行（布蘭特原油90.72美元）帶來通膨壓力，與長端美債殖利率於5%關卡的持平觀望形成背離與抵銷。",
-      "most_non_obvious_signal": "油價強勢上揚與美債10年期殖利率在5.004%持平停滯的背離現象。",
-      "market_question": "聯準會決議是否會釋出更鷹派的路徑指引，從而驅動長端殖利率有效突破5%大關？",
-      "one_sentence_takeaway": "緊縮預期順利推升美元並壓制黃金，惟長端美債殖利率於5%關卡展現決策前觀望。",
-      "next_watch": "聯準會利率決議與聲明、美國10年期公債殖利率是否突破5%、布蘭特原油能否站穩90美元。"
+      "dominant_market_force": "聯準會決議前夕的升息1碼預期與美元利差優勢。",
+      "offsetting_force": "美債10年期殖利率於5%關卡的買盤支撐與觀望情緒，暫時抵銷原油價格上行的推升力道。",
+      "most_non_obvious_signal": "布蘭特原油達90.72美元與美債10年期殖利率在5.004%持平橫盤之間的背離。",
+      "market_question": "聯準會決議是否會提供足夠的鷹派指引，促使長端美債殖利率有效站穩並突破5%大關？",
+      "one_sentence_takeaway": "緊縮預期主導美元走強與金價承壓，但長端債市於5%關卡持平觀望，原油上行暫列為通膨修正因子。",
+      "next_watch": "聯準會利率決議與會後聲明、美債10年期殖利率5%關卡突破情況、布蘭特原油是否持續守於90美元上方。"
     }
   }
 }
