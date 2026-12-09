@@ -1,6 +1,8 @@
-"""Manual, isolated V2.2 model trial. Never writes V1/V2.1 data."""
+"""Isolated V2 AI generator, used by manual and daily workflows. Never writes V1/V2.1 data."""
 import base64
 import io
+import hashlib
+import math
 import json
 import os
 import re
@@ -98,6 +100,9 @@ def validate_inputs(payload, report, date):
     for a in report["assets"]:
         if not re.fullmatch(r"\d{4}-\d{2}-\d{2}",a["quote_date"]) or a["quote_date"] > date:
             raise RuntimeError("Future or invalid source quote date")
+        value = a.get("value")
+        if isinstance(value, bool) or not isinstance(value, (int, float)) or not math.isfinite(value):
+            raise RuntimeError("Missing or invalid source quote value")
 
 def image_bytes(response):
     images = blocks(response,"image")
@@ -114,24 +119,100 @@ def image_bytes(response):
         im.convert("RGB").save(out,format="PNG",optimize=True)
         return out.getvalue(),w,h
 
+def analysis_quotes(report):
+    return [{k:a.get(k) for k in ("code","name","value","unit","quote_date","change","source")}
+            for a in report["assets"]]
+
+def fingerprint(value):
+    return hashlib.sha256(json.dumps(value,ensure_ascii=False,sort_keys=True,
+        separators=(",",":")).encode("utf-8")).hexdigest()
+
+def input_fingerprint(payload, report):
+    # Hash actual text-model inputs, not the time at which GAS JSON was fetched.
+    return fingerprint({"pricing_prompt":legacy.pricing_prompt(payload),
+        "presenter_prompt":legacy.presenter_prompt({},payload),
+        "quotes":analysis_quotes(report),"models":MODELS,
+        "input_revision":"v2-dated-quotes-1"})
+
+def visual_prompt_text():
+    name = "visual_market_note_v23.txt" if PREVIEW_VERSION == "2.3" else "visual_market_note.txt"
+    return (ROOT/"prompts"/name).read_text(encoding="utf-8")
+
+def visual_fingerprint():
+    return fingerprint({"prompt":visual_prompt_text(),"model":MODELS["image"],
+        "aspect_ratio":"4:3","image_size":"2K","input_revision":"v2-dated-quotes-1"})
+
+def candidate_matches(candidate, payload, report, date):
+    if not isinstance(candidate,dict):
+        return False
+    if (candidate.get("date") != date or not payload.get("generated_at")
+            or candidate.get("source_quotes") != quote_signature(report)
+            or candidate.get("models") != MODELS):
+        return False
+    signature = candidate.get("input_fingerprint")
+    if signature:
+        if signature != input_fingerprint(payload,report):
+            return False
+    elif candidate.get("source_generated_at") != payload.get("generated_at"):
+        return False
+    return bool(candidate.get("logic",{}).get("pricing_assessment",{}).get("one_sentence_takeaway")
+        and len(candidate.get("podcast",{}).get("segments",[])) >= 3)
+
 def reusable_candidate(payload, report, date):
     if PREVIEW_VERSION != "2.3":
         return None
+    for directory in ("data/v2_ai_v23","data/v2_ai"):
+        try:
+            candidate = read(f"{directory}/{date}.json")
+        except (OSError,ValueError):
+            continue
+        if candidate_matches(candidate,payload,report,date):
+            return candidate
+    return None
+
+def reusable_image(candidate, date):
+    if not candidate or candidate.get("preview_version") != "2.3":
+        return None
+    # Existing verified V2.3 image is migrated only for an identical source batch.
+    if candidate.get("visual_fingerprint",visual_fingerprint()) != visual_fingerprint():
+        return None
+    image = candidate.get("image",{})
+    path = image.get("path","")
+    if (image.get("status") != "ok" or not isinstance(path,str)
+            or not re.fullmatch(r"assets/v2_ai/"+re.escape(date)+r"-[a-zA-Z0-9-]+\.png",path)):
+        return None
     try:
-        candidate = read(f"data/v2_ai/{date}.json")
-    except (OSError, ValueError):
+        with Image.open(ROOT/path) as im:
+            if im.format != "PNG" or im.size != (image.get("width"),image.get("height")):
+                return None
+            im.verify()
+        return dict(image)
+    except (OSError,ValueError):
         return None
-    if (candidate.get("date") != date
-            or not payload.get("generated_at")
-            or candidate.get("source_generated_at") != payload.get("generated_at")
-            or candidate.get("source_quotes") != quote_signature(report)
-            or candidate.get("models") != MODELS):
-        return None
-    if not candidate.get("logic", {}).get("pricing_assessment", {}).get("one_sentence_takeaway"):
-        return None
-    if len(candidate.get("podcast", {}).get("segments", [])) < 3:
-        return None
-    return candidate
+
+def prime_cache():
+    # One-time migration before the existing daily collector updates the timestamp.
+    if PREVIEW_VERSION != "2.3":
+        return
+    date = read("data/latest_meta.json")["date"]
+    if not re.fullmatch(r"\d{4}-\d{2}-\d{2}",date):
+        raise RuntimeError("Invalid date")
+    payload = read(f"data/history/{date}.json")
+    report = read(f"data/market_quotes/{date}.json")
+    validate_inputs(payload,report,date)
+    for directory in ("data/v2_ai_v23","data/v2_ai"):
+        path = ROOT/directory/(date+".json")
+        if not path.is_file():
+            continue
+        candidate = read(path.relative_to(ROOT))
+        if not candidate_matches(candidate,payload,report,date):
+            continue
+        if not candidate.get("input_fingerprint"):
+            candidate["input_fingerprint"] = input_fingerprint(payload,report)
+            if directory == "data/v2_ai_v23" and reusable_image(candidate,date):
+                candidate["visual_fingerprint"] = visual_fingerprint()
+            legacy.write_json(path,candidate)
+            print("[CACHE] Primed identical existing source batch: "+directory,flush=True)
 
 def reusable_audio(candidate, date):
     audio = candidate.get("audio", {}) if candidate else {}
@@ -152,8 +233,7 @@ def main():
     payload = read(f"data/history/{date}.json")
     report = read(f"data/market_quotes/{date}.json")
     validate_inputs(payload,report,date)
-    quotes = [{k:a.get(k) for k in ("code","name","value","unit","quote_date","change","source")}
-              for a in report["assets"]]
+    quotes = analysis_quotes(report)
     source_note = ("\n以下是原始行情，優先於摘要中的四捨五入報價。"
         "change 為來源相鄰有效報價的差異，未必是同一交易日變動。"
         "quote_date 是來源報價日；不同日期的匯率僅作非同步驗證，"
@@ -162,7 +242,7 @@ def main():
     previous = reusable_candidate(payload, report, date)
     if previous:
         logic, podcast = previous["logic"], previous["podcast"]
-        print("[PASS] Reusing V2.2 analysis and presenter for identical source batch",flush=True)
+        print("[PASS] Reusing analysis and presenter for identical source input",flush=True)
     else:
         old_logic = read(f"data/macro_pricing_logic/{date}.json")["logic"]
         logic = model_json(MODELS["pricing"],legacy.pricing_prompt(payload)+source_note,
@@ -184,28 +264,34 @@ def main():
     run_id = os.getenv("GITHUB_RUN_ID","local")
     if not re.fullmatch(r"[a-zA-Z0-9-]+",run_id):
         raise RuntimeError("Invalid run ID")
-    stem = f"{date}-{run_id}"
-    image = {"status":"failed"}
-    try:
-        prompt_name = "visual_market_note_v23.txt" if PREVIEW_VERSION == "2.3" else "visual_market_note.txt"
-        visual = (ROOT/"prompts"/prompt_name).read_text(encoding="utf-8")
-        visual += "\n若亞洲匯率報價日與市場資料日不同，必須標示該匯率報價日，或省略它。"
-        visual += "\n市場資料日："+date+"\n"+json.dumps(logic,ensure_ascii=False)+source_note
-        raw_image,w,h = image_bytes(interact(MODELS["image"],visual,
-            {"type":"image","mime_type":"image/png","aspect_ratio":"4:3","image_size":"2K"}))
-        path = media / (stem+".png")
-        path.write_bytes(raw_image)
-        image = {"status":"ok","path":str(path.relative_to(ROOT)),"width":w,"height":h}
-        print(f"[PASS] Nano Banana image {w}x{h}",flush=True)
-    except Exception as e:
-        image["error"] = type(e).__name__ + ": " + str(e)[:160]
-        print("[WARN] Image trial failed; retain diagram fallback",flush=True)
+    attempt = os.getenv("GITHUB_RUN_ATTEMPT","1")
+    if not attempt.isdigit():
+        raise RuntimeError("Invalid run attempt")
+    stem = f"{date}-{run_id}-{attempt}"
+    image = reusable_image(previous,date)
+    if image and os.getenv("FORCE_V2_IMAGE","false").lower() != "true":
+        print("[PASS] Reusing validated V2.3 image for identical input and prompt",flush=True)
+    else:
+        image = {"status":"failed"}
+        try:
+            visual = visual_prompt_text()
+            visual += "\n若亞洲匯率報價日與市場資料日不同，必須標示該匯率報價日，或省略它。"
+            visual += "\n市場資料日："+date+"\n"+json.dumps(logic,ensure_ascii=False)+source_note
+            raw_image,w,h = image_bytes(interact(MODELS["image"],visual,
+                {"type":"image","mime_type":"image/png","aspect_ratio":"4:3","image_size":"2K"}))
+            path = media / (stem+".png")
+            path.write_bytes(raw_image)
+            image = {"status":"ok","path":str(path.relative_to(ROOT)),"width":w,"height":h}
+            print(f"[PASS] Nano Banana image {w}x{h}",flush=True)
+        except Exception as e:
+            image["error"] = type(e).__name__ + ": " + str(e)[:160]
+            print("[WARN] Image trial failed; retain diagram fallback",flush=True)
     # Use the proven edge-tts implementation, isolated in a temporary root.
     # It cannot overwrite official audio or presenter records.
     reused_audio = reusable_audio(previous, date)
     if reused_audio:
         audio = reused_audio
-        print("[PASS] Reusing validated V2.2 audio for identical narration",flush=True)
+        print("[PASS] Reusing validated audio for identical narration",flush=True)
     else:
         audio = {"date":date,"audio_exists":False,"status":"failed"}
         try:
@@ -228,12 +314,16 @@ def main():
             audio = {"date":date,"audio_exists":False,"status":"failed"}
     manifest = {"date":date,"generated_at":datetime.now(legacy.TW_TZ).isoformat(),
                 "source_generated_at":payload.get("generated_at"),"source_quotes":quote_signature(report),
-                "models":MODELS,"logic":logic,"podcast":podcast,"image":image,"audio":audio}
+                "models":MODELS,"logic":logic,"podcast":podcast,"image":image,"audio":audio,
+                "input_fingerprint":input_fingerprint(payload,report),
+                "visual_fingerprint":visual_fingerprint()}
     # Publish manifest only after both text stages succeed.
     output_dir = "data/v2_ai_v23" if PREVIEW_VERSION == "2.3" else "data/v2_ai"
     manifest["preview_version"] = PREVIEW_VERSION
     legacy.write_json(ROOT/output_dir/(date+".json"),manifest)
     print(f"[RESULT] text=ok image={image['status']} audio={audio['status']}",flush=True)
+    if image["status"] != "ok" or audio["status"] != "ok":
+        print("::warning::V2 AI media incomplete; same-date fallback remains available",flush=True)
 
 def self_test():
     spec=schema({"x":"","rows":[{"n":1}]})
@@ -258,15 +348,34 @@ def self_test():
     validate_inputs(read(f"data/history/{date}.json"),read(f"data/market_quotes/{date}.json"),date)
     payload, report = read(f"data/history/{date}.json"), read(f"data/market_quotes/{date}.json")
     existing = reusable_candidate(payload, report, date)
-    if existing:
-        assert reusable_candidate(dict(payload, generated_at="wrong-batch"), report, date) is None
-        assert reusable_candidate(payload, report, "1900-01-01") is None
-        assert reusable_audio({"audio":{"date":date,"status":"ok","audio_exists":True,
-            "audio_file":"../invalid.mp3"}}, date) is None
+    fixture = {"date":date,"source_generated_at":payload["generated_at"],
+        "source_quotes":quote_signature(report),"models":MODELS,
+        "logic":{"pricing_assessment":{"one_sentence_takeaway":"test"}},
+        "podcast":{"segments":[1,2,3]},"preview_version":"2.3",
+        "input_fingerprint":input_fingerprint(payload,report)}
+    assert candidate_matches(fixture,payload,report,date)
+    assert candidate_matches(fixture,dict(payload,generated_at="new-fetch-time"),report,date)
+    changed = dict(payload,daily_summary=dict(payload["daily_summary"],headline="changed market headline"))
+    assert not candidate_matches(fixture,changed,report,date)
+    assert not candidate_matches(fixture,payload,report,"1900-01-01")
+    modified = dict(report,assets=[dict(a) for a in report["assets"]])
+    modified["assets"][0]["value"] += 1
+    assert not candidate_matches(fixture,payload,modified,date)
+    old = dict(fixture)
+    old.pop("input_fingerprint")
+    assert not candidate_matches(old,dict(payload,generated_at="wrong-batch"),report,date)
+    assert reusable_audio({"audio":{"date":date,"status":"ok","audio_exists":True,
+        "audio_file":"../invalid.mp3"}}, date) is None
+    assert reusable_image(dict(fixture,image={"status":"ok","path":"../invalid.png"}),date) is None
+    if existing and existing.get("preview_version") == "2.3" and existing.get("image",{}).get("status") == "ok":
+        assert reusable_image(existing,date) is not None or existing.get("visual_fingerprint") != visual_fingerprint()
+    print("[PASS] Same-content cache, changed inputs, date isolation and invalid media paths")
     print("[PASS] JSON validation, image format checks, source date and eight quotes")
 
 if __name__=="__main__":
     if "--self-test" in sys.argv:
         self_test()
+    elif "--prime-cache" in sys.argv:
+        prime_cache()
     else:
         main()

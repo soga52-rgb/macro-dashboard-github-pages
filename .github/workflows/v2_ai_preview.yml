@@ -2,12 +2,17 @@ name: Test V2.3 visual refinement
 
 on:
   workflow_dispatch:
+    inputs:
+      force_image:
+        description: "重新生成資訊圖表（額外圖片 API 費用）"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
 
 concurrency:
-  group: v2-ai-preview
+  group: macro-dashboard-publication
   cancel-in-progress: false
 
 jobs:
@@ -29,6 +34,7 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           V2_PREVIEW_VERSION: "2.3"
+          FORCE_V2_IMAGE: ${{ inputs.force_image }}
           GEMINI_PRICING_MODEL: gemini-4-carbon
           GEMINI_PRESENTER_MODEL: gemini-4-hydrogen
           GEMINI_IMAGE_MODEL: gemini-nano-banana-3
