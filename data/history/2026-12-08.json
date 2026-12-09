@@ -1,0 +1,64 @@
+{
+  "generated_at": "2026-12-09T14:20:28+08:00",
+  "source": "Google Sheets Today Daily Source",
+  "mode": "today_daily_source",
+  "data_status": "complete",
+  "daily_summary": {
+    "date": "2026-12-08",
+    "headline": "緊縮預期主導長端利率觀望",
+    "executive_summary": "市場聚焦聯準會決策前夕的升息預期，利差優勢推升美元走強並壓制金價。然而美國10年期公債殖利率在5%關卡呈現持平停滯，油價上行則增加能源成本修正因子，顯示長端債市在緊縮定價與高利率壓力下轉入觀望，跨資產傳導呈現部分連貫。",
+    "market_signals": [
+      "美債殖利率守5%",
+      "美元走強壓制金價",
+      "油價上行增添通膨"
+    ],
+    "macro_chain": "升息1碼預期發酵 → 美國10年期公債殖利率於5%關卡持平觀望 → 美元指數偏強走升至104.75 → 金價承壓下跌、日圓走弱，油價上行形成通膨修正因子",
+    "divergence": "今日核心主線為聯準會決策前的緊縮預期，推升美元並壓抑黃金；然而原油價格走高與美債10年期殖利率於5%關卡橫盤形成背離，原油上行暫列為通膨修正因子，債市是否重新定價仍待聯準會決議確認。",
+    "market_snapshot": "WTI｜82.28｜上行｜油價上行，增加能源成本與短期通膨預期的上行壓力；若非今日主線，應視為修正因子或並行訊號。\nUS10Y｜5.004%｜持平｜殖利率在5%整數關卡停滯，反映市場對緊縮路徑已提前定價並轉入觀望。\nDXY｜104.75｜走強｜升息預期與利差優勢支撐美元偏強，持續對日圓等亞洲貨幣帶來壓力。",
+    "news_evidence": [
+      "市場普遍預期聯準會即將升息1碼，緊縮預期推升美元指數徘徊於104.75高檔。",
+      "強美元與實質利率壓力促使金價回檔至3783.6美元，壓抑無孳息資產估值。",
+      "西德州原油升至82.28美元、布蘭特原油達90.72美元，推升能源成本但長端殖利率未即刻跟進反應。",
+      "美國10年期公債殖利率收於5.004%，整數大關面臨買盤支撐與決策前觀望情緒。"
+    ],
+    "watchpoints": [
+      "聯準會利率決議與會後聲明，關注是否釋出後續延續緊縮的鷹派政策路徑指引。",
+      "美國10年期公債殖利率能否有效站穩或突破5%關卡，牽動全球借貸成本重定價。",
+      "油價能否持續守在90美元上方，若能源價格續揚恐重新推升綜合通膨預期。"
+    ],
+    "visual_note": {
+      "title": "緊縮預期推升美元 美債殖利率卡位五趴關卡",
+      "file_id": "",
+      "url": "",
+      "model": "gemini-3.1-flash-image"
+    },
+    "news_narrative": {
+      "title": "高利率維持更久",
+      "support_level": "中",
+      "cards": [
+        {
+          "label": "驗證結果",
+          "text": "部分支持"
+        },
+        {
+          "label": "摘要",
+          "text": "市場聚焦聯準會決策前夕的升息預期，推升美元指數走強並壓制金價。然而美國10年期公債殖利率在5%關卡呈現持平停滯，油價同步上漲形成潛在通膨反向壓力，顯示長端債市在緊縮定價與高利率壓力下轉入觀望，傳導鏈呈現部分連貫。"
+        },
+        {
+          "label": "支持新聞",
+          "text": "1. 新聞重點：市場普遍預期聯準會即將升息1碼，推動美元指數徘徊於高檔，並使投資人擔憂明年可能延續緊縮路徑。\n2. 市場影響：推高美元指數並壓低黃金價格，同時限制了風險資產與商品市場的估值擴張空間。\n3. 驗證結論：強美元與金價下行支持了緊縮敘事，但美國10年期公債殖利率持平顯示長端定價已提前反映，驗證結論為部分支持。"
+        },
+        {
+          "label": "異常訊號",
+          "text": "1. 美國10年期公債殖利率未隨升息預期繼續走升，顯示利率在5%整數關卡面臨買盤支撐與觀望情緒，屬於緊縮傳導的修正因子。\n2. 油價走高本應推升通膨預期，但長端殖利率未見同步上揚，反映市場目前更重視聯準會政策決策而非能源價格短線波動。"
+        },
+        {
+          "label": "觀察重點",
+          "text": "1. 聯準會利率決議與會後聲明：觀察升息後是否釋出明年繼續緊縮的鷹派指引。\n2. 美國10年期公債殖利率在5%關卡的突破或回落方向，確認長端借貸成本是否進一步收緊。\n3. 油價上行趨勢能否延續，若能源價格持續走高恐重新點燃通膨預期並加劇債市壓力。"
+        }
+      ],
+      "news_links_json": "[\n  {\n    \"rank\": 1,\n    \"theme\": \"Fed Policy｜Fed / 聯準會\",\n    \"source\": \"鉅亨網\",\n    \"title\": \"〈紐約匯市〉美元徘徊21個月高點 市場等待Fed升息 - 鉅亨網\",\n    \"url\": \"https://news.google.com/rss/articles/CBMiT0FVX3lxTFBYTTJXcEVMa2pJdDhTQjBYSjc5ekJRODhIejNDMUlsVTQ1QzBqdTF1a09xMzJpOEZyb3AtVjdKZUpzaHBCWWJmMU5RN0dFV1k?oc=5\",\n    \"published_at\": \"Tue, 08 Dec 2026 21:56:56 GMT\",\n    \"score\": 116.4,\n    \"matched_keywords\": \"聯準會政策:fed | 變數:FED | 類型:DATA | 來源角色:CNYES_MACRO\"\n  },\n  {\n    \"rank\": 2,\n    \"theme\": \"Fed Policy｜Fed / 聯準會\",\n    \"source\": \"鉅亨網\",\n    \"title\": \"紐元下行風險升溫！紐西蘭央行今料升息1碼 鷹派指引存變數 - 鉅亨網\",\n    \"url\": \"https://news.google.com/rss/articles/CBMiT0FVX3lxTFBmbEg3ZTYtcmt4SjBjVmVvYV9fd2F3d1ZYMUpsZks0X1JoUjhfQ3phWThJbjRqSFRabFpVSHc0d0txcU9OZFlYbEl3WWc3OEk?oc=5\",\n    \"published_at\": \"Tue, 08 Dec 2026 21:31:33 GMT\",\n    \"score\": 116.4,\n    \"matched_keywords\": \"聯準會政策:fed | 變數:FED | 類型:DATA | 來源角色:CNYES_MACRO\"\n  },\n  {\n    \"rank\": 3,\n    \"theme\": \"Asset｜Gold / 黃金\",\n    \"source\": \"鉅亨網\",\n    \"title\": \"黃金下半年熄火該抱還該逃？富達經理人來台揭秘：這2件事仍是金價靠山 - 鉅亨網\",\n    \"url\": \"https://news.google.com/rss/articles/CBMiT0FVX3lxTE1nSzVxcnRXMHdQX05TcGROUEh2eFcyaE9BXzNQWkdjRFdfZ0xrSm5rZzRwZTY0OXFRbVhadmUzRDU5ZkY3NkljZ3Y5bzRBeEU?oc=5\",\n    \"published_at\": \"Tue, 08 Dec 2026 18:38:21 GMT\",\n    \"score\": 116.2,\n    \"matched_keywords\": \"能源與原物料:gold | 風險情緒／避險資金:gold | 變數:GOLD | 類型:DATA | 來源角色:CNYES_MACRO\"\n  },\n  {\n    \"rank\": 4,\n    \"theme\": \"Asset｜Gold / 黃金\",\n    \"source\": \"鉅亨網\",\n    \"title\": \"黃金站在十字路口3780 美元的暴風雨前夜#黃金#聯準會#升息#黃金價格 - 鉅亨網\",\n    \"url\": \"https://news.google.com/rss/articles/CBMiT0FVX3lxTE5nRUYxNEt5dXJ5MDYtWE92N3g2NnZrWTZGTGtnOU5PN3NXNnRWRVJITTFVT01pU05LUkdHQ19BMWlzNUJ1SnRkdjdhNDF2RlE?oc=5\",\n    \"published_at\": \"Tue, 08 Dec 2026 14:00:24 GMT\",\n    \"score\": 114.2,\n    \"matched_keywords\": \"能源與原物料:gold | 風險情緒／避險資金:gold | 變數:GOLD | 類型:DATA | 來源角色:CNYES_MACRO\"\n  },\n  {\n    \"rank\": 5,\n    \"theme\": \"Fed Policy｜Fed / 聯準會\",\n    \"source\": \"鉅亨網\",\n    \"title\": \"Fed真正難題在後頭！本周升息1碼幾成定局 美銀估明年再升2次、學者警告鑄大錯 - 鉅亨網\",\n    \"url\": \"https://news.google.com/rss/articles/CBMiT0FVX3lxTE4wRHJ0ZFVNNmVyZXd4b2JBbEdvTGN1Q00xYUx6aHh5OWwzbmdfUnltVmI3djI4X05pWk4yTm1OM25OU05BRngtNTlHVlVwTUk?oc=5\",\n    \"published_at\": \"Tue, 08 Dec 2026 16:00:45 GMT\",\n    \"score\": 112.4,\n    \"matched_keywords\": \"聯準會政策:fed | 變數:FED | 類型:DATA | 來源角色:CNYES_MACRO\"\n  },\n  {\n    \"rank\": 6,\n    \"theme\": \"Fed Policy｜Fed / 聯準會\",\n    \"source\": \"鉅亨網\",\n    \"title\": \"美股開盤／三大指數反彈市場等Fed決策 - 鉅亨網\",\n    \"url\": \"https://news.google.com/rss/articles/CBMiT0FVX3lxTE1URDhYdE82OW9CQkI5dFUycXVMRDNOak42bFRsREppaXVlbVV2YnowYVlqck56Uktocm9XVkYzU3RfaGx6aDlLMFVfWjczYlk?oc=5\",\n    \"published_at\": \"Tue, 08 Dec 2026 15:00:07 GMT\",\n    \"score\": 112.4,\n    \"matched_keywords\": \"聯準會政策:fed | 變數:FED | 類型:DATA | 來源角色:CNYES_MACRO\"\n  },\n  {\n    \"rank\": 7,\n    \"theme\": \"Fed Policy｜Fed / 聯準會\",\n    \"source\": \"MarketWatch\",\n    \"title\": \"U.S. Stocks Up Ahead of Fed Decision -- Update - MarketWatch\",\n    \"url\": \"https://news.google.com/rss/articles/CBMioAFBVV95cUxOV09Da285OWpMRUF6cUdrOXJfQnlZdFc3QWdSb0wzUV9PWDVLMURpWTRLdktwUTRKWEx0eW9idmFYd0J2Wk5jSmxSd09oQnVVM3hkVkFXazhkekwyQVRvYmI3RXhkWDgxQmdTZVFoS3pXOWlqb3dyWHdHSTBsdXdSNEtleXl0eW9xLTBZbFc4c3JYSjdXV1hGMVF5blBCalpR?oc=5\",\n    \"published_at\": \"Tue, 08 Dec 2026 21:45:00 GMT\",\n    \"score\": 109.4,\n    \"matched_keywords\": \"聯準會政策:fed | 變數:FED | 類型:REACTION | 來源角色:MARKET_REACTION\"\n  },\n  {\n    \"rank\": 8,\n    \"theme\": \"FX｜Dollar / FX / 美元與匯率\",\n    \"source\": \"鉅亨網\",\n    \"title\": \"〈紐約匯市〉美元走軟 市場已預期Fed本週升息 - 鉅亨網\",\n    \"url\": \"https://news.google.com/rss/articles/CBMiT0FVX3lxTE1sdFM2NjZ5enR3NEFtTGJtRldnbDhXajZ0TDZ2X19VMzNObEJ2OWdQc1phQkxkYko2T3hlVUVkSlZHYk41WUdsaGxxQnVKYm8?oc=5\",\n    \"published_at\": \"Mon, 07 Dec 2026 21:31:59 GMT\",\n    \"score\": 108.6,\n    \"matched_keywords\": \"聯準會政策:fed | 美元與亞洲匯率:dollar | 變數:DOLLAR_FX | 類型:DATA | 來源角色:CNYES_MACRO\"\n  }\n]"
+    },
+    "raw_daily_summary_package": "日期：2026-12-08\n今日主線：緊縮預期主導長端利率觀望\n\nExecutive Summary：\n市場聚焦聯準會決策前夕的升息預期，利差優勢推升美元走強並壓制金價。然而美國10年期公債殖利率在5%關卡呈現持平停滯，油價上行則增加能源成本修正因子，顯示長端債市在緊縮定價與高利率壓力下轉入觀望，跨資產傳導呈現部分連貫。\n\n今日核心訊號：\n- 美債殖利率守5%\n- 美元走強壓制金價\n- 油價上行增添通膨\n\n核心資產重點：\nWTI｜82.28｜上行｜油價上行，增加能源成本與短期通膨預期的上行壓力；若非今日主線，應視為修正因子或並行訊號。\nUS10Y｜5.004%｜持平｜殖利率在5%整數關卡停滯，反映市場對緊縮路徑已提前定價並轉入觀望。\nDXY｜104.75｜走強｜升息預期與利差優勢支撐美元偏強，持續對日圓等亞洲貨幣帶來壓力。\n\n矛盾 / 背離：\n今日核心主線為聯準會決策前的緊縮預期，推升美元並壓抑黃金；然而原油價格走高與美債10年期殖利率於5%關卡橫盤形成背離，原油上行暫列為通膨修正因子，債市是否重新定價仍待聯準會決議確認。\n\n總經傳導鏈：\n升息1碼預期發酵 → 美國10年期公債殖利率於5%關卡持平觀望 → 美元指數偏強走升至104.75 → 金價承壓下跌、日圓走弱，油價上行形成通膨修正因子\n\n新聞佐證：\n- 市場普遍預期聯準會即將升息1碼，緊縮預期推升美元指數徘徊於104.75高檔。\n- 強美元與實質利率壓力促使金價回檔至3783.6美元，壓抑無孳息資產估值。\n- 西德州原油升至82.28美元、布蘭特原油達90.72美元，推升能源成本但長端殖利率未即刻跟進反應。\n- 美國10年期公債殖利率收於5.004%，整數大關面臨買盤支撐與決策前觀望情緒。\n\n待觀察問題：\n- 聯準會利率決議與會後聲明，關注是否釋出後續延續緊縮的鷹派政策路徑指引。\n- 美國10年期公債殖利率能否有效站穩或突破5%關卡，牽動全球借貸成本重定價。\n- 油價能否持續守在90美元上方，若能源價格續揚恐重新推升綜合通膨預期。"
+  }
+}
