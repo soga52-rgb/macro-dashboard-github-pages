@@ -26,3 +26,5 @@ a{color:#286753;text-underline-offset:3px;overflow-wrap:anywhere}.pill,select{bo
 .quote-missing{background:#f8f9f8;color:var(--muted)}.quote-missing strong{color:#a0aaa5}.quote-note{font-size:13px;color:var(--muted);margin-top:12px}
 @media(max-width:900px){.market-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:400px){.market-cards{grid-template-columns:1fr}.market-cards .metric>span:first-child{min-height:0}}
+
+.generated-visual{display:block;max-width:100%;height:auto;border-radius:14px;margin:8px auto}.panel [hidden]{display:none!important}

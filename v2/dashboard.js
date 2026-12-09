@@ -20,14 +20,14 @@ function listHTML(a){return arr(a).length?'<ul class="list">'+arr(a).map(x=>'<li
 
 function nodeIcon(k){const p={inflation:'<path d="M20 3C20 3 8 17 8 24a12 12 0 0 0 24 0C32 17 20 3 20 3Z"/><path d="M15 26c0 4 3 6 6 6"/>',rate:'<path d="M5 33V8m0 25h30M10 27l8-10 8 4 9-13m-9 0h9v9"/>',dollar:'<circle cx="20" cy="20" r="15"/><path d="M20 10v20m6-16h-8a4 4 0 0 0 0 8h4a4 4 0 0 1 0 8h-8" transform="translate(0 -2)"/>'};return '<svg class="sketch-icon" viewBox="0 0 40 40" aria-hidden="true">'+p[k]+'</svg>'}
 
-function render(d,logic,podcast,audio,date,quoteData){
+function render(d,logic,podcast,audio,date,quoteData,isTrial=false){
  const m=metrics(d),l=logic||{},assessment=l.pricing_assessment||{},inf=l.inflation_expectation?.summary||{},rate=l.rate_pricing||{},dollar=l.dollar_pricing||{},gold=l.gold_pricing||{},fx=l.asia_fx_pricing||{},contr=l.market_contradiction||{};
  const us=m.find(x=>x.name==="US10Y"),dx=m.find(x=>x.name==="DXY"),oil=m.find(x=>x.name==="WTI");
  const quotePanel=renderMarketQuotes(quoteData,m,date);
  const nodes=[["inflation","通膨預期",direction(inf.overall_direction)],["rate","利率定價",us?us.value+" · "+us.direction:direction(rate.direction)],["dollar","美元指數",dx?dx.value+" · "+dx.direction:direction(dollar.direction)]];
  const diagram=nodes.map((n,i)=>(i?'<div class="sketch-arrow" aria-hidden="true">⇢</div>':'')+'<div class="sketch-node">'+nodeIcon(n[0])+'<b>'+esc(n[1])+'</b><strong>'+esc(n[2])+'</strong></div>').join("");
  const chips=[];if(oil)chips.push("WTI "+oil.value+" "+oil.direction);if(gold.direction&&gold.direction!=="unclear")chips.push("黃金 "+direction(gold.direction));for(const [k,v] of Object.entries({twd:"台幣",jpy:"日圓",krw:"韓圜"})){const f=fx[k];if(f?.reaction&&f.consistent_with_dollar_pressure!=="unclear"&&Array.from(f.reaction).length<=10)chips.push(v+" "+f.reaction)}
- const validAudio=audio?.date===date&&audio.audio_exists===true&&Number(audio.duration_seconds)>0&&audio.audio_file==="assets/audio/daily_ai_presenter_"+date+".mp3";
+ const validAudio=audio?.date===date&&audio.audio_exists===true&&Number(audio.duration_seconds)>0&&(isTrial?validPreviewMedia(audio.audio_file,date,"mp3"):audio.audio_file==="assets/audio/daily_ai_presenter_"+date+".mp3");
  const transcript=arr(podcast?.segments).map(x=>x.narration||x.text||"").filter(Boolean).join("\n\n")||podcast?.full_script||"";
  let links=[];try{links=arr(JSON.parse(d.news_narrative?.news_links_json||"[]"))}catch{}
  const news=links.slice(0,10).map(n=>{const href=safeLink(n.url);return '<article><small>'+esc(n.source||"新聞來源")+'</small><div>'+(href?'<a href="'+esc(href)+'" target="_blank" rel="noopener noreferrer">'+esc(n.title)+'</a>':esc(n.title))+'</div></article>'}).join("");
@@ -42,19 +42,49 @@ function render(d,logic,podcast,audio,date,quoteData){
 
 async function getJSON(path){const r=await fetch(path,{cache:"no-store"});if(!r.ok)throw Error("HTTP "+r.status+" "+path);return r.json()}
 
+function validCandidate(c,payload,report,date){
+ return c?.date===date&&c.source_generated_at===payload?.generated_at&&report?.date===date&&Array.isArray(report.assets)&&
+  JSON.stringify(c.source_quotes)===JSON.stringify(report.assets.map(a=>[a.code,a.quote_date,a.value,a.change??null]))&&
+  c.models?.pricing==="gemini-4-carbon"&&c.models?.presenter==="gemini-4-hydrogen"&&c.models?.image==="gemini-nano-banana-3"&&
+  !!c.logic?.pricing_assessment?.one_sentence_takeaway&&Array.isArray(c.podcast?.segments)&&c.podcast.segments.length>=3;
+}
+
+function validPreviewMedia(path,date,extension){
+ return typeof path==="string"&&new RegExp("^assets/v2_ai/"+date+"-[a-zA-Z0-9-]+\\."+extension+"$").test(path);
+}
+
+function attachPreviewImage(host,c,date){
+ if(c.image?.status!=="ok"||!validPreviewMedia(c.image.path,date,"png"))return;
+ const fallback=host.querySelector(".sketch");
+ if(!fallback)return;
+ const note=fallback.nextElementSibling;
+ const image=document.createElement("img");
+ image.className="generated-visual";image.alt="Nano Banana 3 市場傳導圖解，AI 生成，待核對文字及數字。";
+ const label=document.createElement("p");label.className="quote-note";label.textContent="Nano Banana 3 · AI 生成試作，文字及數字待人工核對。";label.hidden=true;
+ image.hidden=true;
+ image.addEventListener("load",()=>{fallback.hidden=true;if(note)note.hidden=true;image.hidden=false;label.hidden=false});
+ image.addEventListener("error",()=>{image.remove();label.remove()});
+ fallback.after(image,label);image.src="../"+c.image.path;
+}
+
 async function start(){
  const status=document.getElementById("status"),select=document.getElementById("dates"),host=document.getElementById("dashboard"),dateLabel=document.getElementById("date-label");
+ const trial=new URLSearchParams(location.search).get('ai')==='v2.2';
+ if(trial)document.querySelector('.eyebrow').textContent='DAILY MACRO DASHBOARD · V2.2 AI PREVIEW';
  let seq=0;
  async function show(date){
   if(!dateOK(date))return;const token=++seq;status.textContent="讀取 "+date+" 市場資料…";status.classList.remove("error");host.replaceChildren();
   const paths=["../data/history/"+date+".json","../data/macro_pricing_logic/"+date+".json","../data/presenter_guides/"+date+".json","../data/presenter_guides/"+date+"_audio.json","../data/market_quotes/"+date+".json"];
+  if(trial)paths.push("../data/v2_ai/"+date+".json");
   const results=await Promise.allSettled(paths.map(getJSON));if(token!==seq)return;
   const vals=results.map(x=>x.status==="fulfilled"?x.value:null);const d=vals[0]?.daily_summary;
   if(!d||d.date!==date){status.textContent="無法讀取該日市場資料。請選擇其他日期。";status.classList.add("error");return}
   const l=sameDate(vals[1],date),p=sameDate(vals[2],date),a=sameDate(vals[3],date);
-  host.innerHTML=render(d,l?.logic,p?.podcast,a,date,sameDate(vals[4],date));bindMarketCharts(host);dateLabel.textContent=date+" · 市場資料日";
+  const c=trial&&validCandidate(vals[5],vals[0],vals[4],date)?vals[5]:null;
+  host.innerHTML=render(d,c?c.logic:l?.logic,c?c.podcast:p?.podcast,c?c.audio:a,date,sameDate(vals[4],date),!!c);bindMarketCharts(host);dateLabel.textContent=date+" · 市場資料日";
+  if(c)attachPreviewImage(host,c,date);
   const player=host.querySelector("audio");if(player)player.addEventListener("error",()=>{player.hidden=true;document.getElementById("audio-warning").hidden=false});
-  status.textContent=(!l||!p||!a)?"部分資料未提供；已顯示可取得的同日資料。":"";
+  status.textContent=trial?(c?"V2.2 AI 試作｜Carbon 分析 · Hydrogen 導讀 · "+(c.image?.status==="ok"?"Nano Banana 3 圖片已生成（待核對）":"圖解備援")+" · "+(c.audio?.audio_exists?"語音已生成":"語音備援文稿"):"V2.2 同批試作尚未生成或來源已更新，目前顯示 V2.1。"):(!l||!p||!a)?"部分資料未提供；已顯示可取得的同日資料。":"";
  }
  try{const meta=await getJSON("../data/latest_meta.json");if(!dateOK(meta.date))throw Error("Invalid date");
   const dates=[...new Set([meta.date,...arr(meta.history_dates)])].filter(dateOK).sort().reverse();
