@@ -1095,6 +1095,10 @@ a{overflow-wrap:anywhere;word-break:break-word}
 
 <!-- GITHUB_AI_PRESENTER_START -->
 <style id="github-ai-presenter-style-v7">
+.github-ai-podcast-v7 [hidden]{display:none!important}
+.github-ai-podcast-transcript-v7{margin:12px 0 2px;line-height:1.8;font-size:16px;white-space:pre-wrap;overflow-wrap:anywhere;color:#172033}
+.github-ai-podcast-transcript-v7 summary{cursor:pointer;font-weight:750}
+.github-ai-podcast-v7:has(.github-ai-podcast-transcript-v7:not([hidden])){border-radius:18px}
 .github-ai-podcast-v7{max-width:980px;margin:0 auto 14px;padding:12px 18px;background:#fff;border:1px solid var(--theme-border,#E6CFA5);border-radius:999px;box-shadow:0 8px 22px rgba(15,23,42,.03)}
 .github-ai-podcast-row-v7{display:flex;align-items:center;justify-content:space-between;gap:16px}
 .github-ai-podcast-left-v7{display:flex;align-items:center;gap:12px;min-width:0;flex:1}
@@ -1112,9 +1116,18 @@ a{overflow-wrap:anywhere;word-break:break-word}
       <div class="github-ai-podcast-title-v7">AI 市場導讀</div>
     </div>
     <div class="github-ai-podcast-controls-v7">
-      <audio class="github-ai-podcast-audio-v7" controls preload="metadata" src="assets/audio/daily_ai_presenter_2026-12-08.mp3"></audio>
+      <audio class="github-ai-podcast-audio-v7" controls preload="metadata" src="assets/audio/daily_ai_presenter_2026-12-08.mp3" onerror="this.style.display='none';this.nextElementSibling.hidden=false;this.closest('section').querySelector('details').hidden=false"></audio><span class="github-ai-podcast-pending-v7" hidden>語音暫時無法提供</span>
     </div>
   </div>
+  <details class="github-ai-podcast-transcript-v7" hidden><summary>閱讀市場導讀文稿</summary>歡迎收聽今天的總經市場導讀。當原油價格走高，西德州原油來到 82.28 美元，同時市場普遍預期聯準會即將升息 1 碼，為什麼美國 10 年期公債殖利率，卻反而卡在 5% 的整數大關停滯不前？今天我們就來拆解這個跨資產傳導上的有趣斷點。
+
+如果按照標準的基準傳導邏輯，當升息 1 碼的預期發酵，加上原油走高增添通膨壓力時，債券殖利率通常應該跟隨上行。在匯市與大宗商品端，我們確實看到了劇本的演出：升息預期帶動利差優勢，推升美元指數走強至 104.75 高檔，日圓同步承壓走弱；而在強勢美元與實質利率壓力下，無孳息的金價則承壓回檔至 3783.6 美元。
+
+然而，傳導鏈在長端債市出現了斷點。西德州原油大漲至 82.28 美元、布蘭特原油更達到 90.72 美元，能源成本上揚理論上會推升通膨預期，但美國 10 年期公債殖利率今日卻僅收在 5.004%，在 5% 關卡呈現橫盤持平，並未即刻跟進油價的上揚。
+
+市場目前較像在定價什麼？首先，長端債市在 5% 整數大關附近吸引了買盤支撐，抑止了殖利率進一步攀升；其次，市場先前可能已提前定價了緊縮路徑，在聯準會決策前夕轉入觀望。因此，油價上行目前暫時被視為並行的通膨修正因子，尚未能強行帶動長端殖利率向上突破。
+
+總體來看，今日市場主線由聯準會決策前夕的緊縮預期主導，支撐美元偏強並壓制金價，而長端債市則在 5% 關卡橫盤觀望。後續請重點關注聯準會利率決議是否釋出鷹派指引、10 年期美債殖利率能否站穩 5% 關卡，以及布蘭特原油能否持續守在 90 美元上方。感謝您的收聽，我們下次見。</details>
 </section>
 <!-- GITHUB_AI_PRESENTER_END -->
 
