@@ -19,6 +19,8 @@ import json
 import os
 import re
 import sys
+import time
+import math
 import urllib.request
 import urllib.error
 from datetime import datetime, timezone, timedelta
@@ -800,75 +802,109 @@ async def synthesize_daily_presenter_audio(
     await communicate.save(str(out_path))
 
 
+def audio_duration(path: Path) -> float | None:
+    """Return playable MP3 duration, or None for missing/invalid audio."""
+    try:
+        from mutagen import MutagenError
+        from mutagen.mp3 import MP3
+    except ImportError:
+        return None
+    try:
+        if not path.is_file() or path.stat().st_size < 1024:
+            return None
+        duration = float(MP3(path).info.length)
+        return duration if math.isfinite(duration) and duration > 0 else None
+    except (OSError, ValueError, MutagenError):
+        return None
+
+
 def maybe_generate_daily_presenter_audio(current_date: str, podcast: Dict[str, Any]) -> Dict[str, Any]:
-    """
-    Generate daily presenter MP3 before HTML injection.
-
-    inject_ai_presenter() checks whether assets/audio/daily_ai_presenter_YYYY-MM-DD.mp3
-    already exists. Running this before HTML generation makes the player appear
-    immediately in the same workflow run.
-    """
-    AUDIO_DIR = ROOT / "assets" / "audio"
-    out_path = AUDIO_DIR / f"daily_ai_presenter_{current_date}.mp3"
-
+    out_path = ROOT / "assets" / "audio" / f"daily_ai_presenter_{current_date}.mp3"
+    temp_path = out_path.with_suffix(".tmp.mp3")
     voice = os.environ.get("DAILY_TTS_VOICE", "zh-TW-YunJheNeural").strip() or "zh-TW-YunJheNeural"
+    backup_voice = "zh-TW-HsiaoChenNeural" if voice != "zh-TW-HsiaoChenNeural" else "zh-TW-YunJheNeural"
     rate = os.environ.get("DAILY_TTS_RATE", "-8%").strip() or "-8%"
     volume = os.environ.get("DAILY_TTS_VOLUME", "+0%").strip() or "+0%"
     pitch = os.environ.get("DAILY_TTS_PITCH", "-5Hz").strip() or "-5Hz"
-
+    duration = audio_duration(out_path)
     meta = {
         "generated_at": datetime.now(TW_TZ).isoformat(timespec="seconds"),
         "date": current_date,
         "audio_file": str(out_path.relative_to(ROOT)),
-        "audio_exists": out_path.exists(),
+        "audio_exists": duration is not None,
         "audio_generated_this_run": False,
         "enabled": daily_tts_enabled(),
         "voice": voice,
         "rate": rate,
         "volume": volume,
         "pitch": pitch,
+        "duration_seconds": duration,
+        "attempts": [],
         "status": "pending",
     }
-
-    if not daily_tts_enabled():
+    if not meta["enabled"]:
         meta["status"] = "disabled"
         return meta
-
-    if out_path.exists() and not daily_tts_force_rebuild():
-        meta["audio_exists"] = True
-        meta["status"] = "skipped_existing"
+    try:
+        import mutagen
+    except ModuleNotFoundError as exc:
+        meta.update(status="audio_validation_not_installed", error=str(exc))
         return meta
-
+    if duration is not None and not daily_tts_force_rebuild():
+        meta["status"] = "skipped_existing"
+        try:
+            previous = json.loads((PRESENTER_DIR / f"{current_date}_audio.json").read_text(encoding="utf-8"))
+            meta["voice"] = previous.get("voice")
+        except (OSError, ValueError, AttributeError):
+            meta["voice"] = None
+        return meta
     tts_script = build_daily_tts_script(podcast)
     if not tts_script:
         meta["status"] = "skipped_no_text"
         return meta
 
     try:
-        print(f"[INFO] Generating daily presenter audio: {out_path}")
-        asyncio.run(
-            synthesize_daily_presenter_audio(
-                text=tts_script,
-                out_path=out_path,
-                voice=voice,
-                rate=rate,
-                volume=volume,
-                pitch=pitch,
-            )
-        )
-        meta["audio_exists"] = out_path.exists()
-        meta["audio_generated_this_run"] = True
-        meta["status"] = "ok"
-        print(f"[OK] Created daily presenter audio: {out_path}")
-    except ModuleNotFoundError as exc:
-        meta["status"] = "edge_tts_not_installed"
-        meta["error"] = str(exc)
-        print("WARN: edge-tts is not installed; daily audio skipped.", file=sys.stderr)
-    except Exception as exc:
-        meta["status"] = "failed"
-        meta["error"] = str(exc)
-        print(f"WARN: daily audio generation failed: {exc}", file=sys.stderr)
-
+        if duration is None:
+            out_path.unlink(missing_ok=True)
+        for delay, attempt_voice in [(0, voice), (15, voice), (30, voice), (60, backup_voice)]:
+            if delay:
+                time.sleep(delay)
+            meta["voice"] = attempt_voice
+            attempt = {"voice": attempt_voice, "status": "pending"}
+            meta["attempts"].append(attempt)
+            try:
+                temp_path.unlink(missing_ok=True)
+                print(f"[INFO] Generating daily presenter audio: {attempt_voice}")
+                asyncio.run(asyncio.wait_for(synthesize_daily_presenter_audio(
+                    text=tts_script, out_path=temp_path, voice=attempt_voice,
+                    rate=rate, volume=volume, pitch=pitch,
+                ), timeout=120))
+                duration = audio_duration(temp_path)
+                if duration is None:
+                    raise RuntimeError("Generated MP3 is empty or invalid")
+                temp_path.replace(out_path)
+                attempt["status"] = "ok"
+                meta.pop("error", None)
+                meta.update(audio_exists=True, audio_generated_this_run=True,
+                            duration_seconds=duration, status="ok")
+                print(f"[OK] Created daily presenter audio: {out_path}")
+                return meta
+            except ModuleNotFoundError as exc:
+                attempt.update(status="failed", error=str(exc))
+                meta.update(status="edge_tts_not_installed", error=str(exc))
+                break
+            except Exception as exc:
+                error = f"{type(exc).__name__}: {exc}"
+                attempt.update(status="failed", error=error)
+                meta.update(status="failed", error=error)
+                print(f"WARN: daily audio generation failed ({attempt_voice}): {error}", file=sys.stderr)
+            finally:
+                temp_path.unlink(missing_ok=True)
+    except OSError as exc:
+        meta.update(status="failed", error=str(exc))
+        print(f"WARN: daily audio file operation failed: {exc}", file=sys.stderr)
+    meta["duration_seconds"] = audio_duration(out_path)
+    meta["audio_exists"] = meta["duration_seconds"] is not None
     return meta
 
 # =============================================================================
@@ -881,14 +917,22 @@ def inject_ai_presenter(html: str, podcast: Dict[str, Any], current_date: str, i
     audio_file = ROOT / "assets" / "audio" / f"daily_ai_presenter_{current_date}.mp3"
     audio_src = ("../assets/audio/" if is_history else "assets/audio/") + f"daily_ai_presenter_{current_date}.mp3"
 
-    if audio_file.exists():
-        player_html = f'<audio class="github-ai-podcast-audio-v7" controls preload="metadata" src="{escape_html(audio_src)}"></audio>'
+    has_audio = audio_duration(audio_file) is not None
+    if has_audio:
+        player_html = f"""<audio class="github-ai-podcast-audio-v7" controls preload="metadata" src="{escape_html(audio_src)}" onerror="this.style.display='none';this.nextElementSibling.hidden=false;this.closest('section').querySelector('details').hidden=false"></audio><span class="github-ai-podcast-pending-v7" hidden>語音暫時無法提供</span>"""
     else:
-        player_html = '<span class="github-ai-podcast-pending-v7">語音尚未產生</span>'
+        player_html = '<span class="github-ai-podcast-pending-v7">語音暫時無法提供</span>'
+
+    transcript = escape_html(build_daily_tts_script(podcast)) or "目前尚無導讀文稿。"
+    transcript_hidden = " hidden" if has_audio else ""
 
     presenter = f"""
 <!-- GITHUB_AI_PRESENTER_START -->
 <style id="github-ai-presenter-style-v7">
+.github-ai-podcast-v7 [hidden]{{display:none!important}}
+.github-ai-podcast-transcript-v7{{margin:12px 0 2px;line-height:1.8;font-size:16px;white-space:pre-wrap;overflow-wrap:anywhere;color:#172033}}
+.github-ai-podcast-transcript-v7 summary{{cursor:pointer;font-weight:750}}
+.github-ai-podcast-v7:has(.github-ai-podcast-transcript-v7:not([hidden])){{border-radius:18px}}
 .github-ai-podcast-v7{{max-width:980px;margin:0 auto 14px;padding:12px 18px;background:#fff;border:1px solid var(--theme-border,#E6CFA5);border-radius:999px;box-shadow:0 8px 22px rgba(15,23,42,.03)}}
 .github-ai-podcast-row-v7{{display:flex;align-items:center;justify-content:space-between;gap:16px}}
 .github-ai-podcast-left-v7{{display:flex;align-items:center;gap:12px;min-width:0;flex:1}}
@@ -909,6 +953,7 @@ def inject_ai_presenter(html: str, podcast: Dict[str, Any], current_date: str, i
       {player_html}
     </div>
   </div>
+  <details class="github-ai-podcast-transcript-v7"{transcript_hidden}><summary>閱讀市場導讀文稿</summary>{transcript}</details>
 </section>
 <!-- GITHUB_AI_PRESENTER_END -->
 """
