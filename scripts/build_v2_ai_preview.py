@@ -133,12 +133,11 @@ def main():
     if not logic["pricing_assessment"]["one_sentence_takeaway"].strip():
         raise RuntimeError("Empty pricing conclusion")
     print("[PASS] Carbon returned compatible JSON",flush=True)
-    podcast_spec = schema({"title":"","summary":"","duration_target_seconds":180,
+    podcast_spec = schema({"podcast":{"title":"","summary":"","duration_target_seconds":180,
         "segments":[{"title":"","narration":"","pause_after_seconds":0.8}],
-        "full_script":"","tts_notes":{}})
-    # The existing prompt describes a podcast wrapper; explicitly request bare object.
-    raw = model_json(MODELS["presenter"],legacy.presenter_prompt(logic,payload)+source_note+
-        "\n輸出 podcast 物件本身，不加外層 podcast 欄位。",podcast_spec)
+        "full_script":"","tts_notes":{"tone":"","speaking_rate":"","pause_style":"","number_reading":""}}})
+    raw = model_json(MODELS["presenter"],legacy.presenter_prompt(logic,payload)+source_note,
+                     podcast_spec)["podcast"]
     if len(raw["segments"])<3 or any(not s["narration"].strip() for s in raw["segments"]):
         raise RuntimeError("Presenter script incomplete")
     podcast = legacy.normalize_podcast(raw,legacy.fallback_presenter_podcast(logic,payload))

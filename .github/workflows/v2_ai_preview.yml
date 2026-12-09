@@ -41,7 +41,10 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/v2_ai assets/v2_ai
+          git add data/v2_ai
+          if [ -n "$(find assets/v2_ai -type f -print -quit)" ]; then
+            git add assets/v2_ai
+          fi
           git diff --cached --quiet && exit 0
           git commit -m "Publish V2.2 Gemini model trial"
           git push
