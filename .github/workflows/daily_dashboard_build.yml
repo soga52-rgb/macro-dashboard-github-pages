@@ -42,6 +42,10 @@ jobs:
           FORCE_REBUILD_DAILY_AUDIO: "false"
         run: python scripts/build_daily_dashboard.py
 
+      - name: Export V2 market quotes
+        continue-on-error: true
+        run: node scripts/export_market_quotes.mjs
+
       - name: Commit generated site
         run: |
           git config user.name "github-actions[bot]"
