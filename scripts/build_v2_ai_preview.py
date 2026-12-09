@@ -15,6 +15,7 @@ from PIL import Image
 import build_daily_dashboard as legacy
 
 ROOT = Path(__file__).resolve().parents[1]
+PREVIEW_VERSION = os.getenv("V2_PREVIEW_VERSION", "2.2")
 MODELS = {
     "pricing": os.getenv("GEMINI_PRICING_MODEL", "gemini-4-carbon"),
     "presenter": os.getenv("GEMINI_PRESENTER_MODEL", "gemini-4-hydrogen"),
@@ -113,6 +114,37 @@ def image_bytes(response):
         im.convert("RGB").save(out,format="PNG",optimize=True)
         return out.getvalue(),w,h
 
+def reusable_candidate(payload, report, date):
+    if PREVIEW_VERSION != "2.3":
+        return None
+    try:
+        candidate = read(f"data/v2_ai/{date}.json")
+    except (OSError, ValueError):
+        return None
+    if (candidate.get("date") != date
+            or not payload.get("generated_at")
+            or candidate.get("source_generated_at") != payload.get("generated_at")
+            or candidate.get("source_quotes") != quote_signature(report)
+            or candidate.get("models") != MODELS):
+        return None
+    if not candidate.get("logic", {}).get("pricing_assessment", {}).get("one_sentence_takeaway"):
+        return None
+    if len(candidate.get("podcast", {}).get("segments", [])) < 3:
+        return None
+    return candidate
+
+def reusable_audio(candidate, date):
+    audio = candidate.get("audio", {}) if candidate else {}
+    path = audio.get("audio_file", "")
+    if (audio.get("date") == date and audio.get("status") == "ok"
+            and audio.get("audio_exists") is True
+            and isinstance(path, str)
+            and re.fullmatch(r"assets/v2_ai/" + re.escape(date) + r"-[a-zA-Z0-9-]+\.mp3", path)):
+        duration = legacy.audio_duration(ROOT / path)
+        if duration is not None:
+            return dict(audio, duration_seconds=duration, audio_generated_this_run=False)
+    return None
+
 def main():
     date = read("data/latest_meta.json")["date"]
     if not re.fullmatch(r"\d{4}-\d{2}-\d{2}",date):
@@ -127,21 +159,26 @@ def main():
         "quote_date 是來源報價日；不同日期的匯率僅作非同步驗證，"
         "不能宣稱為同日收盤反應或推斷未證實因果。不得把資料缺失解讀為持平。\n"
         + json.dumps(quotes,ensure_ascii=False))
-    old_logic = read(f"data/macro_pricing_logic/{date}.json")["logic"]
-    logic = model_json(MODELS["pricing"],legacy.pricing_prompt(payload)+source_note,
-                       schema(old_logic))
-    if not logic["pricing_assessment"]["one_sentence_takeaway"].strip():
-        raise RuntimeError("Empty pricing conclusion")
-    print("[PASS] Carbon returned compatible JSON",flush=True)
-    podcast_spec = schema({"podcast":{"title":"","summary":"","duration_target_seconds":180,
-        "segments":[{"title":"","narration":"","pause_after_seconds":0.8}],
-        "full_script":"","tts_notes":{"tone":"","speaking_rate":"","pause_style":"","number_reading":""}}})
-    raw = model_json(MODELS["presenter"],legacy.presenter_prompt(logic,payload)+source_note,
-                     podcast_spec)["podcast"]
-    if len(raw["segments"])<3 or any(not s["narration"].strip() for s in raw["segments"]):
-        raise RuntimeError("Presenter script incomplete")
-    podcast = legacy.normalize_podcast(raw,legacy.fallback_presenter_podcast(logic,payload))
-    print("[PASS] Hydrogen returned compatible podcast JSON",flush=True)
+    previous = reusable_candidate(payload, report, date)
+    if previous:
+        logic, podcast = previous["logic"], previous["podcast"]
+        print("[PASS] Reusing V2.2 analysis and presenter for identical source batch",flush=True)
+    else:
+        old_logic = read(f"data/macro_pricing_logic/{date}.json")["logic"]
+        logic = model_json(MODELS["pricing"],legacy.pricing_prompt(payload)+source_note,
+                           schema(old_logic))
+        if not logic["pricing_assessment"]["one_sentence_takeaway"].strip():
+            raise RuntimeError("Empty pricing conclusion")
+        print("[PASS] Carbon returned compatible JSON",flush=True)
+        podcast_spec = schema({"podcast":{"title":"","summary":"","duration_target_seconds":180,
+            "segments":[{"title":"","narration":"","pause_after_seconds":0.8}],
+            "full_script":"","tts_notes":{"tone":"","speaking_rate":"","pause_style":"","number_reading":""}}})
+        raw = model_json(MODELS["presenter"],legacy.presenter_prompt(logic,payload)+source_note,
+                         podcast_spec)["podcast"]
+        if len(raw["segments"])<3 or any(not s["narration"].strip() for s in raw["segments"]):
+            raise RuntimeError("Presenter script incomplete")
+        podcast = legacy.normalize_podcast(raw,legacy.fallback_presenter_podcast(logic,payload))
+        print("[PASS] Hydrogen returned compatible podcast JSON",flush=True)
     media = ROOT / "assets/v2_ai"
     media.mkdir(parents=True,exist_ok=True)
     run_id = os.getenv("GITHUB_RUN_ID","local")
@@ -150,7 +187,8 @@ def main():
     stem = f"{date}-{run_id}"
     image = {"status":"failed"}
     try:
-        visual = (ROOT/"prompts/visual_market_note.txt").read_text(encoding="utf-8")
+        prompt_name = "visual_market_note_v23.txt" if PREVIEW_VERSION == "2.3" else "visual_market_note.txt"
+        visual = (ROOT/"prompts"/prompt_name).read_text(encoding="utf-8")
         visual += "\n若亞洲匯率報價日與市場資料日不同，必須標示該匯率報價日，或省略它。"
         visual += "\n市場資料日："+date+"\n"+json.dumps(logic,ensure_ascii=False)+source_note
         raw_image,w,h = image_bytes(interact(MODELS["image"],visual,
@@ -164,30 +202,37 @@ def main():
         print("[WARN] Image trial failed; retain diagram fallback",flush=True)
     # Use the proven edge-tts implementation, isolated in a temporary root.
     # It cannot overwrite official audio or presenter records.
-    audio = {"date":date,"audio_exists":False,"status":"failed"}
-    try:
-        with tempfile.TemporaryDirectory() as folder:
-            previous_root,previous_dir = legacy.ROOT,legacy.PRESENTER_DIR
-            try:
-                legacy.ROOT = Path(folder)
-                legacy.PRESENTER_DIR = Path(folder)/"presenter_guides"
-                audio = legacy.maybe_generate_daily_presenter_audio(date,podcast)
-                if audio.get("audio_exists") and audio.get("status") == "ok":
-                    path = media / (stem+".mp3")
-                    shutil.copyfile(Path(folder)/audio["audio_file"],path)
-                    audio["audio_file"] = str(path.relative_to(ROOT))
-                else:
-                    audio["audio_exists"] = False
-                    audio.pop("audio_file",None)
-            finally:
-                legacy.ROOT,legacy.PRESENTER_DIR = previous_root,previous_dir
-    except Exception:
+    reused_audio = reusable_audio(previous, date)
+    if reused_audio:
+        audio = reused_audio
+        print("[PASS] Reusing validated V2.2 audio for identical narration",flush=True)
+    else:
         audio = {"date":date,"audio_exists":False,"status":"failed"}
+        try:
+            with tempfile.TemporaryDirectory() as folder:
+                previous_root,previous_dir = legacy.ROOT,legacy.PRESENTER_DIR
+                try:
+                    legacy.ROOT = Path(folder)
+                    legacy.PRESENTER_DIR = Path(folder)/"presenter_guides"
+                    audio = legacy.maybe_generate_daily_presenter_audio(date,podcast)
+                    if audio.get("audio_exists") and audio.get("status") == "ok":
+                        path = media / (stem+".mp3")
+                        shutil.copyfile(Path(folder)/audio["audio_file"],path)
+                        audio["audio_file"] = str(path.relative_to(ROOT))
+                    else:
+                        audio["audio_exists"] = False
+                        audio.pop("audio_file",None)
+                finally:
+                    legacy.ROOT,legacy.PRESENTER_DIR = previous_root,previous_dir
+        except Exception:
+            audio = {"date":date,"audio_exists":False,"status":"failed"}
     manifest = {"date":date,"generated_at":datetime.now(legacy.TW_TZ).isoformat(),
                 "source_generated_at":payload.get("generated_at"),"source_quotes":quote_signature(report),
                 "models":MODELS,"logic":logic,"podcast":podcast,"image":image,"audio":audio}
     # Publish manifest only after both text stages succeed.
-    legacy.write_json(ROOT/"data/v2_ai"/(date+".json"),manifest)
+    output_dir = "data/v2_ai_v23" if PREVIEW_VERSION == "2.3" else "data/v2_ai"
+    manifest["preview_version"] = PREVIEW_VERSION
+    legacy.write_json(ROOT/output_dir/(date+".json"),manifest)
     print(f"[RESULT] text=ok image={image['status']} audio={audio['status']}",flush=True)
 
 def self_test():
@@ -211,6 +256,13 @@ def self_test():
     assert image_bytes(data)[1:]==(2336,1752)
     date=read("data/latest_meta.json")["date"]
     validate_inputs(read(f"data/history/{date}.json"),read(f"data/market_quotes/{date}.json"),date)
+    payload, report = read(f"data/history/{date}.json"), read(f"data/market_quotes/{date}.json")
+    existing = reusable_candidate(payload, report, date)
+    if existing:
+        assert reusable_candidate(dict(payload, generated_at="wrong-batch"), report, date) is None
+        assert reusable_candidate(payload, report, "1900-01-01") is None
+        assert reusable_audio({"audio":{"date":date,"status":"ok","audio_exists":True,
+            "audio_file":"../invalid.mp3"}}, date) is None
     print("[PASS] JSON validation, image format checks, source date and eight quotes")
 
 if __name__=="__main__":
