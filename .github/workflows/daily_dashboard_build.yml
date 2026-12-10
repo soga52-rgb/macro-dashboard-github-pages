@@ -3,6 +3,7 @@ name: Build daily macro dashboard
 on:
   schedule:
     - cron: "43 0 * * 1-6"  # Taiwan 08:43, Monday-Saturday
+    - cron: "17 5 * * 1-6"  # Taiwan 13:17 backup, Monday-Saturday
   workflow_dispatch:
 
 permissions:
@@ -22,23 +23,32 @@ jobs:
       - name: Checkout repo
         uses: actions/checkout@v4
 
+      - name: Check whether scheduled refresh is needed
+        id: refresh
+        if: github.event_name == 'schedule'
+        run: node scripts/check_daily_refresh.cjs
+
       - name: Set up Python
+        if: steps.refresh.outputs.skip != 'true'
         uses: actions/setup-python@v5
         with:
           python-version: "3.11"
 
       - name: Install edge-tts
+        if: steps.refresh.outputs.skip != 'true'
         run: |
           python -m pip install --upgrade pip
           python -m pip install edge-tts mutagen pillow
 
       - name: Prime V2 cache from last verified snapshot
+        if: steps.refresh.outputs.skip != 'true'
         continue-on-error: true
         env:
           V2_PREVIEW_VERSION: "2.3"
         run: python scripts/build_v2_ai_preview.py --prime-cache
 
       - name: Build static dashboard from Apps Script HTML
+        if: steps.refresh.outputs.skip != 'true'
         env:
           DASHBOARD_HTML_SOURCE_URL: ${{ secrets.DASHBOARD_HTML_SOURCE_URL }}
           TODAY_DAILY_SOURCE_URL: ${{ secrets.TODAY_DAILY_SOURCE_URL }}
@@ -53,13 +63,14 @@ jobs:
         run: python scripts/build_daily_dashboard.py
 
       - name: Export V2 market quotes
+        if: steps.refresh.outputs.skip != 'true'
         id: export_quotes
         continue-on-error: true
         run: node scripts/export_market_quotes.mjs
 
       - name: Generate daily V2.3 AI report
         id: v2_ai
-        if: steps.export_quotes.outcome == 'success'
+        if: steps.refresh.outputs.skip != 'true' && steps.export_quotes.outcome == 'success'
         continue-on-error: true
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -78,12 +89,13 @@ jobs:
           python scripts/build_v2_ai_preview.py
 
       - name: Report V2 generation failure
-        if: steps.export_quotes.outcome != 'success' || steps.v2_ai.outcome == 'failure'
+        if: steps.refresh.outputs.skip != 'true' && (steps.export_quotes.outcome != 'success' || steps.v2_ai.outcome == 'failure')
         run: |
           echo "::warning::V2 quote export or AI generation failed; publishing the existing daily dashboard and available data only."
           echo "### V2 AI generation failed; legacy dashboard preserved" >> "$GITHUB_STEP_SUMMARY"
 
       - name: Commit generated site
+        if: steps.refresh.outputs.skip != 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

@@ -77,9 +77,18 @@ async function start(){
  const refined=mode==='v2.3',trial=refined||mode==='v2.2';
  if(trial)document.querySelector('.eyebrow').textContent='DAILY MACRO DASHBOARD · '+(refined?'V2.3':'V2.2')+' AI PREVIEW';
  if(refined)document.body.classList.add('refined');
- let seq=0;
+ const freshnessBox=document.getElementById("freshness");
+ let latestMeta=null,seq=0;
+ function showFreshness(date){
+  if(!latestMeta)return;
+  const f=freshness(latestMeta,new Date());
+  const historic=date!==latestMeta.date;
+  freshnessBox.classList.toggle("stale",f.stale&&!historic);
+  freshnessBox.textContent=historic?"歷史報告｜全站最近產製："+f.updated+"（台灣時間）":(f.stale?"市場資料可能尚未更新｜一般預期資料日 "+f.expected+"；目前 "+latestMeta.date+"。休市或來源延遲亦可能造成差異。":"市場資料日 "+latestMeta.date)+"｜最近產製 "+f.updated+"（台灣時間）";
+  freshnessBox.hidden=false;
+ }
  async function show(date){
-  if(!dateOK(date))return;const token=++seq;status.textContent="讀取 "+date+" 市場資料…";status.classList.remove("error");host.replaceChildren();
+  if(!dateOK(date))return;showFreshness(date);const token=++seq;status.textContent="讀取 "+date+" 市場資料…";status.classList.remove("error");host.replaceChildren();
   const paths=["../data/history/"+date+".json","../data/macro_pricing_logic/"+date+".json","../data/presenter_guides/"+date+".json","../data/presenter_guides/"+date+"_audio.json","../data/market_quotes/"+date+".json"];
   if(trial)paths.push("../data/v2_ai/"+date+".json");
   if(refined)paths.push("../data/v2_ai_v23/"+date+".json");
@@ -95,7 +104,7 @@ async function start(){
   const player=host.querySelector("audio");if(player)player.addEventListener("error",()=>{player.hidden=true;document.getElementById("audio-warning").hidden=false});
   status.textContent=trial?(c?(latest?"V2.3 AI 精簡版":refined?"V2.3 圖片尚未更新，暫用同批 V2.2 AI 結果":"V2.2 AI 試作")+"｜Carbon 分析 · Hydrogen 導讀 · "+(c.image?.status==="ok"?"Nano Banana 3 圖片已生成（待核對）":"圖解備援")+" · "+(c.audio?.audio_exists?"語音已生成":"語音備援文稿"):"同批 AI 試作尚未生成或來源已更新，目前顯示 V2.1 資料。"):(!l||!p||!a)?"部分資料未提供；已顯示可取得的同日資料。":"";
  }
- try{const meta=await getJSON("../data/latest_meta.json");if(!dateOK(meta.date))throw Error("Invalid date");
+ try{const meta=await getJSON("../data/latest_meta.json");if(!dateOK(meta.date))throw Error("Invalid date");latestMeta=meta;
   const dates=[...new Set([meta.date,...arr(meta.history_dates)])].filter(dateOK).sort().reverse();
   select.replaceChildren(...dates.map(date=>{const o=document.createElement("option");o.value=date;o.textContent=date+(date===meta.date?"（最新）":"");return o}));select.value=meta.date;select.disabled=false;select.addEventListener("change",()=>show(select.value));await show(meta.date);
  }catch(e){status.textContent="讀取資料失敗，請重新整理或返回現行版。";status.classList.add("error");}
