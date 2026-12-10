@@ -232,6 +232,11 @@ def main():
         raise RuntimeError("Invalid date")
     payload = read(f"data/history/{date}.json")
     report = read(f"data/market_quotes/{date}.json")
+    manifest = generate_report(payload,report,date,reusable_candidate(payload,report,date))
+    output_dir = "data/v2_ai_v23" if PREVIEW_VERSION == "2.3" else "data/v2_ai"
+    legacy.write_json(ROOT/output_dir/(date+".json"),manifest)
+
+def generate_report(payload, report, date, previous=None, independent=False):
     validate_inputs(payload,report,date)
     quotes = analysis_quotes(report)
     source_note = ("\n以下是原始行情，優先於摘要中的四捨五入報價。"
@@ -239,12 +244,17 @@ def main():
         "quote_date 是來源報價日；不同日期的匯率僅作非同步驗證，"
         "不能宣稱為同日收盤反應或推斷未證實因果。不得把資料缺失解讀為持平。\n"
         + json.dumps(quotes,ensure_ascii=False))
-    previous = reusable_candidate(payload, report, date)
+    if independent:
+        source_note += ("\n以上行情直接來自 Google Sheets 的日期校正後序列。"
+            "數值為資料庫所存觀測值，不保證是最終收盤價；"
+            "若舊摘要與修正後的報價日期、漲跌或方向衝突，以原始行情為準，"
+            "不得沿用舊摘要的亞幣落後判斷，新聞僅作背景。")
     if previous:
         logic, podcast = previous["logic"], previous["podcast"]
         print("[PASS] Reusing analysis and presenter for identical source input",flush=True)
     else:
-        old_logic = read(f"data/macro_pricing_logic/{date}.json")["logic"]
+        schema_path = "data/macro_pricing_logic/latest.json" if independent else f"data/macro_pricing_logic/{date}.json"
+        old_logic = read(schema_path)["logic"]
         logic = model_json(MODELS["pricing"],legacy.pricing_prompt(payload)+source_note,
                            schema(old_logic))
         if not logic["pricing_assessment"]["one_sentence_takeaway"].strip():
@@ -322,13 +332,11 @@ def main():
                 "models":MODELS,"logic":logic,"podcast":podcast,"image":image,"audio":audio,
                 "input_fingerprint":input_fingerprint(payload,report),
                 "visual_fingerprint":visual_fingerprint()}
-    # Publish manifest only after both text stages succeed.
-    output_dir = "data/v2_ai_v23" if PREVIEW_VERSION == "2.3" else "data/v2_ai"
     manifest["preview_version"] = PREVIEW_VERSION
-    legacy.write_json(ROOT/output_dir/(date+".json"),manifest)
     print(f"[RESULT] text=ok image={image['status']} audio={audio['status']}",flush=True)
     if image["status"] != "ok" or audio["status"] != "ok":
         print("::warning::V2 AI media incomplete; same-date fallback remains available",flush=True)
+    return manifest
 
 def self_test():
     spec=schema({"x":"","rows":[{"n":1}]})

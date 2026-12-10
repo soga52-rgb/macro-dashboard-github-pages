@@ -78,7 +78,7 @@ async function start(){
  if(trial)document.querySelector('.eyebrow').textContent='DAILY MACRO DASHBOARD · '+(refined?'V2.3':'V2.2')+' AI PREVIEW';
  if(refined)document.body.classList.add('refined');
  const freshnessBox=document.getElementById("freshness");
- let latestMeta=null,seq=0;
+ let latestMeta=null,independentDates=new Set(),seq=0;
  function showFreshness(date){
   if(!latestMeta)return;
   const f=freshness(latestMeta,new Date());
@@ -89,6 +89,18 @@ async function start(){
  }
  async function show(date){
   if(!dateOK(date))return;showFreshness(date);const token=++seq;status.textContent="讀取 "+date+" 市場資料…";status.classList.remove("error");host.replaceChildren();
+  if(refined&&independentDates.has(date)){
+   try{
+    const bundle=await getJSON("../data/v24b/"+date+".json");if(token!==seq)return;
+    if(bundle?.date!==date||bundle.payload?.daily_summary?.date!==date||!validCandidate(bundle.ai,bundle.payload,bundle.quotes,date))throw Error("Independent bundle mismatch");
+    const d=bundle.payload.daily_summary,c=bundle.ai,q=bundle.quotes;
+    host.innerHTML=render(d,c.logic,c.podcast,c.audio,date,q,true,true);bindMarketCharts(host);dateLabel.textContent=date+" · 市場資料日";
+    attachPreviewImage(host,c,date);
+    const player=host.querySelector("audio");if(player)player.addEventListener("error",()=>{player.hidden=true;const note=document.getElementById("audio-warning");if(note)note.hidden=false});
+    status.textContent="V2.4b｜GAS JSON 直接讀取 · 八項行情日期一致 · "+(c.image?.status==="ok"?"Nano Banana 3 圖片":"圖解備援")+" · "+(c.audio?.audio_exists?"語音已生成":"語音備援文稿")+"。"+(q.historical_note||"");
+   }catch(e){if(token!==seq)return;status.textContent="新版資料驗證未通過，未混用舊報告。請選擇其他日期。";status.classList.add("error")}
+   return;
+  }
   const paths=["../data/history/"+date+".json","../data/macro_pricing_logic/"+date+".json","../data/presenter_guides/"+date+".json","../data/presenter_guides/"+date+"_audio.json","../data/market_quotes/"+date+".json"];
   if(trial)paths.push("../data/v2_ai/"+date+".json");
   if(refined)paths.push("../data/v2_ai_v23/"+date+".json");
@@ -104,7 +116,17 @@ async function start(){
   const player=host.querySelector("audio");if(player)player.addEventListener("error",()=>{player.hidden=true;document.getElementById("audio-warning").hidden=false});
   status.textContent=trial?(c?(latest?"V2.3 AI 精簡版":refined?"V2.3 圖片尚未更新，暫用同批 V2.2 AI 結果":"V2.2 AI 試作")+"｜Carbon 分析 · Hydrogen 導讀 · "+(c.image?.status==="ok"?"Nano Banana 3 圖片已生成（待核對）":"圖解備援")+" · "+(c.audio?.audio_exists?"語音已生成":"語音備援文稿"):"同批 AI 試作尚未生成或來源已更新，目前顯示 V2.1 資料。"):(!l||!p||!a)?"部分資料未提供；已顯示可取得的同日資料。":"";
  }
- try{const meta=await getJSON("../data/latest_meta.json");if(!dateOK(meta.date))throw Error("Invalid date");latestMeta=meta;
+ try{let meta=await getJSON("../data/latest_meta.json");if(!dateOK(meta.date))throw Error("Invalid date");
+  if(refined){
+   try{const newer=await getJSON("../data/v24b/latest_meta.json");
+    if(dateOK(newer.date)&&newer.version==="2.4b"&&Array.isArray(newer.independent_dates)){
+     independentDates=new Set(newer.independent_dates.filter(dateOK));
+     if(independentDates.has(newer.date)&&newer.date>=meta.date)meta=newer;
+     else meta={...meta,history_dates:[...new Set([...arr(meta.history_dates),...independentDates])].sort().reverse()};
+    }
+   }catch{}
+  }
+  latestMeta=meta;
   const dates=[...new Set([meta.date,...arr(meta.history_dates)])].filter(dateOK).sort().reverse();
   select.replaceChildren(...dates.map(date=>{const o=document.createElement("option");o.value=date;o.textContent=date+(date===meta.date?"（最新）":"");return o}));select.value=meta.date;select.disabled=false;select.addEventListener("change",()=>show(select.value));await show(meta.date);
  }catch(e){status.textContent="讀取資料失敗，請重新整理或返回現行版。";status.classList.add("error");}
