@@ -1,9 +1,21 @@
+// Display precision only; keep source values and chart calculations untouched.
+function quoteDigits(code){
+ return ["US10Y","DXY","USD/TWD","USD/JPY"].includes(code)?3:2;
+}
+function quoteFormat(value,code,signed=false){
+ if(!Number.isFinite(value))return "—";
+ const digits=quoteDigits(code);
+ const magnitude=Math.abs(value).toFixed(digits);
+ const sign=Number(magnitude)===0?"":value<0?"-":signed?"+":"";
+ return sign+Number(magnitude).toLocaleString("en-US",{minimumFractionDigits:digits,maximumFractionDigits:digits});
+}
+
 function renderSpark(asset){
  const s=Array.isArray(asset.series)?asset.series:[];
  if(s.length<2||s.some(p=>!Number.isFinite(p.value)))return '<p class="chart-unavailable">走勢資料未提供</p>';
  const lo=Math.min(...s.map(p=>p.value)),hi=Math.max(...s.map(p=>p.value));
  const coords=s.map((p,i)=>({x:10+220*i/(s.length-1),y:hi===lo?34:10+48*(hi-p.value)/(hi-lo)}));
- const label=p=>p.date+" ｜ "+p.value_text+(asset.unit?" "+asset.unit:"");
+ const label=p=>p.date+" ｜ "+quoteFormat(p.value,asset.code)+(asset.unit?" "+asset.unit:"");
  const points=coords.map(p=>p.x.toFixed(2)+","+p.y.toFixed(2)).join(" ");
  const dots=coords.map((p,i)=>'<g class="quote-point'+(i===coords.length-1?' selected':'')+'" tabindex="0" role="button" aria-label="'+esc(label(s[i]))+'" data-label="'+esc(label(s[i]))+'"><circle class="quote-hit" cx="'+p.x+'" cy="'+p.y+'" r="10"/><circle class="quote-dot" cx="'+p.x+'" cy="'+p.y+'" r="2.8"/></g>').join("");
  return '<div class="quote-chart"><svg viewBox="0 0 240 68" aria-label="'+esc(asset.name)+' 近 '+s.length+' 筆行情"><polyline points="'+points+'" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>'+dots+'</svg><p class="quote-point-readout" aria-live="polite">'+esc(label(s.at(-1)))+'</p></div>';
@@ -19,10 +31,10 @@ function renderMarketQuotes(report,summary,date){
  const cards=expected.map(([code,name])=>{
   const a=raw.find(x=>x.code===code&&x.quote_date<=date&&Number.isFinite(x.value));
   if(!a)return '<div class="metric quote-missing" data-asset="'+code+'"><span>'+name+'</span><strong>—</strong><p class="muted">本期原始行情未提供</p></div>';
-  const cls=a.change===null?"neutral":a.change>0?"up":a.change<0?"down":"neutral";
-  const pct=Number.isFinite(a.change_pct)?"（"+(a.change_pct>0?"+":"")+a.change_pct.toFixed(2)+"%）":"";
-  const delta=a.change===null?"漲跌未提供":esc(a.change_text)+(code==="US10Y"?" 個百分點":pct);
-  return '<div class="metric quote-card" data-asset="'+code+'"><span>'+name+'</span><div class="quote-value"><strong>'+esc(a.value_text)+(a.unit==="%"?"%":"")+'</strong>'+(a.unit&&a.unit!=="%"?'<small>'+esc(a.unit)+'</small>':'')+'</div><span class="trend '+cls+'">'+delta+'</span><div class="'+cls+'">'+renderSpark(a)+'</div><small class="quote-source">資料日 '+esc(a.quote_date)+(a.quote_date!==date?"（非本期日期）":"")+'<br>'+esc(a.source)+'</small></div>';
+  const cls=!Number.isFinite(a.change)?"neutral":a.change>0?"up":a.change<0?"down":"neutral";
+  const pct=Number.isFinite(a.change_pct)?"（"+quoteFormat(a.change_pct,"pct",true)+"%）":"";
+  const delta=!Number.isFinite(a.change)?"漲跌未提供":esc(quoteFormat(a.change,code,true))+(code==="US10Y"?" 個百分點":pct);
+  return '<div class="metric quote-card" data-asset="'+code+'"><span>'+name+'</span><div class="quote-value"><strong>'+esc(quoteFormat(a.value,code))+(a.unit==="%"?"%":"")+'</strong>'+(a.unit&&a.unit!=="%"?'<small>'+esc(a.unit)+'</small>':'')+'</div><span class="trend '+cls+'">'+delta+'</span><div class="'+cls+'">'+renderSpark(a)+'</div><small class="quote-source">資料日 '+esc(a.quote_date)+(a.quote_date!==date?"（非本期日期）":"")+'<br>'+esc(a.source)+'</small></div>';
  }).join("");
  return '<div class="cards market-cards">'+cards+'</div><p class="quote-note">原始行情 '+expected.filter(([code])=>raw.some(a=>a.code===code&&a.quote_date<=date&&Number.isFinite(a.value))).length+' / 8 項。走勢為來源最近可用交易資料點；滑鼠移至或點按資料點可查詢日期及價格。括號漲跌幅依相鄰有效報價計算，美債殖利率以百分點表示。缺項不以前期報價補值。</p>';
 }
