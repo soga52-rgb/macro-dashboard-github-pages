@@ -1,0 +1,64 @@
+{
+  "generated_at": "2026-12-10T22:53:03+08:00",
+  "source": "Google Sheets Today Daily Source",
+  "mode": "today_daily_source",
+  "data_status": "complete",
+  "daily_summary": {
+    "date": "2026-12-09",
+    "headline": "鷹派定價遇阻成長隱憂壓低長端",
+    "executive_summary": "市場目前最重視高利率維持更久對實體經濟的壓制程度。雖然Fed釋出升息與緊縮訊號，但長端公債殖利率不升反降至4.937%，壓迫美元指數回落至104.603，並推升金價上行。成長放緩與官員發言偏溫和成為關鍵修正因子，使鷹派利率傳導出現分歧。",
+    "market_signals": [
+      "美債殖利率回落",
+      "美元指數走軟",
+      "黃金避險買盤強"
+    ],
+    "macro_chain": "[Fed鷹派升息但釋出部分溫和談話與經濟隱憂] -> [美國10年期公債殖利率不升反降至4.937%] -> [美元指數承壓回落至104.603] -> [黃金避險大漲、原油走勢分歧、亞洲貨幣補漲修復待觀察]",
+    "divergence": "今日核心背離在於「政策端鷹派但市場端利率回落」。Fed釋出升息訊號本應推升殖利率與美元，然而長端殖利率卻降至4.937%、美元走軟，黃金更逆勢大漲。這顯示市場已啟動利率走升後的反向修正機制，將成長放緩與避險需求列為關鍵修正因子，單純的政策鷹派主線並未完全連貫。",
+    "market_snapshot": "US10Y｜4.937%｜下行｜長端利率回落，反映市場消化鷹派升息後，對經濟承受高利率的能力重新評估。\nDXY｜104.603｜偏弱｜利差優勢隨殖利率回檔而受抑，美元偏弱運行，但對亞洲貨幣的壓力修復仍待觀察。\nGold｜3858.80｜上行｜受殖利率回落、美元走軟及經濟不確定性引發的避險需求支撐，呈現顯著買盤。\nWTI｜82.35｜上行｜油價上行，增加能源成本與短期通膨預期的上行壓力；若非今日主線，應視為修正因子或並行訊號。",
+    "news_evidence": [
+      "Fed升息一碼並暗示緊縮，但後續官員談話被解讀為相對點陣圖溫和，限制了長端利率推升力道。",
+      "美國10年期公債殖利率跌破整數位階降至4.937%，顯示資金轉向消化高利率對景氣的壓抑風險。",
+      "原油期貨走勢分歧，WTI上行至82.35美元而Brent走跌，未形成全面性能源通膨推升訊號。",
+      "美元指數走跌至104.603，日圓與台幣前值雖偏弱，但利差擴大壓力短期獲得邊際緩解。"
+    ],
+    "watchpoints": [
+      "美國10年期公債殖利率能否在4.90%關鍵支撐止跌，長端若反彈將重新考驗資產評價。",
+      "後續通膨硬數據（CPI/PCE）公布，驗證是否足夠支撐市場重新定價Fed更激進的升息路徑。",
+      "WTI與Brent原油期貨分歧走勢是否收斂，以確認能源通膨對市場預期的實質干擾程度。"
+    ],
+    "visual_note": {
+      "title": "鷹派升息遇阻與長端資產避險傳導圖",
+      "file_id": "16X9PSnUj6PkoAwmgbHUWBtA6L019zk3O",
+      "url": "https://drive.google.com/file/d/16X9PSnUj6PkoAwmgbHUWBtA6L019zk3O/view?usp=drivesdk",
+      "model": "gemini-3.1-flash-image"
+    },
+    "news_narrative": {
+      "title": "Fed政策鷹派但長端利率回落",
+      "support_level": "中",
+      "cards": [
+        {
+          "label": "驗證結果",
+          "text": "部分支持"
+        },
+        {
+          "label": "摘要",
+          "text": "新聞顯示Fed升息一碼且官員暗示未來延續緊縮，但美國10年期公債殖利率與美元指數不升反降。主導因子在於市場消化升息利空後，部分官員發言被視為較點陣圖溫和，加上投資人重新評估高利率對經濟成長的壓制，避險買盤推升黃金並壓低長端利率，鷹派政策預期受到成長擔憂這一修正因子制約。"
+        },
+        {
+          "label": "支持新聞",
+          "text": "1. 新聞重點：Fed無懼政治壓力升息一碼並暗示未來繼續緊縮，但後續官員談話被市場解讀為比點陣圖相對溫和，引發美債走勢震盪。\n2. 市場影響：限制了短端鷹派對長端利率的持續推升，壓低了美元指數並支撐黃金價格大幅上揚逾2%。\n3. 驗證結論：美國10年期公債殖利率與美元雙雙下跌，對單純鷹派升息主線僅呈部分支持，顯示市場已啟動利率走升後的反向修正機制。"
+        },
+        {
+          "label": "異常訊號",
+          "text": "1. Fed鷹派升息理論上應推高利率與美元，但美國10年期公債殖利率降至4.937%、美元指數降至104.603，顯示市場對「高利率維持更久」的承受力存疑，成長放緩預期轉為壓低殖利率的修正因子。\n2. 原油期貨走勢分歧（WTI上行但Brent下行），未形成統一的能源通膨衝擊，減弱了由油價推升通膨預期的力道。\n3. 亞洲貨幣數據落後，但日圓與台幣前值偏弱，後續需觀察美元指數回落能否帶動亞洲貨幣出現補漲修復。"
+        },
+        {
+          "label": "觀察重點",
+          "text": "1. 關注後續美國通膨（CPI/PCE）與就業數據，驗證通膨是否支撐Fed延續鷹派升息步調。\n2. 觀察美國10年期公債殖利率能否守住關鍵整數位階，長端利率反彈將重新考驗風險資產定價。\n3. 追蹤Fed官員後續談話對降息與升息路徑的修正，確認市場心理預期是否進一步轉向成長風險。\n4. 觀察油價WTI與Brent走勢能否收斂，若能源反彈擴大恐重新推升綜合通膨預期。"
+        }
+      ],
+      "news_links_json": "[\n  {\n    \"rank\": 1,\n    \"theme\": \"Rates｜Treasury Yields / 美債殖利率\",\n    \"source\": \"MarketWatch\",\n    \"title\": \"U.S. Treasury Yields Choppy After Fed Rate Hike -- 2nd Update - MarketWatch\",\n    \"url\": \"https://news.google.com/rss/articles/CBMisgFBVV95cUxPOW5nSE9WMzE4ckE1Z3FHWnhPa291aDBuYXJNRnkwTEJ5Y3B3bTVFVHBYRjN3cTlQcTJOcVQ4NWI2b3JxTHU1WUJFUDFENzdlX2hCVENyT3d5dGMzWXdzeTlZUFJsRkJEamxjOHlRMXVqRnpwR1pqV3czalJoS0xFd2ladl82ZDVNdkRaczRpR1dhQ1gyYlRHUm9HV3ZiVnhUcXd0U3AtclBFQmpsX2NVSUtn?oc=5\",\n    \"published_at\": \"Wed, 09 Dec 2026 20:10:00 GMT\",\n    \"score\": 119,\n    \"matched_keywords\": \"聯準會政策:fed/rate hike | 美債殖利率:treasury/yield/yields | 變數:TREASURY_YIELDS | 類型:REACTION | 來源角色:MARKET_REACTION\"\n  },\n  {\n    \"rank\": 2,\n    \"theme\": \"Fed Policy｜Fed / 聯準會\",\n    \"source\": \"鉅亨網\",\n    \"title\": \"〈貴金屬盤後〉Fed華許發言比點陣圖鴿派 金價上漲逾2% - 鉅亨網\",\n    \"url\": \"https://news.google.com/rss/articles/CBMiT0FVX3lxTFBnWnJwME5YZkxyVFFvOWJyRkxKTWpIWE9fRnFCckFQb181emVlTXJrX2g2NURxbkV0MG5admZ0cF9oSjZSSWpmZkhoc3FMbms?oc=5\",\n    \"published_at\": \"Wed, 09 Dec 2026 22:33:52 GMT\",\n    \"score\": 116.4,\n    \"matched_keywords\": \"聯準會政策:fed | 變數:FED | 類型:DATA | 來源角色:CNYES_MACRO\"\n  },\n  {\n    \"rank\": 3,\n    \"theme\": \"Fed Policy｜Fed / 聯準會\",\n    \"source\": \"鉅亨網\",\n    \"title\": \"〈美股盤後〉Fed鷹派升息！美股尾盤收復跌幅 費半漲逾3% 美光飆11% - 鉅亨網\",\n    \"url\": \"https://news.google.com/rss/articles/CBMiT0FVX3lxTFBQUmlxQW44cDE2cW9QT0ZKaHBiR196LU1pd09sUFhEZVZ1WFFXNV9MeUZkQV9NQ1B2UnJKMkxwdEpUUi1LQ3I5aFdqRW9Sa0k?oc=5\",\n    \"published_at\": \"Wed, 09 Dec 2026 21:47:36 GMT\",\n    \"score\": 116.4,\n    \"matched_keywords\": \"聯準會政策:fed | 變數:FED | 類型:DATA | 來源角色:CNYES_MACRO\"\n  },\n  {\n    \"rank\": 4,\n    \"theme\": \"Fed Policy｜Fed / 聯準會\",\n    \"source\": \"鉅亨網\",\n    \"title\": \"〈紐約匯市〉美元走高後漲勢收斂 Fed暗示明年續升息 - 鉅亨網\",\n    \"url\": \"https://news.google.com/rss/articles/CBMiT0FVX3lxTE5xTE1nY2VhRW1CUWlMLWJIVURGOVp2N3lzeWh5UGs3VFhndWRKaUNpalVvU1BRT2tCWGZPQV9qVFc3VXp5MFdOa1V0UVh2ZzQ?oc=5\",\n    \"published_at\": \"Wed, 09 Dec 2026 21:34:59 GMT\",\n    \"score\": 116.4,\n    \"matched_keywords\": \"聯準會政策:fed | 變數:FED | 類型:DATA | 來源角色:CNYES_MACRO\"\n  },\n  {\n    \"rank\": 5,\n    \"theme\": \"Fed Policy｜Fed / 聯準會\",\n    \"source\": \"鉅亨網\",\n    \"title\": \"Fed無懼川普施壓升息1碼 暗示2027年再升2次 - 鉅亨網\",\n    \"url\": \"https://news.google.com/rss/articles/CBMiT0FVX3lxTFB4TTIyT09wbmN6ZHpiQzNsMzRQQkpwRlpNU3lzQkx4bTBfQ0gyZGpZTVN4UHQyME1XaThZaFhfcDRHZWp1bV9aNEw0NHdNdFU?oc=5\",\n    \"published_at\": \"Wed, 09 Dec 2026 20:33:38 GMT\",\n    \"score\": 116.4,\n    \"matched_keywords\": \"聯準會政策:fed | 變數:FED | 類型:DATA | 來源角色:CNYES_MACRO\"\n  },\n  {\n    \"rank\": 6,\n    \"theme\": \"Fed Policy｜Fed / 聯準會\",\n    \"source\": \"鉅亨網\",\n    \"title\": \"「痛苦將來自Fed！」8名官員估明年升息3次 華爾街緊盯鷹派訊號 - 鉅亨網\",\n    \"url\": \"https://news.google.com/rss/articles/CBMiT0FVX3lxTE9YQ0dtLV9XZWpnckpGekdTa05kNExJeEZTQndTejFfSmFKR0tpUFVpM3locnRtazB3cW9yblVISk5oMEdQS21oalFXbk4xSUE?oc=5\",\n    \"published_at\": \"Wed, 09 Dec 2026 19:51:45 GMT\",\n    \"score\": 116.4,\n    \"matched_keywords\": \"聯準會政策:fed | 變數:FED | 類型:DATA | 來源角色:CNYES_MACRO\"\n  },\n  {\n    \"rank\": 7,\n    \"theme\": \"Rates｜Treasury Yields / 美債殖利率\",\n    \"source\": \"鉅亨網\",\n    \"title\": \"知名空頭羅森伯格罕見看多美債 預估聯準會將被迫降息 - 鉅亨網\",\n    \"url\": \"https://news.google.com/rss/articles/CBMiT0FVX3lxTE5nR09GSFBRdnZTTVFhc3p6VzA1WnFJaWwxLWVhamozMlNKZDhma1F3QnRDQ1BzMDZXdW8ydEhyMUNEZk5rSjB3X2E5UFVJLU0?oc=5\",\n    \"published_at\": \"Wed, 09 Dec 2026 10:18:21 GMT\",\n    \"score\": 115,\n    \"matched_keywords\": \"美債殖利率:treasury/yield/yields | 變數:TREASURY_YIELDS | 類型:DATA | 來源角色:CNYES_MACRO\"\n  },\n  {\n    \"rank\": 8,\n    \"theme\": \"Fed Policy｜Fed / 聯準會\",\n    \"source\": \"Reuters\",\n    \"title\": \"US dollar jumps after Fed delivers hawkish rate hike - Reuters\",\n    \"url\": \"https://news.google.com/rss/articles/CBMitwFBVV95cUxOdDlwSVd3aVRlamIwZjlnU3ZZcktfRFR6UmZoeVdnbjVlSDN0Wndxd2tjYnpvYmUzX3NieUtPeGN1VGNVNnU3bzIxVFl2WU9leGhkYTl0VWNnaDlseS1RYzJNV2swNnVRR1BUVWFXWG4tMWxMNUZ1LWpsLU56Q0xTbVBKcFgxcTMxZG9WZm1LNG1rTkhSbmQ5Wjl1NjkwWF9lNDRJRzJ6NFBPdTlsanNVMmJGZWYyRG8?oc=5\",\n    \"published_at\": \"Wed, 09 Dec 2026 19:28:43 GMT\",\n    \"score\": 107.4,\n    \"matched_keywords\": \"聯準會政策:fed/rate hike | 美元與亞洲匯率:dollar | 變數:FED | 類型:BACKUP | 來源角色:WIRE_CONFIRMATION\"\n  }\n]"
+    },
+    "raw_daily_summary_package": "日期：2026-12-09\n今日主線：鷹派定價遇阻成長隱憂壓低長端\n\nExecutive Summary：\n市場目前最重視高利率維持更久對實體經濟的壓制程度。雖然Fed釋出升息與緊縮訊號，但長端公債殖利率不升反降至4.937%，壓迫美元指數回落至104.603，並推升金價上行。成長放緩與官員發言偏溫和成為關鍵修正因子，使鷹派利率傳導出現分歧。\n\n今日核心訊號：\n- 美債殖利率回落\n- 美元指數走軟\n- 黃金避險買盤強\n\n核心資產重點：\nUS10Y｜4.937%｜下行｜長端利率回落，反映市場消化鷹派升息後，對經濟承受高利率的能力重新評估。\nDXY｜104.603｜偏弱｜利差優勢隨殖利率回檔而受抑，美元偏弱運行，但對亞洲貨幣的壓力修復仍待觀察。\nGold｜3858.80｜上行｜受殖利率回落、美元走軟及經濟不確定性引發的避險需求支撐，呈現顯著買盤。\nWTI｜82.35｜上行｜油價上行，增加能源成本與短期通膨預期的上行壓力；若非今日主線，應視為修正因子或並行訊號。\n\n矛盾 / 背離：\n今日核心背離在於「政策端鷹派但市場端利率回落」。Fed釋出升息訊號本應推升殖利率與美元，然而長端殖利率卻降至4.937%、美元走軟，黃金更逆勢大漲。這顯示市場已啟動利率走升後的反向修正機制，將成長放緩與避險需求列為關鍵修正因子，單純的政策鷹派主線並未完全連貫。\n\n總經傳導鏈：\n[Fed鷹派升息但釋出部分溫和談話與經濟隱憂] -> [美國10年期公債殖利率不升反降至4.937%] -> [美元指數承壓回落至104.603] -> [黃金避險大漲、原油走勢分歧、亞洲貨幣補漲修復待觀察]\n\n新聞佐證：\n- Fed升息一碼並暗示緊縮，但後續官員談話被解讀為相對點陣圖溫和，限制了長端利率推升力道。\n- 美國10年期公債殖利率跌破整數位階降至4.937%，顯示資金轉向消化高利率對景氣的壓抑風險。\n- 原油期貨走勢分歧，WTI上行至82.35美元而Brent走跌，未形成全面性能源通膨推升訊號。\n- 美元指數走跌至104.603，日圓與台幣前值雖偏弱，但利差擴大壓力短期獲得邊際緩解。\n\n待觀察問題：\n- 美國10年期公債殖利率能否在4.90%關鍵支撐止跌，長端若反彈將重新考驗資產評價。\n- 後續通膨硬數據（CPI/PCE）公布，驗證是否足夠支撐市場重新定價Fed更激進的升息路徑。\n- WTI與Brent原油期貨分歧走勢是否收斂，以確認能源通膨對市場預期的實質干擾程度。"
+  }
+}
