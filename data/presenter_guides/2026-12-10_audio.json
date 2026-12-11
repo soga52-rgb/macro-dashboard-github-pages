@@ -1,0 +1,20 @@
+{
+  "generated_at": "2026-12-11T23:52:30+08:00",
+  "date": "2026-12-10",
+  "audio_file": "assets/audio/daily_ai_presenter_2026-12-10.mp3",
+  "audio_exists": true,
+  "audio_generated_this_run": true,
+  "enabled": true,
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-8%",
+  "volume": "+0%",
+  "pitch": "-5Hz",
+  "duration_seconds": 181.8,
+  "attempts": [
+    {
+      "voice": "zh-TW-HsiaoChenNeural",
+      "status": "ok"
+    }
+  ],
+  "status": "ok"
+}
