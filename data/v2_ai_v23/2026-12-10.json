@@ -1,7 +1,7 @@
 {
   "date": "2026-12-10",
-  "generated_at": "2026-12-11T23:56:15.091941+08:00",
-  "source_generated_at": "2026-12-11T23:51:39+08:00",
+  "generated_at": "2026-12-12T05:58:13.999404+08:00",
+  "source_generated_at": "2026-12-12T05:57:14+08:00",
   "source_quotes": [
     [
       "WTI",
@@ -281,7 +281,7 @@
     "date": "2026-12-10",
     "audio_file": "assets/v2_ai/2026-12-10-48817978844-1.mp3",
     "audio_exists": true,
-    "audio_generated_this_run": true,
+    "audio_generated_this_run": false,
     "enabled": true,
     "voice": "zh-TW-HsiaoChenNeural",
     "rate": "-8%",
