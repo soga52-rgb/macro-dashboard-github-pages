@@ -1,172 +1,169 @@
 {
-  "generated_at": "2026-12-12T05:58:13+08:00",
-  "date": "2026-12-10",
+  "generated_at": "2026-12-12T23:07:41+08:00",
+  "date": "2026-12-11",
   "mode": "macro_pricing_logic_v4",
   "logic": {
     "pricing_context": {
-      "market_was_pricing": "市場先前主要定價聯準會高利率維持更久以及核心通膨黏性。",
-      "new_information": "美國11月核心通膨年增2.9%展現黏性，但CPI月率呈現放緩；美聯署暗示立場偏鷹；布蘭特原油上行至89.59美元（+0.20%），西德州原油降至81.37美元（-0.30%）；長天期公債湧入配置買盤壓低美國10年期公債殖利率至4.93%；美元指數走高至105.65。",
-      "pricing_question": "在聯準會偏鷹與核心通膨展現黏性的背景下，美債長端殖利率的回落究竟是通膨月增放緩引起的短期修正，還是利差強美元敘事下的定價背離？"
+      "market_was_pricing": "前期通膨黏性與市場對聯準會可能維持高利率甚至重啟升息討論的定價。",
+      "new_information": "WTI 原油跌破 77 美元（至 76.95 美元）、布蘭特原油跌至 82.74 美元，搭配就業市場邊際放緩與冷卻訊號。",
+      "pricing_question": "能源價格走跌與勞動市場放緩，是否足以修正前期通膨黏性預期，並主導長端利率與美元的拉回回穩？"
     },
     "input_material_mapping": {
       "inflation_materials": [
-        "美國11月核心通膨年增2.9%展現黏性",
-        "美國CPI月率呈現放緩",
-        "布蘭特原油上行至89.59美元（+0.20%）",
-        "西德州原油回落至81.37美元（-0.30%）",
-        "聯準會暗示後續可能維持偏鷹立場"
+        "WTI 原油走跌至 76.95 美元、布蘭特跌至 82.74 美元",
+        "就業市場邊際放緩與冷卻",
+        "前期數據展現通膨黏性並引發升息討論"
       ],
       "rate_materials": [
-        "美國10年期公債殖利率回落至4.93%（-0.01%）",
-        "長天期公債配置買盤進場壓低殖利率",
-        "潛在就業放緩與CPI月率放緩被視為修正因子"
+        "美國 10 年期公債殖利率回落至 4.88%",
+        "就業降溫與能源跌勢壓抑高利率維持更久的預期",
+        "市場重新權衡勞動市場冷卻與降息可能性"
       ],
       "dollar_materials": [
-        "美元指數維持偏強走高至105.65（+0.15%）",
-        "受利差優勢與偏鷹政策路徑支撐",
-        "主導USD/JPY升至161.54",
-        "主導USD/TWD升至33.04"
+        "美元指數跌至 105.49",
+        "美債殖利率拉回削弱美歐利差優勢"
       ],
       "gold_materials": [
-        "黃金價格回落至3705.40（-0.25%）",
-        "受高利率預期與強勢美元壓制",
-        "避險買盤暫未形成有效支撐"
+        "黃金反彈至 3753.4 美元",
+        "實質利率舒緩與美元回軟推升金價",
+        "避險需求與實質利率舒緩效應同步浮現"
       ],
       "asia_fx_materials": [
-        "USD/JPY升至161.54（+0.35%），日圓維持偏弱格局",
-        "USD/TWD升至33.04，台幣承壓",
-        "韓圜無具體數據提供"
+        "美元兌日圓回落至 161.37（日圓走強/回穩）",
+        "美元兌台幣走升至 33.04（台幣逆勢偏弱）",
+        "亞幣內部呈現走勢分歧"
       ],
-      "mapping_summary": "通膨素材呈年增黏性與月增放緩的拉鋸；強美元受到偏鷹政策路徑與利差優勢支撐，對黃金與亞幣形成壓力；美債長端則受配置買盤與成長放緩疑慮壓制殖利率，產生美元與美債利率走勢背離。"
+      "mapping_summary": "市場素材顯示由油價下行與就業冷卻雙重驅動通膨預期下修正，進而傳導至長端利率回落、美元走軟與金價反彈，唯亞幣內部出現日圓回穩與台幣走弱的背離。"
     },
     "inflation_expectation": {
       "energy": {
-        "direction": "mixed",
-        "importance": "medium",
+        "direction": "down",
+        "importance": "high",
         "evidence": [
-          "布蘭特原油上行至89.59美元（+0.20%）",
-          "西德州原油回落至81.37美元（-0.30%）"
+          "WTI 原油下行至 76.95 美元",
+          "布蘭特原油跌至 82.74 美元"
         ],
-        "judgment": "油價走勢分化，WTI回落緩和能源通膨壓力，Brent走高增添成本疑慮，能源端對通膨預期呈現多空抵銷。"
+        "judgment": "油價顯著走跌，為緩和整體能源通膨壓力的最直接通道。"
       },
       "supply_chain": {
         "direction": "unclear",
         "importance": "low",
         "evidence": [],
-        "judgment": "daily_summary 未提供供應鏈或運價相關數據。"
+        "judgment": "摘要未提及供應鏈相關數據與狀況，暫無法判斷。"
       },
       "price_data": {
         "direction": "mixed",
-        "importance": "high",
+        "importance": "medium",
         "evidence": [
-          "美國11月核心通膨年增2.9%展現黏性",
-          "美國CPI月率呈現放緩"
+          "前期數據引發通膨黏性與升息討論"
         ],
-        "judgment": "核心通膨年增率展現結構性黏性，但月增率放緩提供降溫訊號，物價數據呈現拉鋸。"
+        "judgment": "前期物價數據仍存通膨黏性隱憂，但目前遭近期能源價格跌勢壓制。"
       },
       "demand": {
-        "direction": "unclear",
-        "importance": "low",
-        "evidence": [],
-        "judgment": "daily_summary 未提供零售銷售或PMI等終端需求數據。"
-      },
-      "labor_market": {
         "direction": "down",
         "importance": "medium",
         "evidence": [
-          "市場提及潛在就業放緩作為修正因子"
+          "油價走跌可能反映需求疲弱與成長降溫訊號"
         ],
-        "judgment": "就業降溫疑慮成為抑制通膨預期進一步上行的修飾力道。"
+        "judgment": "若原油跌勢由需求端疲弱驅動，將同步傳導至實體需求降溫預期。"
       },
-      "policy_expectation": {
-        "direction": "up",
+      "labor_market": {
+        "direction": "down",
         "importance": "high",
         "evidence": [
-          "聯準會暗示後續可能維持偏鷹立場"
+          "就業降溫與勞動市場邊際放緩"
         ],
-        "judgment": "政策面持續強化高利率維持更久之定價，為通膨底線提供政策面支撐。"
+        "judgment": "勞動市場冷卻有助於減輕薪資及服務業通膨壓力。"
+      },
+      "policy_expectation": {
+        "direction": "down",
+        "importance": "medium",
+        "evidence": [
+          "市場對高利率維持更久的預期受壓抑，重新評估降息可能性"
+        ],
+        "judgment": "通膨與就業雙重放緩使聯準會偏鷹預期邊際修正。"
       },
       "summary": {
-        "overall_direction": "mixed",
+        "overall_direction": "down",
         "strength": "medium",
-        "dominant_force": "核心通膨年增2.9%黏性與Fed偏鷹立場構成通膨預期底線。",
-        "offsetting_force": "CPI月率放緩、WTI油價回落及就業放緩疑慮削弱了單向通膨推升動能。",
-        "judgment": "通膨預期處於多空拉鋸狀態，年增黏性與政策偏鷹壓制大幅降溫空間，但月增放緩則限制了通膨預期的上行動能。"
+        "dominant_force": "WTI 跌破 77 美元與就業市場邊際放緩",
+        "offsetting_force": "前期通膨數據展現的通膨黏性疑慮",
+        "judgment": "油價大幅走跌配合就業降溫，成為壓制並修正今日通膨預期的主導力量。"
       }
     },
     "rate_pricing": {
       "direction": "down",
-      "link_with_inflation_expectation": "與通膨預期出現部分分歧。通膨年增雖具黏性且Fed偏鷹，但市場將CPI月率放緩視為買盤進場依據。",
-      "fed_policy_signal": "Fed暗示偏鷹立場，理論上推升利率預期，但長端受買盤壓制。",
-      "treasury_supply_demand": "長天期公債湧入配置買盤，推動美國10年期公債殖利率回落至4.93%。",
-      "term_premium": "資料不足以拆解期限溢價變化。",
-      "safe_haven_bond_buying": "長端公債買盤顯現，反映對潛在成長放緩的避險與長線資產配置需求。",
-      "growth_concern_or_cut_expectation": "市場將潛在就業放緩納入定價，限制了長端殖利率上行空間。",
-      "dominant_force": "長天期公債配置買盤與CPI月率放緩/就業放緩疑慮。",
-      "judgment": "美債10年期殖利率下行至4.93%，顯示債市暫時由長端買盤與成長放緩修正因子主導，壓過 Fed 偏鷹立場的推升力道。"
+      "link_with_inflation_expectation": "利率與通膨預期同向。油價走跌與就業放緩削弱通膨黏性敘事，推動市場對高利率維持過久之預期修正，傳導至 10 年期美債殖利率回落。",
+      "fed_policy_signal": "市場重新權衡勞動市場冷卻對聯準會降息可能性與政策路徑的舒緩效應。",
+      "treasury_supply_demand": "資料不足，未具體提及公債發行或拍賣細節。",
+      "term_premium": "資料不足，未具體提及期限溢價變化。",
+      "safe_haven_bond_buying": "資料不足，目前主要由通膨與就業降溫預期主導買盤。",
+      "growth_concern_or_cut_expectation": "就業邊際放緩與油價下跌引發市場對成長降溫的注意，同步增強降息期待。",
+      "dominant_force": "油價走跌與勞動市場邊際放緩帶動通膨預期修正。",
+      "judgment": "美債 10 年期殖利率回落至 4.88%，主因為能源價格下行與就業冷卻共同壓抑高利率維持更久的預期。"
     },
     "dollar_pricing": {
-      "direction": "up",
-      "link_with_rates": "與美債長端利率走勢出現分歧。美元未受10年期殖利率微幅回落影響，持續受短端利差優勢與政策立場支撐。",
-      "safe_haven_dollar": "避險需求未顯著獨立推升美元，主因仍在利差與政策路徑。",
-      "liquidity_demand": "未提及顯著流動性緊縮需求。",
-      "other_currency_weakness": "日圓（USD/JPY 161.54）與台幣（USD/TWD 33.04）因利差劣勢走弱，反向支撐美元指數走高。",
-      "us_relative_growth_or_policy": "聯準會偏鷹政策路徑帶來的相對利差優勢維持美元強勢。",
-      "dominant_force": "利差優勢與聯準會偏鷹政策路徑。",
-      "judgment": "美元指數走高至105.65，反映市場在匯市端仍以偏鷹政策與利差優勢為主導定價，與長端債務殖利率的回落形成短期背離。"
+      "direction": "down",
+      "link_with_rates": "美元與美債殖利率同向。美債 10 年期殖利率回落直接削弱了美元相對其他貨幣的利差優勢，促使美元指數下行。",
+      "safe_haven_dollar": "無顯著避險買盤支持美元，美元呈現偏弱整理。",
+      "liquidity_demand": "資料不足，未顯示美元流動性緊縮需求。",
+      "other_currency_weakness": "日圓走強反映美元拉回壓力，但亞幣內部受區域資本流動影響出現分歧。",
+      "us_relative_growth_or_policy": "美國就業放緩與殖利率拉回，使美國相對經濟極端優勢受到微幅修正。",
+      "dominant_force": "美債殖利率拉回削弱美歐利差優勢。",
+      "judgment": "美元指數跌破 105.5（至 105.49），傳導鏈順暢承接美債殖利率下行之利差削弱效應。"
     },
     "gold_pricing": {
-      "direction": "down",
-      "rate_or_real_rate_pressure": "聯準會偏鷹立場與高利率維持更久預期持續對黃金施加無息資產持有成本壓力。",
-      "dollar_effect": "美元指數走強至105.65直接壓制以美元計價的金價表現。",
-      "safe_haven_demand": "地緣政治或避險買盤暫未提供足夠支撐力道。",
-      "central_bank_buying": "daily_summary 未提及央行買盤數據。",
-      "geopolitical_risk": "daily_summary 未提供顯著地緣政治升溫數據。",
-      "dominant_force": "強勢美元與高利率維持更久預期。",
-      "judgment": "黃金跌至3705.40（-0.25%），完全受美元走強與高利率預期壓制，基準傳導路徑保持連貫。"
+      "direction": "up",
+      "rate_or_real_rate_pressure": "美債 10 年期殖利率回落至 4.88%，實質利率壓力獲得舒緩，顯著支撐金價。",
+      "dollar_effect": "美元指數走跌至 105.49，減少非美貨幣持有黃金的成本，形成正面推升力道。",
+      "safe_haven_demand": "市場存在避險與實質利率舒緩效應同步浮現的情形。",
+      "central_bank_buying": "資料不足，未特別提及央行買盤。",
+      "geopolitical_risk": "資料不足，未提及具體地緣政治事件。",
+      "dominant_force": "美債殖利率回落帶動實質利率壓力舒緩，疊加美元走弱。",
+      "judgment": "金價反彈至 3753.4 美元，主要受惠於利率與美元雙雙回落帶來的資金面與避險環境舒緩。"
     },
     "asia_fx_pricing": {
       "twd": {
-        "reaction": "USD/TWD 升至 33.04，台幣走弱。",
-        "consistent_with_dollar_pressure": "yes",
-        "local_correction_factor": "daily_summary 未提及顯著本地修正因子。",
-        "judgment": "台幣走勢符合強勢美元傳導邏輯，受美台利差與強美元壓力走低。"
+        "reaction": "USD/TWD 走升至 33.04（台幣貶值）",
+        "consistent_with_dollar_pressure": "no",
+        "local_correction_factor": "個別資本流動或區域性資金分配干擾，使其脫鉤於弱勢美元環境。",
+        "judgment": "台幣逆勢偏弱，顯示本地資金流出或個別產業資本流動力量壓過美元回落的傳導效果。"
       },
       "jpy": {
-        "reaction": "USD/JPY 升至 161.54（+0.35%），日圓走弱。",
+        "reaction": "USD/JPY 回落至 161.37（日圓升值/回穩）",
         "consistent_with_dollar_pressure": "yes",
-        "local_correction_factor": "美日利差優勢持續發揮作用，未見本地政策干預或強勁避險支撐。",
-        "judgment": "日圓走勢符合美元指數走強與利差壓力傳導，維持偏弱格局。"
+        "local_correction_factor": "美日利差因美債殖利率回落而邊際收窄，減輕日圓貶值壓力。",
+        "judgment": "日圓走勢符合美元及美債殖利率走弱的基準傳導。"
       },
       "krw": {
-        "reaction": "daily_summary 未提供韓圜數據。",
+        "reaction": "待確認",
         "consistent_with_dollar_pressure": "unclear",
-        "local_correction_factor": "資料不足。",
-        "judgment": "資料不足以確認韓圜今日具體定價反應。"
+        "local_correction_factor": "資料不足， daily_summary 未提及韓圜具體數據。",
+        "judgment": "資料不足，待後續數據驗證。"
       }
     },
     "market_contradiction": {
-      "baseline_expectation": "核心通膨展現黏性且 Fed 暗示偏鷹立場，基準傳導預期美債殖利率與美元指數應同步走高。",
-      "actual_reaction": "美元指數受政策與利差支撐走高至105.65，但美債10年期殖利率卻受買盤壓制回落至4.93%。",
-      "most_non_obvious_link": "美債長端殖利率回落與美元指數走高之間的走勢分歧。",
-      "possible_explanation": "債市聚焦於 CPI 月率放緩與潛在就業降溫，吸引配置買盤鎖利壓低長端殖利率；而匯市則聚焦於 Fed 偏鷹立場與短端利差優勢，支撐美元走高。",
+      "baseline_expectation": "美債殖利率走低與美元指數跌破 105.5，理論上應帶動亞洲貨幣整體呈現集體升息或回穩走勢。",
+      "actual_reaction": "日圓顯著回穩（美元兌日圓降至 161.37），但台幣逆勢走弱（美元兌台幣升至 33.04）。",
+      "most_non_obvious_link": "在弱勢美元與金價反彈背景下，台幣與美元指數出現走向脫鉤的背離現象。",
+      "possible_explanation": "可能代表台幣市場受到本地特定資本外流、台股資金調撥或出口/科技產業資金短期變動主導，修正了整體美元走弱的傳導。",
       "is_correction_or_new_mainline": "correction_factor",
-      "how_to_integrate_into_main_theme": "將長端殖利率回落定位為「短期修正因子」，主導敘事仍由「高利率維持更久與利差強美元」掌控，但長端債市已開始定價成長放緩疑慮。",
+      "how_to_integrate_into_main_theme": "今日主線仍為「油價與就業降溫帶動殖利率與美元拉回」，台幣走弱應定位為亞幣內部的區域性資本流動修正因子，而非總體美債與美元的主線翻轉。",
       "presenter_story_angle": {
-        "opening_question": "當聯準會釋放偏鷹訊號且美元衝上105.65時，為什麼美國10年期公債殖利率反而下降到了4.93%？",
-        "normal_script": "按基準總經邏輯，通膨黏性與偏鷹 Fed 應同時推升美債殖利率與美元。",
-        "where_it_breaks": "今日債市未跟隨偏鷹立場走高，反因 CPI 月率放緩與長天期配置買盤進場，推動殖利率微幅回落。",
-        "why_it_matters": "這顯示市場並未盲目追高利率，匯市正計價政策利差優勢（美元強），而長端債市已開始引入就業降溫與成長放緩的修正因子（利率降）。",
-        "next_watch": "觀察即將公布的完整通膨與初領失業金數據，驗證美債長端殖利率回落是否能獲得勞動市場降溫的實質支持。"
+        "opening_question": "當油價走跌與美債殖利率拉回壓低美元時，為什麼日圓順勢回穩，台幣卻逆勢走弱？",
+        "normal_script": "能源價格走跌與勞動市場放緩修正了通膨黏性預期，推動 10 年期美債殖利率回落至 4.88%，美元指數順勢跌至 105.49，帶動黃金反彈與日圓回穩。",
+        "where_it_breaks": "然而傳導鏈終端的亞洲貨幣出現內部走勢分歧，台幣未隨美元走弱而升值，反而逆勢走貶至 33.04。",
+        "why_it_matters": "這代表全球總經層面受利差與通膨預期驅動，但區域資產仍受個別資金流向干擾，市場尚未形成全線拋售美元的共識。",
+        "next_watch": "需關注下一次初領失業金、非農就業數據及台幣市場的資金流向變化。"
       }
     },
     "pricing_assessment": {
-      "dominant_market_force": "聯準會偏鷹政策立場與相對利差優勢主導的強勢美元。",
-      "offsetting_force": "長天期公債配置買盤與 CPI 月率放緩/就業降溫疑慮。",
-      "most_non_obvious_signal": "10年期美債殖利率回落至4.93%與美元指數走強至105.65的短線走勢背離。",
-      "market_question": "長端公債買盤能否持續壓低殖利率，抑或偏鷹政策與核心通膨黏性將重新引導長端利率走高？",
-      "one_sentence_takeaway": "偏鷹政策與利差優勢維持美元強勢並壓迫亞幣與黃金，但通膨月率放緩誘發長端美債買盤進場，造成美債利率與美元短期走勢背離。",
-      "next_watch": "最新完整通膨數據與初領失業金變數，用以檢驗通膨月增放緩與勞動市場降溫修正因子的持續性。"
+      "dominant_market_force": "WTI 原油跌破 77 美元與就業降溫修正通膨黏性預期，帶動 10 年期美債殖利率降至 4.88% 與美元指數回落至 105.49。",
+      "offsetting_force": "前期通膨黏性討論殘留的鷹派隱憂，以及台幣市場個別資本流出導致的亞幣分歧。",
+      "most_non_obvious_signal": "美元指數走軟下，美元兌台幣逆勢走升至 33.04 的背離走勢。",
+      "market_question": "勞動市場邊際放緩與油價下跌，究竟是通膨舒緩的良性解方，還是經濟成長下行風險的早期預警？",
+      "one_sentence_takeaway": "油價與就業雙重降溫推動美債殖利率與美元走弱，帶動金價與日圓反彈，惟台幣受區域資金流影響呈現逆勢偏弱分歧。",
+      "next_watch": "觀察下一次初領失業金與非農就業數據以驗證勞動市場冷卻趨勢，並持續追蹤 WTI 能否在關鍵支撐位止跌。"
     }
   }
 }
