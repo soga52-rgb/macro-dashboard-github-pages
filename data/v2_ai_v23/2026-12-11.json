@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "generated_at": "2026-12-13T04:44:53.083830+08:00",
+  "generated_at": "2026-12-14T21:58:50.041376+08:00",
   "source_generated_at": "2026-12-13T04:43:53+08:00",
   "source_quotes": [
     [
@@ -266,7 +266,7 @@
   },
   "image": {
     "status": "ok",
-    "path": "assets/v2_ai/2026-12-11-48989255048-1.png",
+    "path": "assets/v2_ai/2026-12-11-49302961379-1.png",
     "width": 2336,
     "height": 1752
   },
@@ -291,6 +291,6 @@
     "status": "ok"
   },
   "input_fingerprint": "525ebc0163b772dacad32626f7bae63304ae261cc9be6e6776e25b15d1761d9f",
-  "visual_fingerprint": "400c46fac51f7fbb838757a31d388c7cc27726e48e90e592f915642fe9712135",
+  "visual_fingerprint": "a20f6d114f2034ffdbf1fc5856008073384e410f49fc371cf2a9ddc7234f2d77",
   "preview_version": "2.3"
 }
