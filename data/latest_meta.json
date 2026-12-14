@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T04:44:52+08:00",
+  "generated_at": "2026-12-14T22:57:52+08:00",
   "date": "2026-12-11",
   "history_dates": [
     "2026-12-11",
@@ -11,11 +11,11 @@
     "2026-12-03"
   ],
   "source": "Apps Script dashboard_html_source",
-  "html_length": 1341818,
-  "index_html_length": 1354117,
+  "html_length": 1074315,
+  "index_html_length": 1086464,
   "ai_presenter": "daily_macro_podcast_v1_compact_ui_v7",
   "daily_audio": {
-    "generated_at": "2026-12-13T04:44:52+08:00",
+    "generated_at": "2026-12-14T22:57:52+08:00",
     "date": "2026-12-11",
     "audio_file": "assets/audio/daily_ai_presenter_2026-12-11.mp3",
     "audio_exists": true,
