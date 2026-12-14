@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T22:56:59+08:00",
+  "generated_at": "2026-12-15T06:30:50+08:00",
   "source": "Google Sheets Today Daily Source",
   "mode": "today_daily_source",
   "data_status": "complete",
@@ -28,7 +28,7 @@
     ],
     "visual_note": {
       "title": "緊縮引發成長放緩擔憂，債市避險金價走強",
-      "file_id": "114Q6ZPsC6QLf50BzrTmahY-2uoSwPnor",
+      "file_id": "",
       "url": "https://drive.google.com/file/d/1poNJ5_24_bnwczYCNEvfp2gvq-9MNS-e/view?usp=drivesdk",
       "model": "gemini-3.1-flash-image"
     },

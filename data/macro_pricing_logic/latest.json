@@ -1,164 +1,156 @@
 {
-  "generated_at": "2026-12-14T22:57:52+08:00",
+  "generated_at": "2026-12-15T06:31:35+08:00",
   "date": "2026-12-11",
   "mode": "macro_pricing_logic_v4",
   "logic": {
     "pricing_context": {
-      "market_was_pricing": "緊縮政策維持高利率與通膨風險",
-      "new_information": "Fed官員沃勒警告過早降息風險，但市場對緊縮過度及經濟成長放緩擔憂加劇；10年期美債殖利率降至4.88%，原油(WTI)跌至77.20美元，金價升至3743.70美元，美元指數降至105.49。",
-      "pricing_question": "債市是否已開始優先定價成長降溫而非鷹派政策與通膨反彈風險？"
+      "market_was_pricing": "市場原先定價 Fed 政策將維持緊縮更久以對抗通膨黏性。",
+      "new_information": "Fed 官員沃勒發出過早降息風險的鷹派警告，但原油價格跌至 77.20 美元，市場轉而聚焦緊縮政策對經濟成長的壓制。",
+      "pricing_question": "鷹派立場是否已邊際失效，進而讓「過度緊縮致經濟降溫」成為債市與避險資產的主導定價邏輯？"
     },
     "input_material_mapping": {
       "inflation_materials": [
-        "WTI原油下跌至77.20美元，Brent原油同步回落",
-        "Fed官員沃勒警告過早降息風險"
+        "WTI 原油跌至 77.20 美元，反應需求端疑慮增強並形成通膨下行修正因子。"
       ],
       "rate_materials": [
-        "美國10年期公債殖利率下滑至4.88%",
-        "Fed官員沃勒發表鷹派言論但市場關注過度緊縮風險",
-        "市場對經濟成長放緩與需求疲弱的擔憂"
+        "Fed 沃勒警告過早降息風險。",
+        "美國 10 年期公債殖利率降至 4.88%，債市優先定價成長降溫而非通膨反彈。"
       ],
       "dollar_materials": [
-        "美元指數偏弱整理至105.49",
-        "美債殖利率回落壓制美元"
+        "美元指數（DXY）走弱整理至 105.49，受美債殖利率下滑壓制。"
       ],
       "gold_materials": [
-        "金價上漲至3743.70美元",
-        "實質利率下滑預期與市場避險需求升溫"
+        "黃金上漲至 3743.70 美元，反映實質利率下滑與避險需求升溫。"
       ],
       "asia_fx_materials": [
-        "日圓走強",
-        "台幣偏弱",
-        "亞洲貨幣對美元走勢分歧",
-        "韓圜缺乏具體數據（待確認）"
+        "日圓走強反映利差與避險需求，台幣偏弱顯示本地資金流或風險干擾，韓圜無資料待確認。"
       ],
-      "mapping_summary": "盤點顯示油價與美債殖利率同步下行，金價上漲，反映市場焦點轉向成長降溫與避險，Fed官員鷹派言論未能阻止利率與美元走弱。"
+      "mapping_summary": "今日素材集中於緊縮政策引發的需求放緩與成長擔憂，壓低原油與美債殖利率，帶動美元偏弱、金價走強與亞幣表現分歧。"
     },
     "inflation_expectation": {
       "energy": {
         "direction": "down",
         "importance": "high",
         "evidence": [
-          "WTI原油降至77.20美元，Brent原油同步回落"
+          "WTI 原油下跌至 77.20 美元"
         ],
-        "judgment": "需求疲弱擔憂主導油價走跌，提供能源通膨下行修正因子。"
+        "judgment": "油價走跌緩和能源通膨壓力，同時印證需求端出現走弱疑慮。"
       },
       "supply_chain": {
         "direction": "unclear",
         "importance": "low",
         "evidence": [],
-        "judgment": "摘要資料未提供供應鏈相關數據，標示為待確認。"
+        "judgment": "每日摘要未提供供應鏈或運價相關資訊，無法驗證。"
       },
       "price_data": {
         "direction": "unclear",
         "importance": "low",
         "evidence": [],
-        "judgment": "摘要資料未提供具體CPI/PPI/PCE數據，標示為待確認。"
+        "judgment": "每日摘要未提供最新 CPI/PPI/PCE 數據，無法驗證。"
       },
       "demand": {
         "direction": "down",
-        "importance": "high",
+        "importance": "medium",
         "evidence": [
-          "原油走跌反映需求疲弱擔憂",
-          "緊縮政策引發經濟成長放緩預期"
+          "市場擔憂緊縮政策過度壓制經濟動能，原油需求端擔憂上升"
         ],
-        "judgment": "市場定價需求面動能放緩，對總體需求形成壓抑。"
+        "judgment": "經濟動能降溫預期削弱對總體需求的評估，進而壓低通膨預期。"
       },
       "labor_market": {
         "direction": "unclear",
         "importance": "low",
         "evidence": [],
-        "judgment": "摘要資料未提供勞動市場數據，標示為待確認。"
+        "judgment": "每日摘要未提供就業市場最新統計數據，待後續驗證。"
       },
       "policy_expectation": {
         "direction": "mixed",
         "importance": "medium",
         "evidence": [
-          "Fed沃勒警告過早降息風險"
+          "Fed 沃勒警告過早降息風險"
         ],
-        "judgment": "Fed官員言論偏鷹，但市場更擔憂過度緊縮壓制經濟，政策對通膨預期的引導出現邊際遞減。"
+        "judgment": "Fed 官方維持偏鷹立場，但市場對該立場的解讀轉向對經濟成長的副作用。"
       },
       "summary": {
         "overall_direction": "down",
         "strength": "medium",
-        "dominant_force": "原油價格走跌與需求放緩擔憂壓抑通膨預期",
-        "offsetting_force": "Fed官員警告過早降息風險的鷹派基調",
-        "judgment": "能源價格下行疊加需求疲弱預期，使今日綜合通膨預期呈現偏弱態勢。"
+        "dominant_force": "原油走跌與需求端成長降溫的疑慮。",
+        "offsetting_force": "Fed 官員重申防範過早降息的緊縮政策態度。",
+        "judgment": "油價下跌與需求走弱預期主導了今日通膨預期的下行修正。"
       }
     },
     "rate_pricing": {
       "direction": "down",
-      "link_with_inflation_expectation": "與通膨預期下降同向，原油走跌緩和通膨壓力，提供美債殖利率回落的空間。",
-      "fed_policy_signal": "Fed沃勒發出過早降息警示，但市場未對鷹派言論強烈反應。",
-      "treasury_supply_demand": "資料不足以確定具體供需標售狀況。",
-      "term_premium": "資料不足以確定期限溢價變化。",
-      "safe_haven_bond_buying": "成長放緩擔憂引發資金流入長債避險，推升債券價格。",
-      "growth_concern_or_cut_expectation": "市場優先定價緊縮政策可能過度壓制經濟動能，帶動10年期殖利率降至4.88%。",
-      "dominant_force": "成長放緩擔憂與避險買盤主導",
-      "judgment": "美債殖利率下行主因市場優先定價經濟成長放緩風險，壓過Fed官員的鷹派政策表態。"
+      "link_with_inflation_expectation": "同向，通膨預期受油價與需求放緩削弱，減輕長端殖利率上行壓力。",
+      "fed_policy_signal": "沃勒釋放偏鷹發言，防範過早降息，但未獲債市正面推升殖利率。",
+      "treasury_supply_demand": "資料未提供發債資訊，長端買盤主要由避險與成長放緩預期驅動。",
+      "term_premium": "受成長降溫與經濟動能放緩疑慮影響，長端期限溢價受到壓制。",
+      "safe_haven_bond_buying": "顯著存在，市場因憂心政策過度緊縮而將資金轉向長端公債避險。",
+      "growth_concern_or_cut_expectation": "成長降溫擔憂主導盤面，超越短期政策偏鷹對殖利率的提振作用。",
+      "dominant_force": "對緊縮政策扼殺經濟成長的疑慮以及債市避險需求。",
+      "judgment": "長端債市選擇將政策緊縮解讀為未來的成長放緩而非通膨黏性，推動 10 年期美債殖利率回落至 4.88%。"
     },
     "dollar_pricing": {
       "direction": "down",
-      "link_with_rates": "與美債殖利率同向，美債10年期殖利率下滑至4.88%削弱利差優勢，拖累美元指數整理。",
-      "safe_haven_dollar": "避險資金今日優先流入美債與黃金，而非美元。",
-      "liquidity_demand": "資料不足，未顯示美元流動性緊張。",
-      "other_currency_weakness": "日圓走強修正了美元整體強勢。",
-      "us_relative_growth_or_policy": "對美國經濟成長降溫的擔憂減弱了美國相對經濟韌性溢價。",
-      "dominant_force": "美債殖利率回落與美國成長降溫預期",
-      "judgment": "美元指數下滑至105.49，主要承壓於長端美債殖利率下行與市場對美國成長前景的疑慮。"
+      "link_with_rates": "同向，美債殖利率下行削減美元的利差支撐力道。",
+      "safe_haven_dollar": "資金避險主要流向公債與黃金，美元未獲得顯著的避險買盤挹注。",
+      "liquidity_demand": "資料未顯示美元流動性緊張或異常需求。",
+      "other_currency_weakness": "非美貨幣表現分歧，日圓走強顯示美元並非全面強勢。",
+      "us_relative_growth_or_policy": "美國經濟相對韌性受到緊縮過度疑慮的考驗。",
+      "dominant_force": "美債殖利率回落與美日利差收窄預期。",
+      "judgment": "美元指數受殖利率下滑拖累，呈現偏弱整理至 105.49 水位。"
     },
     "gold_pricing": {
       "direction": "up",
-      "rate_or_real_rate_pressure": "名目與實質利率下行（10年期降至4.88%）降低持金機會成本。",
-      "dollar_effect": "美元偏弱整理（105.49）提供金價上行支撐。",
-      "safe_haven_demand": "緊縮引發成長放緩風險，推升市場防禦性避險需求。",
-      "central_bank_buying": "資料不足，待確認。",
-      "geopolitical_risk": "資料不足，待確認。",
-      "dominant_force": "實質利率下滑預期與成長放緩避險需求雙重推升",
-      "judgment": "金價大漲至3743.70美元，反映市場在利率回落與經濟疑慮下的強烈防禦配置需求。"
+      "rate_or_real_rate_pressure": "10 年期美債殖利率降至 4.88%，名目與實質利率下行緩解金價持有成本。",
+      "dollar_effect": "美元指數走弱至 105.49，為計價貨幣層面提供支撐效果。",
+      "safe_haven_demand": "成長降溫疑慮升溫，促使防禦性資金流入黃金。",
+      "central_bank_buying": "資料未提供央行最新買盤數據，待驗證。",
+      "geopolitical_risk": "資料未特別提及地緣政治衝突變化。",
+      "dominant_force": "名目與實質利率下滑結合經濟成長放緩下的避險需求。",
+      "judgment": "在利率下行與防禦性買盤共振下，金價大幅走升至 3743.70 美元。"
     },
     "asia_fx_pricing": {
       "twd": {
         "reaction": "偏弱",
         "consistent_with_dollar_pressure": "no",
-        "local_correction_factor": "本地資金流或區域風險可能主導，抵銷美元偏弱帶來的好處。",
-        "judgment": "美元偏弱但台幣未能跟進升值，顯示本地資金動向或區域因素形成修正。"
+        "local_correction_factor": "受到本地資金流出或區域風險干擾，未隨美元指數走弱而升值。",
+        "judgment": "台幣走勢與美元壓抑趨勢分歧，顯示本地特定因素主導短線表現。"
       },
       "jpy": {
         "reaction": "走強",
         "consistent_with_dollar_pressure": "yes",
-        "local_correction_factor": "美日利差縮小與避險屬性發揮作用。",
-        "judgment": "美債殖利率下滑帶動美日利差收窄，日圓隨美元偏弱而順勢走強。"
+        "local_correction_factor": "美日利差縮小預期與避險資金回流支撐日圓。",
+        "judgment": "日圓走強符合美債殖利率回落與美元偏弱的傳導鏈路。"
       },
       "krw": {
-        "reaction": "資料不足",
+        "reaction": "待確認",
         "consistent_with_dollar_pressure": "unclear",
-        "local_correction_factor": "資料不足（待確認）",
-        "judgment": "摘要中未提供韓圜具體走勢數據，尚待後續驗證。"
+        "local_correction_factor": "daily_summary 未提供韓圜匯率與相關新聞，無法驗證。",
+        "judgment": "資料不足，待確認。"
       }
     },
     "market_contradiction": {
-      "baseline_expectation": "Fed官員發表鷹派言論（警告過早降息風險），正常傳導應推升利率預期、美債殖利率與美元。",
-      "actual_reaction": "10年期美債殖利率降至4.88%，美元指數降至105.49，金價與油價走勢分歧（金升油跌）。",
-      "most_non_obvious_link": "Fed官員鷹派發言與美債殖利率下行之間的脫鉤。",
-      "possible_explanation": "債市將鷹派發言解讀為政策有過度緊縮風險，進而提高對未來經濟成長放緩的定價，導致長端利率不升反降。",
+      "baseline_expectation": "當 Fed 官員釋放防範過早降息的鷹派訊號時，市場基準劇本應為美債殖利率上行、美元走強並壓抑黃金。",
+      "actual_reaction": "美債殖利率不升反降至 4.88%，美元走弱至 105.49，黃金大漲至 3743.70 美元，原油下跌至 77.20 美元。",
+      "most_non_obvious_link": "鷹派政策訊號未引發美債拋售，反而引發對經濟過度緊縮的擔憂，進而壓低長端殖利率。",
+      "possible_explanation": "市場已跨越「通膨黏性」階段，轉而定價「高利率將壓抑經濟成長」，將鷹派發言解讀為經濟下行風險。",
       "is_correction_or_new_mainline": "new_mainline_signal",
-      "how_to_integrate_into_main_theme": "將 Fed 鷹派訊號轉化為「經濟成長降溫」的催化劑，說明市場已從「定價通膨與升息」轉為「定價緊縮副作用與成長放緩」。",
+      "how_to_integrate_into_main_theme": "把市場矛盾解讀為定價主線轉移：成長放緩擔憂取代通膨反彈成為第一主線，導致殖利率與油價下行、避險金價走高。",
       "presenter_story_angle": {
-        "opening_question": "為什麼 Fed 官員沃勒出來放鷹警告過早降息，美債殖利率與美元卻不升反跌？",
-        "normal_script": "按基準路徑，央行官員強調高利率，美債殖利率應受到支撐，帶動美元走強並壓制黃金。",
-        "where_it_breaks": "今日美債10年期殖利率反而降至4.88%，金價更衝上3743.70美元。",
-        "why_it_matters": "這代表債市當前的主要矛盾已不在於通膨反彈，而是擔心Fed緊縮過頭會扼殺經濟成長。",
-        "next_watch": "後續需觀察美國就業與經濟軟數據，驗證成長降溫預期能否被經濟數據支持。"
+        "opening_question": "為什麼在 Fed 官員公開警告過早降息風險時，10 年期美債殖利率卻一路下滑至 4.88%？",
+        "normal_script": "按常規邏輯，央行鷹派態度應推升長端利率並支撐美元。",
+        "where_it_breaks": "但今日市場選擇無視通膨威脅，反而因原油重挫至 77.20 美元，將重點放在政策過度緊縮對經濟成長的傷害。",
+        "why_it_matters": "這代表主導市場的敘事已轉向「成長降溫疑慮」，帶動避險資金湧入黃金推升至 3743.70 美元，但也造成亞幣出現日圓強、台幣弱的分歧現象。",
+        "next_watch": "觀察美國後續就業與軟性經濟數據，驗證成長放緩是否獲得數據支持。"
       }
     },
     "pricing_assessment": {
-      "dominant_market_force": "市場對 Fed 緊縮政策過度壓制經濟動能的「成長放緩擔憂」",
-      "offsetting_force": "Fed 官員的鷹派政策立場及亞幣內部分歧（如台幣偏弱）",
-      "most_non_obvious_signal": "Fed 沃勒放鷹下，10年期美債殖利率仍大幅回落至4.88%",
-      "market_question": "市場對成長放緩的定價是否過度領先，仍待後續經濟硬數據驗證。",
-      "one_sentence_takeaway": "債市忽視 Fed 鷹派警示並優先定價成長降溫，帶動殖利率與美元走弱、金價上漲。",
-      "next_watch": "美國就業與消費軟數據，以及 Fed 政策會議對降息路徑的最新指引。"
+      "dominant_market_force": "對 Fed 過度緊縮引發經濟成長降溫的擔憂與防禦性避險需求。",
+      "offsetting_force": "Fed 官員重申高利率防範通膨的鷹派政策表態。",
+      "most_non_obvious_signal": "鷹派政策談話下美債殖利率下行至 4.88% 與金價強勢衝高至 3743.70 美元。",
+      "market_question": "經濟放緩疑慮是否會持續深化，進而逼迫債市進一步倒逼 Fed 改變政策路徑？",
+      "one_sentence_takeaway": "市場優先定價「緊縮過度致成長放緩」而非「通膨黏性」，鷹派訊號被轉化為債市與黃金的避險推動力。",
+      "next_watch": "美國就業與經濟動能軟數據，以及國際油價是否續跌以印證需求放緩。"
     }
   }
 }
