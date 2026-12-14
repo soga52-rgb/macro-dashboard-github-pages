@@ -1,0 +1,73 @@
+name: Validate 3D market visual (one image)
+on:
+  push:
+    branches:
+      - test/visual-3d-20261214
+    paths:
+      - .github/workflows/test_visual_3d.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  render:
+    if: github.ref == 'refs/heads/test/visual-3d-20261214'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m pip install pillow
+      - name: Generate only one image using archived validated analysis
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          V2_PREVIEW_VERSION: "2.3"
+          GEMINI_IMAGE_MODEL: gemini-nano-banana-3
+        run: |
+          python - <<'PY'
+          import sys, json, hashlib, io
+          from pathlib import Path
+          from PIL import Image
+          sys.path.insert(0, "scripts")
+          import build_v2_ai_preview as ai
+          date = "2026-12-09"
+          bundle = ai.read(f"data/v24b/{date}.json")
+          report = bundle["quotes"]
+          ai.validate_inputs(bundle["payload"],report,date)
+          assert ai.candidate_matches(bundle["ai"],bundle["payload"],report,date)
+          assert all(a["quote_date"] == date for a in report["assets"])
+          logic = bundle["ai"]["logic"]
+          source_note = ("\n以下是原始行情，優先於摘要中的四捨五入報價。"
+              "change 為來源相鄰有效報價的差異，未必是同一交易日變動。"
+              "quote_date 是來源報價日；不同日期的匯率僅作非同步驗證，"
+              "不能宣稱為同日收盤反應或推斷未證實因果。不得把資料缺失解讀為持平。\n"
+              + json.dumps(ai.analysis_quotes(report),ensure_ascii=False))
+          source_note += ("\n以上行情直接來自 Google Sheets 的日期校正後序列。"
+              "數值為資料庫所存觀測值，不保證是最終收盤價；"
+              "若舊摘要與修正後的報價日期、漲跌或方向衝突，以原始行情為準，"
+              "不得沿用舊摘要的亞幣落後判斷，新聞僅作背景。")
+          visual = ai.visual_prompt_text()
+          visual += "\n若亞洲匯率報價日與市場資料日不同，必須標示該匯率報價日，或省略它。"
+          visual += "\n市場資料日："+date+"\n"+json.dumps(logic,ensure_ascii=False)+source_note
+          assert "3D 黏土" in visual
+          raw,w,h = ai.image_bytes(ai.interact(ai.MODELS["image"],visual,
+              {"type":"image","mime_type":"image/png","aspect_ratio":"4:3","image_size":"2K"}))
+          out=Path("test-output/visual-3d")
+          out.mkdir(parents=True,exist_ok=True)
+          (out/"market-2026-12-09.png").write_bytes(raw)
+          with Image.open(io.BytesIO(raw)) as im:
+              im.thumbnail((1200,900))
+              im.save(out/"preview.jpg",quality=88)
+          (out/"result.json").write_text(json.dumps({"date":date,"model":ai.MODELS["image"],
+              "width":w,"height":h,"visual_fingerprint":ai.visual_fingerprint(),
+              "sha256":hashlib.sha256(raw).hexdigest(),"api_calls":1},indent=2)+"\n")
+          print(f"[PASS] Nano Banana 3 generated {w}x{h}, one image API call; no text or TTS calls.")
+          PY
+      - name: Publish test branch only
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add test-output/visual-3d
+          git commit -m "Save isolated 3D visual validation result"
+          git push origin HEAD:refs/heads/test/visual-3d-20261214
