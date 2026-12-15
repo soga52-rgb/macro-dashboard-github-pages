@@ -121,14 +121,14 @@ async function start(){
    try{const newer=await getJSON("../data/v24b/latest_meta.json");
     if(dateOK(newer.date)&&newer.version==="2.4b"&&Array.isArray(newer.independent_dates)){
      independentDates=new Set(newer.independent_dates.filter(dateOK));
-     if(independentDates.has(newer.date)&&newer.date>=meta.date)meta=newer;
+     if(independentDates.has(newer.date))meta={...newer,history_dates:[...new Set([...arr(newer.history_dates),...arr(meta.history_dates),...independentDates])].sort().reverse()};
      else meta={...meta,history_dates:[...new Set([...arr(meta.history_dates),...independentDates])].sort().reverse()};
     }
    }catch{}
   }
   latestMeta=meta;
   const dates=[...new Set([meta.date,...arr(meta.history_dates)])].filter(dateOK).sort().reverse();
-  select.replaceChildren(...dates.map(date=>{const o=document.createElement("option");o.value=date;o.textContent=date+(date===meta.date?"（最新）":"");return o}));select.value=meta.date;select.disabled=false;select.addEventListener("change",()=>show(select.value));await show(meta.date);
+  select.replaceChildren(...dates.map(date=>{const o=document.createElement("option");o.value=date;o.textContent=date+(date===meta.date?(refined&&independentDates.has(date)?"（最近已驗證）":"（最新）"):"");return o}));select.value=meta.date;select.disabled=false;select.addEventListener("change",()=>show(select.value));await show(meta.date);
  }catch(e){status.textContent="讀取資料失敗，請重新整理或返回現行版。";status.classList.add("error");}
 }
 
