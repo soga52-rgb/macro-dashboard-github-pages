@@ -1,0 +1,46 @@
+name: Test introduction dual-speaker voice
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  voice-sample:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install Edge TTS and FFmpeg
+        run: |
+          python -m pip install edge-tts
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg
+      - name: Generate Taiwanese Mandarin dialogue
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p voice-parts output
+          edge-tts --voice zh-TW-HsiaoChenNeural --rate=-8% --pitch=-5Hz --text '各位主管、各位同仁，大家好！今天我們要介紹全球總經觀測站。' --write-media voice-parts/01.mp3
+          edge-tts --voice zh-TW-YunJheNeural --rate=-6% --pitch=+0Hz --text '我們把數據蒐集、人工智慧分析、圖像生成與網頁發布，串接成一套自動化系統。' --write-media voice-parts/02.mp3
+          edge-tts --voice zh-TW-HsiaoChenNeural --rate=-8% --pitch=-5Hz --text '所以，不需要每天手動整理資料嗎？' --write-media voice-parts/03.mp3
+          edge-tts --voice zh-TW-YunJheNeural --rate=-6% --pitch=+0Hz --text '沒錯！讓程式負責重複工作，把人的時間留給分析與判斷。' --write-media voice-parts/04.mp3
+          for n in 01 02 03 04; do
+            test -s "voice-parts/$n.mp3"
+            ffmpeg -v error -y -i "voice-parts/$n.mp3" -af 'apad=pad_dur=0.30' -ar 24000 -ac 1 "voice-parts/$n.wav"
+          done
+          printf "file '01.wav'\nfile '02.wav'\nfile '03.wav'\nfile '04.wav'\n" > voice-parts/concat.txt
+          ffmpeg -v error -y -f concat -safe 0 -i voice-parts/concat.txt -c:a libmp3lame -b:a 96k output/macro_intro_voice_sample.mp3
+          ffmpeg -v error -xerror -i output/macro_intro_voice_sample.mp3 -f null -
+          ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1 output/macro_intro_voice_sample.mp3
+          test -s output/macro_intro_voice_sample.mp3
+      - name: Upload voice sample
+        uses: actions/upload-artifact@v4
+        with:
+          name: macro-intro-voice-sample
+          path: output/macro_intro_voice_sample.mp3
+          if-no-files-found: error
+          retention-days: 7
