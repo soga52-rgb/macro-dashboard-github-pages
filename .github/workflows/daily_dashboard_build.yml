@@ -68,13 +68,14 @@ jobs:
         continue-on-error: true
         run: node scripts/export_market_quotes.mjs
 
-      - name: Generate daily V2.3 AI report
+      - name: Generate daily V2.4b direct GAS JSON report
         id: v2_ai
-        if: steps.refresh.outputs.skip != 'true' && steps.export_quotes.outcome == 'success'
+        if: steps.refresh.outputs.skip != 'true'
         continue-on-error: true
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           V2_PREVIEW_VERSION: "2.3"
+          TODAY_DAILY_SOURCE_URL: ${{ secrets.TODAY_DAILY_SOURCE_URL }}
           GEMINI_PRICING_MODEL: gemini-4-carbon
           GEMINI_PRESENTER_MODEL: gemini-4-hydrogen
           GEMINI_IMAGE_MODEL: gemini-nano-banana-3
@@ -84,15 +85,16 @@ jobs:
           DAILY_TTS_VOLUME: "+0%"
           DAILY_TTS_PITCH: "-5Hz"
         run: |
-          python -m py_compile scripts/build_v2_ai_preview.py
+          python -m py_compile scripts/build_v2_ai_preview.py scripts/build_v24b_daily.py
           python scripts/build_v2_ai_preview.py --self-test
-          python scripts/build_v2_ai_preview.py
+          python scripts/build_v24b_daily.py --self-test
+          python scripts/build_v24b_daily.py
 
-      - name: Report V2 generation failure
+      - name: Report quote export or independent generation failure
         if: steps.refresh.outputs.skip != 'true' && (steps.export_quotes.outcome != 'success' || steps.v2_ai.outcome == 'failure')
         run: |
-          echo "::warning::V2 quote export or AI generation failed; publishing the existing daily dashboard and available data only."
-          echo "### V2 AI generation failed; legacy dashboard preserved" >> "$GITHUB_STEP_SUMMARY"
+          echo "::warning::Legacy quote export or V2.4b generation failed; last verified independent report remains available."
+          echo "### Quote export or V2.4b generation failed; last verified report preserved" >> "$GITHUB_STEP_SUMMARY"
 
       - name: Commit generated site
         if: steps.refresh.outputs.skip != 'true'
