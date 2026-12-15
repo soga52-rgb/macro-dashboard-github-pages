@@ -9,7 +9,7 @@ permissions:
 jobs:
   voice-sample:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 18
     steps:
       - uses: actions/setup-python@v5
         with:
@@ -24,10 +24,29 @@ jobs:
         run: |
           set -euo pipefail
           mkdir -p voice-parts output
-          edge-tts --voice zh-TW-HsiaoChenNeural --rate=-8% --pitch=-5Hz --text '各位主管、各位同仁，大家好！今天我們要介紹全球總經觀測站。' --write-media voice-parts/01.mp3
-          edge-tts --voice zh-TW-YunJheNeural --rate=-6% --pitch=+0Hz --text '我們把數據蒐集、人工智慧分析、圖像生成與網頁發布，串接成一套自動化系統。' --write-media voice-parts/02.mp3
-          edge-tts --voice zh-TW-HsiaoChenNeural --rate=-8% --pitch=-5Hz --text '所以，不需要每天手動整理資料嗎？' --write-media voice-parts/03.mp3
-          edge-tts --voice zh-TW-YunJheNeural --rate=-6% --pitch=+0Hz --text '沒錯！讓程式負責重複工作，把人的時間留給分析與判斷。' --write-media voice-parts/04.mp3
+          synthesize() {
+            local voice="$1" rate="$2" pitch="$3" dialogue="$4" out="$5"
+            local delay attempt=0
+            for delay in 0 15 30; do
+              if [ "$delay" -gt 0 ]; then sleep "$delay"; fi
+              attempt=$((attempt + 1))
+              echo "[TTS] $out | $voice | attempt $attempt/3"
+              rm -f "$out"
+              if timeout 60s edge-tts --voice "$voice" --rate="$rate" --pitch="$pitch" --text "$dialogue" --write-media "$out" && test -s "$out" && ffmpeg -v error -xerror -i "$out" -f null -; then
+                echo "[PASS] $out"
+                sleep 3
+                return 0
+              fi
+              echo "::warning::TTS failed for $out ($voice), attempt $attempt"
+            done
+            rm -f "$out"
+            echo "::error::TTS unavailable after 3 attempts for $out ($voice)"
+            return 1
+          }
+          synthesize zh-TW-HsiaoChenNeural -8% -5Hz '各位主管、各位同仁，大家好！今天我們要介紹全球總經觀測站。' voice-parts/01.mp3
+          synthesize zh-TW-YunJheNeural -6% +0Hz '我們把數據蒐集、人工智慧分析、圖像生成與網頁發布，串接成一套自動化系統。' voice-parts/02.mp3
+          synthesize zh-TW-HsiaoChenNeural -8% -5Hz '所以，不需要每天手動整理資料嗎？' voice-parts/03.mp3
+          synthesize zh-TW-YunJheNeural -6% +0Hz '沒錯！讓程式負責重複工作，把人的時間留給分析與判斷。' voice-parts/04.mp3
           for n in 01 02 03 04; do
             test -s "voice-parts/$n.mp3"
             ffmpeg -v error -y -i "voice-parts/$n.mp3" -af 'apad=pad_dur=0.30' -ar 24000 -ac 1 "voice-parts/$n.wav"
