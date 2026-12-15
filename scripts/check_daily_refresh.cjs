@@ -9,9 +9,10 @@ function mediaExists(p,date,ext){
 }
 let skip=false;
 try{
- const m=read("data/latest_meta.json");
- if(!/^\d{4}-\d{2}-\d{2}$/.test(m.date))throw Error("Invalid report date");
- skip=scheduledReportReady(m,read("data/history/"+m.date+".json"),read("data/market_quotes/"+m.date+".json"),read("data/v2_ai_v23/"+m.date+".json"),new Date(),mediaExists);
+ const m=read("data/v24b/latest_meta.json");
+ if(m.version!=="2.4b"||!/^\d{4}-\d{2}-\d{2}$/.test(m.date)||!m.independent_dates?.includes(m.date))throw Error("Invalid independent report date");
+ const bundle=read("data/v24b/"+m.date+".json");
+ skip=bundle.date===m.date&&Array.isArray(bundle.quotes?.assets)&&bundle.quotes.assets.every(a=>a.quote_date===m.date)&&scheduledReportReady(m,bundle.payload,bundle.quotes,bundle.ai,new Date(),mediaExists);
 }catch{console.log("[refresh] No complete current report found")}
 console.log(skip?"[refresh] Complete current report exists; skip scheduled duplicate":"[refresh] Refresh required");
 fs.appendFileSync(process.env.GITHUB_OUTPUT,"skip="+skip+"\n");
