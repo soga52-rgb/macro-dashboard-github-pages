@@ -1,0 +1,164 @@
+{
+  "generated_at": "2026-12-16T09:09:33+08:00",
+  "date": "2026-12-15",
+  "mode": "macro_pricing_logic_v4",
+  "logic": {
+    "pricing_context": {
+      "market_was_pricing": "聯準會終點利率區間與維持高利率的時間長度（Higher for longer）。",
+      "new_information": "Fed官員穆薩萊姆釋出春季可能需再升息幾次之鷹派言論；WTI原油價格回落至76.12美元；美債2年期與10年期殖利率倒掛加劇至兩年低點；US10Y下行至4.839%；美元指數DXY走弱至105.80。",
+      "pricing_question": "在聯準會偏鷹升息訊號下，長端美債殖利率為何因成長擔憂不升反降，並如何影響美元、亞幣與黃金的跨資產傳導？"
+    },
+    "input_material_mapping": {
+      "inflation_materials": [
+        "WTI原油價格回落至76.12美元/桶，能源通膨上行壓力短線緩和",
+        "Fed官員穆薩萊姆表示春季可能需要再升息幾次，強化政策抗通膨立場"
+      ],
+      "rate_materials": [
+        "Fed官員穆薩萊姆偏鷹言論推升政策利率預期",
+        "美國2年期與10年期公債殖利率倒掛加劇至兩年低點",
+        "US10Y殖利率下行至4.839%",
+        "市場對高利率過度緊縮傷害長期經濟成長之擔憂"
+      ],
+      "dollar_materials": [
+        "美元指數DXY微幅走弱至105.80",
+        "美債長端殖利率回落壓抑美元動能",
+        "美亞龐大實質利差持續對亞幣構成壓力"
+      ],
+      "gold_materials": [
+        "美債長端殖利率回落（US10Y至4.839%）減輕持有黃金成本",
+        "美元指數回檔至105.80提供黃金反彈空間",
+        "經濟成長放緩疑慮帶來部分避險需求"
+      ],
+      "asia_fx_materials": [
+        "日圓跌至161.78、台幣跌至33.10，亞洲貨幣維持偏弱",
+        "美亞龐大實質利差持續施加貶值壓力"
+      ],
+      "mapping_summary": "新聞與數據顯示通膨面受原油回落與央行鷹派拉鋸；利率面受升息預期與成長擔憂拉扯，長端殖利率下行；美元隨殖利率回落，但亞幣因實質利差依然承壓，黃金則受惠於殖利率與美元走弱獲得支撐。"
+    },
+    "inflation_expectation": {
+      "energy": {
+        "direction": "down",
+        "importance": "medium",
+        "evidence": [
+          "WTI原油價格回落至76.12美元/桶"
+        ],
+        "judgment": "原油市場回吐漲幅使能源通膨短線上行壓力獲得緩和。"
+      },
+      "supply_chain": {
+        "direction": "unclear",
+        "importance": "low",
+        "evidence": [],
+        "judgment": "daily_summary未提供供應鏈與運價相關數據。"
+      },
+      "price_data": {
+        "direction": "unclear",
+        "importance": "low",
+        "evidence": [],
+        "judgment": "daily_summary未提供具體CPI/PPI/PCE數據。"
+      },
+      "demand": {
+        "direction": "down",
+        "importance": "medium",
+        "evidence": [
+          "市場對高利率環境壓抑長期經濟動能與需求的擔憂升溫"
+        ],
+        "judgment": "景氣放緩預期削弱中長期總體需求面通膨動力。"
+      },
+      "labor_market": {
+        "direction": "unclear",
+        "importance": "low",
+        "evidence": [],
+        "judgment": "daily_summary未提供就業市場相關數據。"
+      },
+      "policy_expectation": {
+        "direction": "up",
+        "importance": "high",
+        "evidence": [
+          "Fed官員穆薩萊姆表示至春季可能需要再升息幾次"
+        ],
+        "judgment": "央行官員展現壓制通膨決心，推升政策利率路徑預期。"
+      },
+      "summary": {
+        "overall_direction": "mixed",
+        "strength": "medium",
+        "dominant_force": "Fed官員鷹派升息言論推升政策通膨壓制預期",
+        "offsetting_force": "原油價格回檔與長期經濟成長降溫疑慮",
+        "judgment": "通膨預期呈現政策面偏鷹推升與商品面、需求面走弱之拉鋸，整體通膨預期定價呈現分歧（mixed）。"
+      }
+    },
+    "rate_pricing": {
+      "direction": "down",
+      "link_with_inflation_expectation": "反向；雖政策抗通膨預期偏鷹，但長端殖利率受長期經濟成長降溫疑慮主導而下行。",
+      "fed_policy_signal": "穆薩萊姆釋出春季可能再升息幾次之言論，推升政策利率與短端預期。",
+      "treasury_supply_demand": "待確認，daily_summary未提供具體發債與供需細節。",
+      "term_premium": "待確認，daily_summary未提供期限溢價具體數據。",
+      "safe_haven_bond_buying": "經濟成長放緩與過度緊縮疑慮誘發長端避險買盤進駐。",
+      "growth_concern_or_cut_expectation": "高利率壓抑長期經濟動能成為關鍵修正因子，導致2Y10Y殖利率倒掛加劇至兩年低點。",
+      "dominant_force": "長期經濟成長降溫與過度緊縮之擔憂壓過鷹派升息言論對長端殖利率的推升作用。",
+      "judgment": "長端美債殖利率US10Y下行至4.839%。儘管Fed官員釋出鷹派訊號，但市場將焦點轉向過度緊縮對經濟成長的傷害，長端殖利率不升反降，殖利率曲線倒掛加劇。"
+    },
+    "dollar_pricing": {
+      "direction": "down",
+      "link_with_rates": "同向；美元指數DXY隨美債長端殖利率回落而微幅走弱至105.80。",
+      "safe_haven_dollar": "無顯著避險買盤推升美元，美元主要受長端殖利率回檔牽引。",
+      "liquidity_demand": "無顯著美元流動性緊張訊號。",
+      "other_currency_weakness": "亞幣自身受龐大實質利差壓制依然偏弱，未反向推升美元突破。",
+      "us_relative_growth_or_policy": "美國長期經濟成長放緩疑慮微幅削弱美元強勢動能。",
+      "dominant_force": "美債長端殖利率回落壓抑美元指數表現。",
+      "judgment": "美元指數DXY微幅走弱至105.80，主因長端美債殖利率回檔所致，惟美亞龐大利差仍為美元提供底部支撐。"
+    },
+    "gold_pricing": {
+      "direction": "up",
+      "rate_or_real_rate_pressure": "美債長端殖利率回落（US10Y至4.839%）減輕持有黃金的機會成本壓力。",
+      "dollar_effect": "美元指數走弱至105.80，對以美元計價的黃金形成支撐。",
+      "safe_haven_demand": "經濟衰退與過度緊縮疑慮帶來部分避險需求。",
+      "central_bank_buying": "待確認，daily_summary未提供央行購金數據。",
+      "geopolitical_risk": "待確認，daily_summary未提及地緣政治衝突變化。",
+      "dominant_force": "美債長端殖利率與美元指數同步回落。",
+      "judgment": "黃金定價獲得支撐反彈，主因長端殖利率與美元雙雙回落減輕資產壓迫感，同時市場對經濟成長放緩的擔憂提供部分避險買盤。"
+    },
+    "asia_fx_pricing": {
+      "twd": {
+        "reaction": "台幣跌至33.10，維持偏弱格局。",
+        "consistent_with_dollar_pressure": "no",
+        "local_correction_factor": "美台龐大實質利差壓力壓過美元短線微幅回檔的影響。",
+        "judgment": "台幣並未隨美元回落而升值，顯示美台龐大利差仍為市場主導因子。"
+      },
+      "jpy": {
+        "reaction": "日圓跌至161.78，維持偏弱格局。",
+        "consistent_with_dollar_pressure": "no",
+        "local_correction_factor": "美日實質利差依然巨大，且日本自身政策緊縮步調緩慢。",
+        "judgment": "日圓未能受惠於美元微幅回落，實質利差優勢壓制日圓表現。"
+      },
+      "krw": {
+        "reaction": "待確認",
+        "consistent_with_dollar_pressure": "unclear",
+        "local_correction_factor": "待確認，daily_summary未提供韓圜相關數據。",
+        "judgment": "資料不足以判斷韓圜今日定價邏輯。"
+      }
+    },
+    "market_contradiction": {
+      "baseline_expectation": "Fed官員發表春季可能續升息之鷹派言論，應推升殖利率與美元走強。",
+      "actual_reaction": "美債長端殖利率US10Y不升反降至4.839%，美元指數DXY微幅走弱至105.80，且亞幣（日圓、台幣）並未因美元走弱而回升。",
+      "most_non_obvious_link": "鷹派升息訊號釋出時，長端公債殖利率卻因成長擔憂下行，且美元走弱並未帶動亞幣反彈。",
+      "possible_explanation": "市場將央行鷹派言論解讀為「過度緊縮風險」，進而定價長期經濟成長降溫（促使曲線倒掛加劇與長債殖利率下行）；亞幣則仍受制於絕對利差劣勢。",
+      "is_correction_or_new_mainline": "correction_factor",
+      "how_to_integrate_into_main_theme": "將「成長放緩擔憂」作為修正因子嵌入利率定價鏈條：升息預期推升短端並加劇倒掛，但成長疑慮壓低長端，進而導致跨資產傳導出現分歧。",
+      "presenter_story_angle": {
+        "opening_question": "當聯準會官員釋出春季可能繼續升息的鷹派訊號時，為何美債10年期殖利率與美元指數卻雙雙下行？",
+        "normal_script": "照常理，央行偏鷹往往會推高殖利率並支撐美元強勢。",
+        "where_it_breaks": "但今日美債2年期與10年期倒掛加劇至兩年低點，長端殖利率降至4.839%，美元指數回檔至105.80。",
+        "why_it_matters": "這表明市場對高利率壓抑長期經濟動能的擔憂壓過了鷹派升息的直接衝擊，成長降溫成為主導長端資產的關鍵修正因子。",
+        "next_watch": "未來需密切觀察美債曲線倒掛是否引發更廣泛的衰退定價，以及原油止跌與否對通膨的後續影響。"
+      }
+    },
+    "pricing_assessment": {
+      "dominant_market_force": "市場對高利率環境長期壓抑經濟成長動能的擔憂（過度緊縮疑慮）。",
+      "offsetting_force": "Fed官員穆薩萊姆的春季偏鷹升息言論與通膨壓制決心。",
+      "most_non_obvious_signal": "鷹派升息言論釋出下，美債長端殖利率US10Y下行至4.839%且美元走弱，但日圓與台幣仍因利差劣勢維持偏弱。",
+      "market_question": "高利率對長期成長的壓抑效應是否已正式壓過通膨疑慮，成為跨資產定價的最新核心主線？",
+      "one_sentence_takeaway": "鷹派升息訊號加劇殖利率曲線倒掛，長端利率因成長擔憂回落，引發美元與亞幣傳導分歧。",
+      "next_watch": "美債2Y10Y倒掛演變、聯準會官員升息共識強度，以及WTI原油是否企穩。"
+    }
+  }
+}
