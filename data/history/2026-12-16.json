@@ -1,0 +1,64 @@
+{
+  "generated_at": "2026-12-17T14:40:51+08:00",
+  "source": "Google Sheets Today Daily Source",
+  "mode": "today_daily_source",
+  "data_status": "complete",
+  "daily_summary": {
+    "date": "2026-12-16",
+    "headline": "鷹派緊縮壓制避險需求",
+    "executive_summary": "市場目前最重視全球央行利率是否維持在高檔更久。儘管信用利差擴大釋出經濟降溫雜音，但聯準會偏鷹預期主導長端殖利率升破4.89%，帶動美元走強並全面壓抑金價；油價上行則作為並行訊號推升通膨預期，台幣逆勢走強則顯示區域傳導仍存修正因子。",
+    "market_signals": [
+      "美債利率攀升",
+      "美元指數走強",
+      "金價承壓下行"
+    ],
+    "macro_chain": "聯準會偏鷹預測與全球升息預期 → 美國10年期公債殖利率升至4.89% → 美元指數走強突破106.5 → 金價承壓走跌、日圓偏弱，油價上行增加通膨壓力",
+    "divergence": "主線由高利率維持更久的鷹派政策定價主導，推動美債利率與美元共振走強，壓制實質利率敏感的黃金；然而，美債信用利差擴大顯示經濟放緩擔憂上升，與台幣走強同列為待觀察的修正因子，尚未扭轉緊縮敘事。",
+    "market_snapshot": "WTI｜78.72｜上行｜油價上行，增加能源成本與短期通膨預期的上行壓力；若非今日主線，應視為修正因子或並行訊號。\nUS10Y｜4.895%｜上行｜反映聯準會鷹派預期與全球央行升息定價，殖利率逼近4.9%大關。\nDXY｜106.57｜偏強｜利差優勢支撐美元攀至高點，對非美貨幣與日圓構成沉重壓力。",
+    "news_evidence": [
+      "聯準會釋出鷹派預測，市場定價高利率維持更久，推升美國10年期公債殖利率達4.895%。",
+      "全球多家央行預計接力升息，利差優勢推動美元指數攀升至106.565。",
+      "WTI與布蘭特原油同步上行，分別達78.72與84.89美元，增加能源通膨預期壓力。",
+      "美債信用利差創去年4月以來最大，隱含經濟放緩隱憂，構成潛在修正因子。"
+    ],
+    "watchpoints": [
+      "聯準會官員最新談話對通膨與降息路徑的定價指引",
+      "信用利差擴大是否引發避險買盤進場壓抑長端公債殖利率",
+      "油價反彈是否進一步推升短期通膨預期並加劇債市拋售"
+    ],
+    "visual_note": {
+      "title": "鷹派升息預期主導市場，利差擴大未阻利率攀升",
+      "file_id": "1DrSMtimEIzjyIPmoduV-h1ooSV2RM1eZ",
+      "url": "https://drive.google.com/file/d/1DrSMtimEIzjyIPmoduV-h1ooSV2RM1eZ/view?usp=drivesdk",
+      "model": "gemini-3.1-flash-image"
+    },
+    "news_narrative": {
+      "title": "高利率維持更久",
+      "support_level": "中",
+      "cards": [
+        {
+          "label": "驗證結果",
+          "text": "部分支持"
+        },
+        {
+          "label": "摘要",
+          "text": "今日核心矛盾在於經濟放緩雜音未阻礙利率上行。市場主導因子為聯準會鷹派預期與全球央行升息擔憂，帶動美國10年期公債殖利率升至4.89%，推升美元指數並壓抑金價與多數亞洲貨幣。儘管信用利差擴大構成修正因子，但利率端目前仍由緊縮路徑主導。"
+        },
+        {
+          "label": "支持新聞",
+          "text": "1. 新聞重點：聯準會釋出鷹派預測且全球多家央行預計接力升息，推動美元攀至高點，同時美債信用利差創去年4月以來最大，引發經濟放緩擔憂。\n2. 市場影響：推高美國10年期公債殖利率與美元指數，壓制金價跌至波段低點，並拖累日圓與韓元等亞洲貨幣走弱。\n3. 驗證結論：資產走勢充分反映緊縮與強美元壓力，但與信用市場浮現的衰退擔憂呈現分歧，驗證為部分支持但存在修正因子。"
+        },
+        {
+          "label": "異常訊號",
+          "text": "1. 美債信用利差擴大暗示經濟降溫風險，但美國10年期公債殖利率未跌反漲，視為成長放緩訊號暫受鷹派政策壓制的待觀察修正因子。\n2. 美元指數偏強帶動日圓與韓元走弱，但美元兌台幣小幅下行，反映區域資金流分歧或個別外匯干預支撐，尚未形成全面連貫傳導。"
+        },
+        {
+          "label": "觀察重點",
+          "text": "1. 聯準會官員最新通膨談話與後續利率路徑定價變化。\n2. 美國信用利差若進一步擴大，是否觸發避險買盤壓低公債殖利率。\n3. 原油價格反彈對綜合通膨預期帶來的二度推升壓力。\n4. 非美央行（英、歐、日）升息決策對美元指數強勢的牽制效果。"
+        }
+      ],
+      "news_links_json": "[\n  {\n    \"rank\": 1,\n    \"theme\": \"Rates｜Treasury Yields / 美債殖利率\",\n    \"source\": \"鉅亨網\",\n    \"title\": \"美債經濟放緩警報越來越響！信用利差創去年4月來最大 - 鉅亨網\",\n    \"url\": \"https://news.google.com/rss/articles/CBMiT0FVX3lxTE1aTkNIUm9Tei1Yb1BKTWhocDczRm9mZzl6TFpGYmpzS2ZZbS11b2xHZktVNlo3d0JxeGdheVFrNnEtT2M2NGdib0w1Q2k4SE0?oc=5\",\n    \"published_at\": \"Wed, 16 Dec 2026 20:29:51 GMT\",\n    \"score\": 122,\n    \"matched_keywords\": \"美債殖利率:treasury/yield/yields | 變數:TREASURY_YIELDS | 類型:DATA | 來源角色:CNYES_MACRO\"\n  },\n  {\n    \"rank\": 2,\n    \"theme\": \"FX｜Dollar / FX / 美元與匯率\",\n    \"source\": \"鉅亨網\",\n    \"title\": \"〈紐約匯市〉美元升至21個月高點 Fed鷹派預測與經濟數據助攻 - 鉅亨網\",\n    \"url\": \"https://news.google.com/rss/articles/CBMiT0FVX3lxTE13a2R3Ulc3RFdBc0Rkb2Q2a3JwWG1FSjdyTUt5TTFTNmQ1cE13R2pfaWpoOWRCWi12RlVYSU8wOXZqb0ZEZld2di04Smc0S2s?oc=5\",\n    \"published_at\": \"Wed, 16 Dec 2026 21:32:43 GMT\",\n    \"score\": 118.6,\n    \"matched_keywords\": \"聯準會政策:fed | 美元與亞洲匯率:dollar | 變數:DOLLAR_FX | 類型:DATA | 來源角色:CNYES_MACRO\"\n  },\n  {\n    \"rank\": 3,\n    \"theme\": \"FX｜Dollar / FX / 美元與匯率\",\n    \"source\": \"Reuters\",\n    \"title\": \"Gold dips to two-week low as dollar, yields rise; Fed hike concerns loom - Reuters\",\n    \"url\": \"https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2ppajdSUU5uUWVjcVFwNUp4M0p6XzEzQU9QRmFkSzlfajZxY3dNOWg4Rmxlbzl4YXNsZlZaT2RLTkRLLVFIaEt0OGR3LWRxVTRTS0U5TVdTenZPdF9oZ1d5VHhFS0pOWk15S08yMEdGd3NCMHo3NGhFUlFYak9veVdkSQ?oc=5\",\n    \"published_at\": \"Wed, 16 Dec 2026 19:54:35 GMT\",\n    \"score\": 116.6,\n    \"matched_keywords\": \"聯準會政策:fed | 美債殖利率:yield/yields | 美元與亞洲匯率:dollar | 能源與原物料:gold | 風險情緒／避險資金:gold | 變數:DOLLAR_FX | 類型:BACKUP | 來源角色:WIRE_CONFIRMATION\"\n  },\n  {\n    \"rank\": 4,\n    \"theme\": \"Fed Policy｜Fed / 聯準會\",\n    \"source\": \"鉅亨網\",\n    \"title\": \"HTX Research：全球升息新周期下的攻守之道 - 鉅亨網\",\n    \"url\": \"https://news.google.com/rss/articles/CBMiT0FVX3lxTE9sVi0xYzJCWWxfQUtTQ2x2NFNER3BHdE5ELTVONmhFN3VURjZwREN6TjBZaTlWc0p3MHdyc2M0c20tUktSVXJFSlpiRWdXb28?oc=5\",\n    \"published_at\": \"Wed, 16 Dec 2026 17:02:08 GMT\",\n    \"score\": 114.4,\n    \"matched_keywords\": \"聯準會政策:fed | 變數:FED | 類型:DATA | 來源角色:CNYES_MACRO\"\n  },\n  {\n    \"rank\": 5,\n    \"theme\": \"Fed Policy｜Fed / 聯準會\",\n    \"source\": \"鉅亨網\",\n    \"title\": \"聯準會還會托底嗎？歷史給了兩個答案：2027年看四個信號 - 鉅亨網\",\n    \"url\": \"https://news.google.com/rss/articles/CBMiT0FVX3lxTFBRUDFKQ09xcWlmbVo3WmJHYU1kdWJIZzlUMHFQbkJYSUVzSE9TSTB6NE44Z1YtVEt3dzZBUkt1Q2V1eGQ0c0Z0a0t5LVVmeE0?oc=5\",\n    \"published_at\": \"Wed, 16 Dec 2026 17:01:06 GMT\",\n    \"score\": 114.4,\n    \"matched_keywords\": \"聯準會政策:fed | 變數:FED | 類型:DATA | 來源角色:CNYES_MACRO\"\n  },\n  {\n    \"rank\": 6,\n    \"theme\": \"Rates｜Treasury Yields / 美債殖利率\",\n    \"source\": \"MarketWatch\",\n    \"title\": \"Gold and bitcoin buckled in 2026 as bond yields rose. Here is how the ‘store of value’ debate is shifting. - MarketWatch\",\n    \"url\": \"https://news.google.com/rss/articles/CBMi3gFBVV95cUxPOUpYS0FvTzRCWDBOVHoyXzR6LUs2S2R2cjZrMU80eDhuYjJvWnFFUk00RmhXUFhZY3pTaEw2RzdfOE5wZERiaUVTTVEzZjAzMmU1R2Q1aFVKLWhReVJMMDlnWkp4Q0FkejhPbTktdFZmb01paVBvc1prdUNlaHlRa19pU3huLUg5QVhSV1ZPVzhlTGdhRlBiaEVUOFZJdUJEdVJEVGt2SUprQ3Z1alp0V25SQmxMZVRlXzBjQmpOSnpMTi1URldLS0FOdHBOMF8tUXluYnNEelJUN0tWS3c?oc=5\",\n    \"published_at\": \"Tue, 15 Dec 2026 12:30:00 GMT\",\n    \"score\": 113,\n    \"matched_keywords\": \"美債殖利率:treasury/yield/yields/bond | 能源與原物料:gold | 風險情緒／避險資金:gold | 變數:TREASURY_YIELDS | 類型:REACTION | 來源角色:MARKET_REACTION\"\n  },\n  {\n    \"rank\": 7,\n    \"theme\": \"Fed Policy｜Fed / 聯準會\",\n    \"source\": \"鉅亨網\",\n    \"title\": \"本周英歐日央行料接力升息 債市屏息觀望高利率時代 - 鉅亨網\",\n    \"url\": \"https://news.google.com/rss/articles/CBMiT0FVX3lxTE9wd2NjOEd5RDBxSVh5MUdsOXJYS3RpUlcySmlmejNMNEx1RmpSTlpsclpxVWFnZVdCQTE5MkNTZjhOOVdsYzN5akxyYTlrVnc?oc=5\",\n    \"published_at\": \"Wed, 16 Dec 2026 13:31:53 GMT\",\n    \"score\": 112.4,\n    \"matched_keywords\": \"聯準會政策:fed | 變數:FED | 類型:DATA | 來源角色:CNYES_MACRO\"\n  },\n  {\n    \"rank\": 8,\n    \"theme\": \"Fed Policy｜Fed / 聯準會\",\n    \"source\": \"MarketWatch\",\n    \"title\": \"Fed rate hikes may not quickly bring down inflation — and could damage the economy instead - MarketWatch\",\n    \"url\": \"https://news.google.com/rss/articles/CBMiywFBVV95cUxOMFhPOUQ5YkNYbEtvaEs1emhpM1BhdmFyNGhocHpJZ2VlaTBqc0RBR2duVWh0NURYR0ZhdldLYndERW5yM0s1MGFSaEFMLUJwbXI2YWFqY2JUMkF0a2JvbVVQaXFMNVFmNWxTSGl2aHB1d3gxTC02ckl0RU9qalhqMTBHd0VaakJncVVhbU90TjRDN0ozUmlzX08wYWwzUUZ0Y3JFV2hrczgzQV9qeDdXcWMwN3huR2dGcDdHcjlERGdNRFNucWw0YWExYw?oc=5\",\n    \"published_at\": \"Wed, 16 Dec 2026 16:42:00 GMT\",\n    \"score\": 111.4,\n    \"matched_keywords\": \"通膨數據:inflation | 聯準會政策:fed/rate hike | 變數:FED | 類型:REACTION | 來源角色:MARKET_REACTION\"\n  }\n]"
+    },
+    "raw_daily_summary_package": "日期：2026-12-16\n今日主線：鷹派緊縮壓制避險需求\n\nExecutive Summary：\n市場目前最重視全球央行利率是否維持在高檔更久。儘管信用利差擴大釋出經濟降溫雜音，但聯準會偏鷹預期主導長端殖利率升破4.89%，帶動美元走強並全面壓抑金價；油價上行則作為並行訊號推升通膨預期，台幣逆勢走強則顯示區域傳導仍存修正因子。\n\n今日核心訊號：\n- 美債利率攀升\n- 美元指數走強\n- 金價承壓下行\n\n核心資產重點：\nWTI｜78.72｜上行｜油價上行，增加能源成本與短期通膨預期的上行壓力；若非今日主線，應視為修正因子或並行訊號。\nUS10Y｜4.895%｜上行｜反映聯準會鷹派預期與全球央行升息定價，殖利率逼近4.9%大關。\nDXY｜106.57｜偏強｜利差優勢支撐美元攀至高點，對非美貨幣與日圓構成沉重壓力。\n\n矛盾 / 背離：\n主線由高利率維持更久的鷹派政策定價主導，推動美債利率與美元共振走強，壓制實質利率敏感的黃金；然而，美債信用利差擴大顯示經濟放緩擔憂上升，與台幣走強同列為待觀察的修正因子，尚未扭轉緊縮敘事。\n\n總經傳導鏈：\n聯準會偏鷹預測與全球升息預期 → 美國10年期公債殖利率升至4.89% → 美元指數走強突破106.5 → 金價承壓走跌、日圓偏弱，油價上行增加通膨壓力\n\n新聞佐證：\n- 聯準會釋出鷹派預測，市場定價高利率維持更久，推升美國10年期公債殖利率達4.895%。\n- 全球多家央行預計接力升息，利差優勢推動美元指數攀升至106.565。\n- WTI與布蘭特原油同步上行，分別達78.72與84.89美元，增加能源通膨預期壓力。\n- 美債信用利差創去年4月以來最大，隱含經濟放緩隱憂，構成潛在修正因子。\n\n待觀察問題：\n- 聯準會官員最新談話對通膨與降息路徑的定價指引\n- 信用利差擴大是否引發避險買盤進場壓抑長端公債殖利率\n- 油價反彈是否進一步推升短期通膨預期並加劇債市拋售"
+  }
+}
