@@ -1,0 +1,64 @@
+{
+  "generated_at": "2026-12-18T13:57:05+08:00",
+  "source": "Google Sheets Today Daily Source",
+  "mode": "today_daily_source",
+  "data_status": "complete",
+  "daily_summary": {
+    "date": "2026-12-17",
+    "headline": "通膨預期升溫與美元背離",
+    "executive_summary": "市場目前最重視就業韌性與地緣油價對通膨預期再起的推升，支撐美債殖利率維持高檔。然而資產傳導出現分歧，英國央行按兵不動與日圓反彈成為壓制美元的主要修正因子。金價則在實質利率攀升下，依舊受避險買盤支撐逆勢走高。",
+    "market_signals": [
+      "美債殖利率逼近5%",
+      "地緣推升油價大漲",
+      "美元指數逆勢偏弱"
+    ],
+    "macro_chain": "初領失業金創逾57年新低疊加中東油輪遇襲 → 美國10年期公債殖利率攀升至4.97% → 美元指數受非美貨幣反彈壓制逆勢回落至106.09 → 原油受地緣支撐走強、黃金因避險共振上行、台幣受高利率壓抑走弱而日圓反彈",
+    "divergence": "今日最關鍵的分歧在於「殖利率上行但美元指數回落」。主導敘事為初領失業金驟降與中東油輪遇襲帶動的通膨與緊縮預期，推升美債殖利率至4.97%；但修正因子為英國央行決策引發的英鎊走強及日圓技術性反彈，導致美元與美債利率暫時脫鉤。該背離是否持續，待觀察非美貨幣反彈動能是否耗盡。",
+    "market_snapshot": "WTI｜80.64｜上行｜油價上行，增加能源成本與短期通膨預期的上行壓力；若非今日主線，應視為修正因子或並行訊號。\nBrent｜87.46｜上行｜油價上行，增加能源成本與短期通膨預期的上行壓力；若非今日主線，應視為修正因子或並行訊號。\nUS10Y｜4.97%｜利率上行｜反映就業數據極度緊俏與通膨預期回升，市場定價利率維持高檔更久。\nDXY｜106.09｜美元偏弱｜受英鎊與日圓等非美貨幣反彈壓制，利差優勢未能即時轉化為匯價動能。\nGold｜3714.20｜金價上行｜地緣局勢升溫引發避險需求，抵消實質利率上行帶來的壓制效應。\nUSDJPY｜161.52｜日圓偏強｜升破162整數關卡，成為壓抑美元指數的重要非美貨幣修正因子。",
+    "news_evidence": [
+      "美國單週初領失業金人數意外降至逾57年新低，強化就業市場緊俏與高利率維持更久之預期。",
+      "中東24小時內至少8艘油輪遇襲，推動布蘭特原油上探87.46美元，加劇能源通膨隱憂。",
+      "英國央行意外維持利率不變帶動英鎊走強，且日圓升破162關卡，構成壓制美元的外部修正項。",
+      "美債10年期殖利率上揚至4.97%，帶動台幣承受台美利差擴大壓力而走貶至33.10。"
+    ],
+    "watchpoints": [
+      "美國非農就業與薪資增速是否持續驗證就業過熱，進一步推高長端利率破5%關卡。",
+      "中東荷姆茲海峽等航運要道受襲情況是否擴大，導致原油供給中斷並引發二次通膨定價。",
+      "歐洲與英國央行決策引發的非美反彈是否僅為短期反應，美元指數是否重回利差主導軌道。"
+    ],
+    "visual_note": {
+      "title": "通膨與就業推升利率，非美貨幣壓制美元傳導",
+      "file_id": "1JXxJDVE2w6FZLroFt2LHk-YbhKZYwFCv",
+      "url": "https://drive.google.com/file/d/1JXxJDVE2w6FZLroFt2LHk-YbhKZYwFCv/view?usp=drivesdk",
+      "model": "gemini-3.1-flash-image"
+    },
+    "news_narrative": {
+      "title": "就業韌性推升利率與非美貨幣反彈拉鋸",
+      "support_level": "中",
+      "cards": [
+        {
+          "label": "驗證結果",
+          "text": "部分支持"
+        },
+        {
+          "label": "摘要",
+          "text": "美國初領失業金創逾57年新低疊加中東油輪遇襲，推升美國10年期公債殖利率與油價；然而英國央行按兵不動推升英鎊與日圓升破162，壓低美元指數，形成利率與美元脫鉤。避險需求支撐黃金走強，亞洲貨幣走勢分歧，非美貨幣反彈成為壓制美元的主導修正因子。"
+        },
+        {
+          "label": "支持新聞",
+          "text": "1. 新聞重點：美國單週初領失業金人數意外降至逾57年新低，且中東24小時內至少8艘油輪遇襲刺激布蘭特原油逼近89美元。\n2. 市場影響：推高市場對聯準會高利率維持更久的預期，並支撐美國10年期公債殖利率上行與油價大漲。\n3. 驗證結論：資產走勢支持利率與油價同步上揚，但美元指數回落顯示傳導僅部分連貫，受非美貨幣干擾明顯。"
+        },
+        {
+          "label": "異常訊號",
+          "text": "1. 殖利率上行與美元指數走弱脫鉤：主因英國央行意外維持利率不變帶動英鎊走強，且日圓升破162關卡，非美貨幣強勁反彈壓制了美元對強勁就業數據的反應。\n2. 黃金與殖利率同步上漲分歧：在利率攀升的背景下，黃金受中東地緣局勢惡化帶來的避險買盤支撐，抵消了實質利率走高的壓制。\n3. 亞洲貨幣走勢分歧：日圓與韓元受美元走弱提振而偏強，但台幣受美債殖利率攀升影響表現偏弱，顯示利差壓力與美元回落效應互相拉鋸。"
+        },
+        {
+          "label": "觀察重點",
+          "text": "1. 後續美國非農與就業數據是否持續驗證勞動市場緊俏，進一步推高高利率維持更久之定價。\n2. 中東地緣局勢演變對油價與通膨預期的實質傳導，是否引發第二次通膨擔憂。\n3. 歐洲與英國央行利率決策後的非美貨幣升勢能否持續，或美元指數將重回利差主導軌道。"
+        }
+      ],
+      "news_links_json": "[\n  {\n    \"rank\": 1,\n    \"theme\": \"FX｜Dollar / FX / 美元與匯率\",\n    \"source\": \"鉅亨網\",\n    \"title\": \"〈紐約匯市〉美元回落 日元升破162關卡 英央意外按兵不動英鎊走揚 - 鉅亨網\",\n    \"url\": \"https://news.google.com/rss/articles/CBMiT0FVX3lxTE5keU1fUHBUVGpZZm9hMlRETzFiajZZc3lrZkMxc0p4WUVCTmN2aVM1Q3BaanJIYko5SWJWYjBYOXdJMWdTbDZzNmhpbGc3b28?oc=5\",\n    \"published_at\": \"Thu, 17 Dec 2026 21:51:34 GMT\",\n    \"score\": 116.6,\n    \"matched_keywords\": \"美元與亞洲匯率:dollar | 變數:DOLLAR_FX | 類型:DATA | 來源角色:CNYES_MACRO\"\n  },\n  {\n    \"rank\": 2,\n    \"theme\": \"Rates｜Treasury Yields / 美債殖利率\",\n    \"source\": \"MarketWatch\",\n    \"title\": \"Treasury Yields Rise, European Bond Yields Extend Gains After BOE, ECB Rate Decisions -- 2nd Update - MarketWatch\",\n    \"url\": \"https://news.google.com/rss/articles/CBMi5gFBVV95cUxPS3FFNG1USWFsR0t2RndKWHRZdzE5UDdlTHVqeklXeGctWU1SRmFFQUx5OUlRWm13cHc2LWZBc2RzdE5pYmQ5RnZ5aGlFZlBTNUxNbHkyZjZZLTRPRkdPS3RhcFl0eXhVTC1WVFFFSWRsbU5lMDhRTzBqbWlCZlJreUVaazh0SWxwQzF1VHdmay1nM1F3cDN1aGd6Sk5TbmROalI4cXIzR21aeDNZNnZlWXdXb1ROeUZ3b2xwajd3X3A1QzRRQWFOYS1fRHhOQVMzb1UwVUFWUm1UU2RDeWhZVzRZc2c5UQ?oc=5\",\n    \"published_at\": \"Thu, 17 Dec 2026 14:27:00 GMT\",\n    \"score\": 114,\n    \"matched_keywords\": \"美債殖利率:treasury/yield/yields/bond | 變數:TREASURY_YIELDS | 類型:REACTION | 來源角色:MARKET_REACTION\"\n  },\n  {\n    \"rank\": 3,\n    \"theme\": \"Fed Policy｜Fed / 聯準會\",\n    \"source\": \"鉅亨網\",\n    \"title\": \"不必等降息！抗震首選非投等債 這檔第9次月配0.085元最後買進日曝光 - 鉅亨網\",\n    \"url\": \"https://news.google.com/rss/articles/CBMiT0FVX3lxTFBXelg5ZXVPV3NIN2NDeGNwMkZmcVlQbTZyOFhrSzdLNFl3aXZ5OGNHN0ZEVnB0QzhrdkZlVlIwNjlPWkQ1MDZxcEd6U1VsYkk?oc=5\",\n    \"published_at\": \"Thu, 17 Dec 2026 14:12:07 GMT\",\n    \"score\": 112.4,\n    \"matched_keywords\": \"聯準會政策:fed | 變數:FED | 類型:DATA | 來源角色:CNYES_MACRO\"\n  },\n  {\n    \"rank\": 4,\n    \"theme\": \"Rates｜Treasury Yields / 美債殖利率\",\n    \"source\": \"鉅亨網\",\n    \"title\": \"美債經濟放緩警報越來越響！信用利差創去年4月來最大 - 鉅亨網\",\n    \"url\": \"https://news.google.com/rss/articles/CBMiT0FVX3lxTE1aTkNIUm9Tei1Yb1BKTWhocDczRm9mZzl6TFpGYmpzS2ZZbS11b2xHZktVNlo3d0JxeGdheVFrNnEtT2M2NGdib0w1Q2k4SE0?oc=5\",\n    \"published_at\": \"Wed, 16 Dec 2026 20:29:51 GMT\",\n    \"score\": 112,\n    \"matched_keywords\": \"美債殖利率:treasury/yield/yields | 變數:TREASURY_YIELDS | 類型:DATA | 來源角色:CNYES_MACRO\"\n  },\n  {\n    \"rank\": 5,\n    \"theme\": \"Rates｜Treasury Yields / 美債殖利率\",\n    \"source\": \"MarketWatch\",\n    \"title\": \"Treasury, European Bond Yields Rise Ahead of BOE, ECB Rate Decisions -- Update - MarketWatch\",\n    \"url\": \"https://news.google.com/rss/articles/CBMixwFBVV95cUxOaTA1NHpseEg0c1F6SFgtMUZoTDl5aFRoQWh4VEQ1Q0laZ05WSFlqYlhUc0lMTjM3NnhORU9Vd0lqc2VCSHh4VlA4LUU3ejZBV2N5U1JGTUotblhXRnE4NHVvZ3dvcGRRWm1uTl9qUXViMFRyaWhfMFBwR3VhYXlSV3ZTTnFzSDhGemZXem0tNUVNMFlzb2JOS2JYbThTUGh4QldTc0dsbzZVZGpmalV2Sk5yMFlJSUhVdTJtS0tyWGVocHptUjkw?oc=5\",\n    \"published_at\": \"Thu, 17 Dec 2026 09:39:00 GMT\",\n    \"score\": 111,\n    \"matched_keywords\": \"美債殖利率:treasury/yield/yields/bond | 變數:TREASURY_YIELDS | 類型:REACTION | 來源角色:MARKET_REACTION\"\n  },\n  {\n    \"rank\": 6,\n    \"theme\": \"Asset｜Gold / 黃金\",\n    \"source\": \"Reuters\",\n    \"title\": \"Gold dips to two-week low as dollar, yields rise; Fed hike concerns loom - Reuters\",\n    \"url\": \"https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2ppajdSUU5uUWVjcVFwNUp4M0p6XzEzQU9QRmFkSzlfajZxY3dNOWg4Rmxlbzl4YXNsZlZaT2RLTkRLLVFIaEt0OGR3LWRxVTRTS0U5TVdTenZPdF9oZ1d5VHhFS0pOWk15S08yMEdGd3NCMHo3NGhFUlFYak9veVdkSQ?oc=5\",\n    \"published_at\": \"Wed, 16 Dec 2026 19:54:35 GMT\",\n    \"score\": 106.2,\n    \"matched_keywords\": \"聯準會政策:fed | 美債殖利率:yield/yields | 美元與亞洲匯率:dollar | 能源與原物料:gold | 風險情緒／避險資金:gold | 變數:GOLD | 類型:BACKUP | 來源角色:WIRE_CONFIRMATION\"\n  },\n  {\n    \"rank\": 7,\n    \"theme\": \"Fed Policy｜Fed / 聯準會\",\n    \"source\": \"MarketWatch\",\n    \"title\": \"Opinion: Fed rate hikes may not quickly bring down inflation — and could damage the economy instead - MarketWatch\",\n    \"url\": \"https://news.google.com/rss/articles/CBMiywFBVV95cUxOMFhPOUQ5YkNYbEtvaEs1emhpM1BhdmFyNGhocHpJZ2VlaTBqc0RBR2duVWh0NURYR0ZhdldLYndERW5yM0s1MGFSaEFMLUJwbXI2YWFqY2JUMkF0a2JvbVVQaXFMNVFmNWxTSGl2aHB1d3gxTC02ckl0RU9qalhqMTBHd0VaakJncVVhbU90TjRDN0ozUmlzX08wYWwzUUZ0Y3JFV2hrczgzQV9qeDdXcWMwN3huR2dGcDdHcjlERGdNRFNucWw0YWExYw?oc=5\",\n    \"published_at\": \"Wed, 16 Dec 2026 16:42:00 GMT\",\n    \"score\": 103.4,\n    \"matched_keywords\": \"通膨數據:inflation | 聯準會政策:fed/rate hike | 變數:FED | 類型:REACTION | 來源角色:MARKET_REACTION\"\n  },\n  {\n    \"rank\": 8,\n    \"theme\": \"FX｜Dollar / FX / 美元與匯率\",\n    \"source\": \"鉅亨網\",\n    \"title\": \"盧特尼克護航見效！輝達飆漲10% 市值單日增3000億美元 - 鉅亨網\",\n    \"url\": \"https://news.google.com/rss/articles/CBMiT0FVX3lxTE5rQ2ZqRWc0UExnU3JxZWFpOVYwQnN6dVlKd0FtVzYwdHNQZlBveVNTUU9jNTdBcnRRMEVRYU1WbnlzbDVNZENWN0tzQno2TjQ?oc=5\",\n    \"published_at\": \"Thu, 17 Dec 2026 21:21:44 GMT\",\n    \"score\": 98.6,\n    \"matched_keywords\": \"美元與亞洲匯率:dollar | 變數:DOLLAR_FX | 類型:DATA | 來源角色:CNYES_MACRO\"\n  }\n]"
+    },
+    "raw_daily_summary_package": "日期：2026-12-17\n今日主線：通膨預期升溫與美元背離\n\nExecutive Summary：\n市場目前最重視就業韌性與地緣油價對通膨預期再起的推升，支撐美債殖利率維持高檔。然而資產傳導出現分歧，英國央行按兵不動與日圓反彈成為壓制美元的主要修正因子。金價則在實質利率攀升下，依舊受避險買盤支撐逆勢走高。\n\n今日核心訊號：\n- 美債殖利率逼近5%\n- 地緣推升油價大漲\n- 美元指數逆勢偏弱\n\n核心資產重點：\nWTI｜80.64｜上行｜油價上行，增加能源成本與短期通膨預期的上行壓力；若非今日主線，應視為修正因子或並行訊號。\nBrent｜87.46｜上行｜油價上行，增加能源成本與短期通膨預期的上行壓力；若非今日主線，應視為修正因子或並行訊號。\nUS10Y｜4.97%｜利率上行｜反映就業數據極度緊俏與通膨預期回升，市場定價利率維持高檔更久。\nDXY｜106.09｜美元偏弱｜受英鎊與日圓等非美貨幣反彈壓制，利差優勢未能即時轉化為匯價動能。\nGold｜3714.20｜金價上行｜地緣局勢升溫引發避險需求，抵消實質利率上行帶來的壓制效應。\nUSDJPY｜161.52｜日圓偏強｜升破162整數關卡，成為壓抑美元指數的重要非美貨幣修正因子。\n\n矛盾 / 背離：\n今日最關鍵的分歧在於「殖利率上行但美元指數回落」。主導敘事為初領失業金驟降與中東油輪遇襲帶動的通膨與緊縮預期，推升美債殖利率至4.97%；但修正因子為英國央行決策引發的英鎊走強及日圓技術性反彈，導致美元與美債利率暫時脫鉤。該背離是否持續，待觀察非美貨幣反彈動能是否耗盡。\n\n總經傳導鏈：\n初領失業金創逾57年新低疊加中東油輪遇襲 → 美國10年期公債殖利率攀升至4.97% → 美元指數受非美貨幣反彈壓制逆勢回落至106.09 → 原油受地緣支撐走強、黃金因避險共振上行、台幣受高利率壓抑走弱而日圓反彈\n\n新聞佐證：\n- 美國單週初領失業金人數意外降至逾57年新低，強化就業市場緊俏與高利率維持更久之預期。\n- 中東24小時內至少8艘油輪遇襲，推動布蘭特原油上探87.46美元，加劇能源通膨隱憂。\n- 英國央行意外維持利率不變帶動英鎊走強，且日圓升破162關卡，構成壓制美元的外部修正項。\n- 美債10年期殖利率上揚至4.97%，帶動台幣承受台美利差擴大壓力而走貶至33.10。\n\n待觀察問題：\n- 美國非農就業與薪資增速是否持續驗證就業過熱，進一步推高長端利率破5%關卡。\n- 中東荷姆茲海峽等航運要道受襲情況是否擴大，導致原油供給中斷並引發二次通膨定價。\n- 歐洲與英國央行決策引發的非美反彈是否僅為短期反應，美元指數是否重回利差主導軌道。"
+  }
+}
