@@ -1,0 +1,885 @@
+{
+  "date": "2026-12-18",
+  "payload": {
+    "generated_at": "2026-12-19T13:47:39+08:00",
+    "source": "Google Sheets Today Daily Source",
+    "mode": "today_daily_source",
+    "data_status": "complete",
+    "daily_summary": {
+      "date": "2026-12-18",
+      "headline": "",
+      "executive_summary": "",
+      "market_signals": [],
+      "macro_chain": "",
+      "divergence": "",
+      "market_snapshot": "US10Y｜4.979%｜上行｜報價日 2026-12-18\nDXY｜106.441002｜上行｜報價日 2026-12-18\nGold｜3,675.100098USD/oz｜下行｜報價日 2026-12-18\nWTI｜81.050003USD/bbl｜上行｜報價日 2026-12-18\nBrent｜88.230003USD/bbl｜上行｜報價日 2026-12-18\nUSD/JPY｜161.779007JPY｜上行｜報價日 2026-12-18\nUSD/TWD｜33.070999TWD｜下行｜報價日 2026-12-18\nUSD/KRW｜1,344.02002KRW｜上行｜報價日 2026-12-18",
+      "news_evidence": [
+        "伊朗襲擊油輪事件推升WTI原油至81.05美元、布蘭特原油至88.23美元，加劇市場對能源供給中斷與通膨預期的擔憂。",
+        "美歐日央行持續釋出緊縮與抗通膨立場，促使美債殖利率攀升至4.979%，進一步強化市場對政策利率維持高檔的預期。",
+        "強美元與高實質利率環境壓抑不孳息資產，導致黃金價格回落至3675.1美元，避險買盤被利率壓力抵消。",
+        "美元走強拖累日圓貶至161.78附近，惟美元兌台幣小幅下跌至33.07，區域匯市傳導呈現分歧。"
+      ],
+      "watchpoints": [
+        "美國10年期公債殖利率是否有效突破5.0%整數心理關卡。",
+        "中東荷姆茲海峽周邊局勢演變及油價是否持續攀升引發二次通膨定價。",
+        "即將公布之通膨與就業硬數據是否進一步驗證央行高利率將維持更久。"
+      ],
+      "visual_note": {
+        "title": "能源通膨預期重燃，高利率壓制黃金避險",
+        "file_id": "1i96ASdiMRRWmA4M3MjxwuE3nFVEudt7y",
+        "url": "https://drive.google.com/file/d/1i96ASdiMRRWmA4M3MjxwuE3nFVEudt7y/view?usp=drivesdk",
+        "model": "gemini-3.1-flash-image"
+      },
+      "news_narrative": {
+        "title": "高利率維持更久與通膨預期升溫",
+        "support_level": "高",
+        "cards": [
+          {
+            "label": "驗證結果",
+            "text": "部分支持"
+          },
+          {
+            "label": "摘要",
+            "text": "伊朗襲擊油輪引發能源供給中斷擔憂，推動布蘭特與西德州原油大漲，並推升市場綜合通膨預期。美歐日央行緊縮立場使市場預期高利率維持更久，推升美國10年期公債殖利率與美元指數，進而壓制黃金走勢；亞洲貨幣多數承壓，僅台幣逆勢偏強為局部修正因子。"
+          },
+          {
+            "label": "支持新聞",
+            "text": "1. 新聞重點：伊朗單日襲擊8艘油輪導致原油單周大漲逾5%，布蘭特原油重返高檔，同時美歐日央行持續釋出緊縮與升息訊號。\n2. 市場影響：推高能源通膨預期並支撐美國10年期公債殖利率與美元指數，壓低不孳息黃金之價格，同時拖累多數亞洲貨幣表現。\n3. 驗證結論：支持通膨預期推升利率與強美元壓抑金價之傳導，但台幣走強顯示區域匯市存在分歧，整體傳導判定為部分支持。"
+          },
+          {
+            "label": "異常訊號",
+            "text": "1. 黃金脫鉤地緣政治避險買盤：地緣衝突升溫本有利避險資產，但在Fed鷹派預期與美國10年期公債殖利率逼近5%壓抑下，金價反而下跌，顯示高實質利率壓制力道高於避險需求。\n2. 台幣逆勢走強形成分歧：美元指數偏強帶動日圓與韓元走弱，但美元兌台幣下跌（台幣偏強），為區域匯率傳導中的修正因子，反映個別資金流向差異。"
+          },
+          {
+            "label": "觀察重點",
+            "text": "1. 中東地緣局勢演變對油價的後續推升力道，若油價持續飆升將加劇二次通膨風險。\n2. 美國10年期公債殖利率在5%整數關卡的承壓或突破情況。\n3. 即將公布的通膨硬數據（CPI/PCE）與就業指標是否進一步驗證緊縮週期延長。\n4. 日本央行升息預期對日圓匯率的提振效果，以及是否干擾強美元主線。"
+          }
+        ],
+        "news_links_json": "[\n  {\n    \"rank\": 1,\n    \"theme\": \"Rates｜Treasury Yields / 美債殖利率\",\n    \"source\": \"鉅亨網\",\n    \"title\": \"〈貴金屬盤後〉美元和美債殖利率打壓 金價周線再度收黑 - 鉅亨網\",\n    \"url\": \"https://news.google.com/rss/articles/CBMiT0FVX3lxTE5KeFpyZHFiYzVMOWZJSi1raFhkbjVjYVN2X0Z2dnJEMXJrSElMWHBMc0VCY25EY01lTUFodm4zVGo1dXpnQXBVRWYxR2kzeWs?oc=5\",\n    \"published_at\": \"Fri, 18 Dec 2026 22:39:22 GMT\",\n    \"score\": 122,\n    \"matched_keywords\": \"美債殖利率:treasury/yield/yields | 變數:TREASURY_YIELDS | 類型:DATA | 來源角色:CNYES_MACRO\"\n  },\n  {\n    \"rank\": 2,\n    \"theme\": \"Rates｜Treasury Yields / 美債殖利率\",\n    \"source\": \"MarketWatch\",\n    \"title\": \"U.S. Treasury Yields Little Changed as Investors Look Toward 2027 - MarketWatch\",\n    \"url\": \"https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUXJRUGFkamNhdm0weEZMVjhOZTdaekIwdDluNXNFWWFrYzhmdVFzZnlBdjZ4R1UyZE5IemF1NnRnekxiSjhYeDRVb2hYZUR0cUExbE1IZmF3ZERKNUd5Wnc4bm5ycC1LRUNJSFpHM2lrXzdyQzBhTHVnR2gzb2tMR2tRMmlTUnNqcWRVUDhKd1M4LXBkVGJFUlpwZ0w1N3k0RGVHbWx3WjY2dGNZVzRKV1BVX21GS2FnNTlN?oc=5\",\n    \"published_at\": \"Fri, 18 Dec 2026 06:58:00 GMT\",\n    \"score\": 110,\n    \"matched_keywords\": \"美債殖利率:treasury/yield/yields | 地緣政治:war | 變數:TREASURY_YIELDS | 類型:REACTION | 來源角色:MARKET_REACTION\"\n  },\n  {\n    \"rank\": 3,\n    \"theme\": \"FX｜Dollar / FX / 美元與匯率\",\n    \"source\": \"Reuters\",\n    \"title\": \"Behind China's renewed push to turn geopolitical turmoil into yuan gains - Reuters\",\n    \"url\": \"https://news.google.com/rss/articles/CBMivgFBVV95cUxPeGp4STNKSkVmNWU4M05ob1NPVmN0eW52U3JXSDhOZWNGRzh6VFBKX0VxMHRYVThaZnpMN0NKdkRKTTJMcmZpWDJsZTA5ZjRHTVA0Um5qNEZiRURVMUdkVUdNdDk5Z0F4ZUFKRkI0b0JXbWVHcGZ3cmtPaHp0ZTBaOFlvS0dfZHA3bEpZWmRYakZhWVQ3aFJTY25xMG5ZTC1CUlhpUzF5U3EyRTUxbXduQmdEak1QdDVhZHlRNmdB?oc=5\",\n    \"published_at\": \"Fri, 18 Dec 2026 11:22:50 GMT\",\n    \"score\": 109.6,\n    \"matched_keywords\": \"美元與亞洲匯率:dollar/yuan | 能源與原物料:oil | 地緣政治:geopolitical/china | 變數:DOLLAR_FX | 類型:BACKUP | 來源角色:WIRE_CONFIRMATION\"\n  },\n  {\n    \"rank\": 4,\n    \"theme\": \"Fed Policy｜Fed / 聯準會\",\n    \"source\": \"鉅亨網\",\n    \"title\": \"聯準會升息空間將盡？機構研判黃金明年下半年上看5000美元 - 鉅亨網\",\n    \"url\": \"https://news.google.com/rss/articles/CBMiT0FVX3lxTE04NTdGRHpRUXhvWVlhNldOaFdoYV9mTFB4Mk5pX293enU3STZBQ2dpWjlKN0J1TDlpNUNUWWFoSEt3dXB1ZEdRZ3FuTTRJNVk?oc=5\",\n    \"published_at\": \"Fri, 18 Dec 2026 09:10:04 GMT\",\n    \"score\": 109.4,\n    \"matched_keywords\": \"聯準會政策:fed | 變數:FED | 類型:DATA | 來源角色:CNYES_MACRO\"\n  },\n  {\n    \"rank\": 5,\n    \"theme\": \"Fed Policy｜Fed / 聯準會\",\n    \"source\": \"鉅亨網\",\n    \"title\": \"一年內三度升息幾成定局！市場押注日本央行升至1.5% 焦點轉向2027年政策節奏 - 鉅亨網\",\n    \"url\": \"https://news.google.com/rss/articles/CBMiT0FVX3lxTFBxTjRQZGNCRW5lTml6V2RVUTVDcENyOUZObmNOdkpoRUVNbXBqUkVvdGxpQlEzT3UzNXV1QjIxYlA5M0VTNEdRd3BraWcyY3M?oc=5\",\n    \"published_at\": \"Fri, 18 Dec 2026 00:52:51 GMT\",\n    \"score\": 109.4,\n    \"matched_keywords\": \"聯準會政策:fed | 變數:FED | 類型:DATA | 來源角色:CNYES_MACRO\"\n  },\n  {\n    \"rank\": 6,\n    \"theme\": \"Fed Policy｜Fed / 聯準會\",\n    \"source\": \"Reuters\",\n    \"title\": \"Gold set for second weekly fall as hawkish Fed keeps investors wary - Reuters\",\n    \"url\": \"https://news.google.com/rss/articles/CBMiowFBVV95cUxQeUh4SGdqRjJuanZJczF1eUVYcllTbmRRdk9qREZDeTJOSWoxNWM2QlV1aHFpMHY4S2FaYmtnR2l3MEFxNWFiSnFPWElDdFJob29YWFlyQmZOZnhiOG9BOVRjVGNnX2g2ZktybnVZZ0NqaFpEaE1OcUUtWVdZeWhHaDc4R1JPTmdGeXlRNzlPYi1odzh6UlQwZ3k0cEpUazUwTTRR?oc=5\",\n    \"published_at\": \"Fri, 18 Dec 2026 19:21:40 GMT\",\n    \"score\": 109.4,\n    \"matched_keywords\": \"聯準會政策:fed | 能源與原物料:gold | 地緣政治:war | 風險情緒／避險資金:gold | 變數:FED | 類型:BACKUP | 來源角色:WIRE_CONFIRMATION\"\n  },\n  {\n    \"rank\": 7,\n    \"theme\": \"Fed Policy｜Fed / 聯準會\",\n    \"source\": \"鉅亨網\",\n    \"title\": \"不必等降息！抗震首選非投等債 這檔第9次月配0.085元最後買進日曝光 - 鉅亨網\",\n    \"url\": \"https://news.google.com/rss/articles/CBMiT0FVX3lxTFBXelg5ZXVPV3NIN2NDeGNwMkZmcVlQbTZyOFhrSzdLNFl3aXZ5OGNHN0ZEVnB0QzhrdkZlVlIwNjlPWkQ1MDZxcEd6U1VsYkk?oc=5\",\n    \"published_at\": \"Thu, 17 Dec 2026 14:12:07 GMT\",\n    \"score\": 106.4,\n    \"matched_keywords\": \"聯準會政策:fed | 變數:FED | 類型:DATA | 來源角色:CNYES_MACRO\"\n  },\n  {\n    \"rank\": 8,\n    \"theme\": \"FX｜Dollar / FX / 美元與匯率\",\n    \"source\": \"Reuters\",\n    \"title\": \"Stock indexes up more than 1%; yen briefly strengthens after BoJ hike - Reuters\",\n    \"url\": \"https://news.google.com/rss/articles/CBMigwFBVV95cUxPSW1rQW01YVFydjN3WE9fZHBiNGhCSE5qbXRLbDEtU0trYjFNU0pFM2xmSWY2U2xPQ1Iwd2N0Uk5qNWdnaHdkNzlXcmxuU2JTYUpuM1JsdklEbC1UcUVwUWhocGp4Nmc5am1uUG1vbVhvQW5ER0x0UWRIbmw0ZENqNzI4RQ?oc=5\",\n    \"published_at\": \"Fri, 18 Dec 2026 17:55:52 GMT\",\n    \"score\": 105.6,\n    \"matched_keywords\": \"美元與亞洲匯率:dollar/yen | 變數:DOLLAR_FX | 類型:BACKUP | 來源角色:WIRE_CONFIRMATION\"\n  }\n]"
+      },
+      "raw_daily_summary_package": ""
+    }
+  },
+  "quotes": {
+    "schema_version": 1,
+    "date": "2026-12-18",
+    "status": "complete",
+    "source": "Google Sheets Market_Source_Test / market_history_series",
+    "source_generated_at": "2026-12-19T13:47:43+08:00",
+    "assets": [
+      {
+        "code": "US10Y",
+        "name": "美國10年期公債殖利率",
+        "unit": "%",
+        "value": 4.979000091552734,
+        "value_text": "4.979",
+        "quote_date": "2026-12-18",
+        "change": 0.0080003738,
+        "change_text": "+0.008",
+        "change_pct": null,
+        "source": "Yahoo:^TNX · GAS JSON",
+        "series": [
+          {
+            "date": "2026-12-07",
+            "value": 5.004000186920166,
+            "value_text": "5.004"
+          },
+          {
+            "date": "2026-12-08",
+            "value": 5.004000186920166,
+            "value_text": "5.004"
+          },
+          {
+            "date": "2026-12-09",
+            "value": 4.936999797821045,
+            "value_text": "4.937"
+          },
+          {
+            "date": "2026-12-10",
+            "value": 4.928999900817871,
+            "value_text": "4.929"
+          },
+          {
+            "date": "2026-12-11",
+            "value": 4.882999897003174,
+            "value_text": "4.883"
+          },
+          {
+            "date": "2026-12-14",
+            "value": 4.859000205993652,
+            "value_text": "4.859"
+          },
+          {
+            "date": "2026-12-15",
+            "value": 4.8389997482299805,
+            "value_text": "4.839"
+          },
+          {
+            "date": "2026-12-16",
+            "value": 4.894999980926514,
+            "value_text": "4.895"
+          },
+          {
+            "date": "2026-12-17",
+            "value": 4.970999717712402,
+            "value_text": "4.971"
+          },
+          {
+            "date": "2026-12-18",
+            "value": 4.979000091552734,
+            "value_text": "4.979"
+          }
+        ]
+      },
+      {
+        "code": "DXY",
+        "name": "美元指數",
+        "unit": "",
+        "value": 106.44100189208984,
+        "value_text": "106.441002",
+        "quote_date": "2026-12-18",
+        "change": 0.3479995728,
+        "change_text": "+0.348",
+        "change_pct": 0.32801369099965183,
+        "source": "Yahoo:DX-Y.NYB · GAS JSON",
+        "series": [
+          {
+            "date": "2026-12-08",
+            "value": 104.74500274658203,
+            "value_text": "104.745003"
+          },
+          {
+            "date": "2026-12-09",
+            "value": 104.60299682617188,
+            "value_text": "104.602997"
+          },
+          {
+            "date": "2026-12-10",
+            "value": 105.65499877929688,
+            "value_text": "105.654999"
+          },
+          {
+            "date": "2026-12-11",
+            "value": 105.51000213623047,
+            "value_text": "105.510002"
+          },
+          {
+            "date": "2026-12-13",
+            "value": 105.49299621582031,
+            "value_text": "105.492996"
+          },
+          {
+            "date": "2026-12-14",
+            "value": 105.91000366210938,
+            "value_text": "105.910004"
+          },
+          {
+            "date": "2026-12-15",
+            "value": 105.8010025024414,
+            "value_text": "105.801003"
+          },
+          {
+            "date": "2026-12-16",
+            "value": 106.56500244140625,
+            "value_text": "106.565002"
+          },
+          {
+            "date": "2026-12-17",
+            "value": 106.09300231933594,
+            "value_text": "106.093002"
+          },
+          {
+            "date": "2026-12-18",
+            "value": 106.44100189208984,
+            "value_text": "106.441002"
+          }
+        ]
+      },
+      {
+        "code": "Gold",
+        "name": "黃金",
+        "unit": "USD/oz",
+        "value": 3675.10009765625,
+        "value_text": "3,675.100098",
+        "quote_date": "2026-12-18",
+        "change": -39.0998535156,
+        "change_text": "-39.099854",
+        "change_pct": -1.0527126710898675,
+        "source": "Yahoo:GC=F · GAS JSON",
+        "series": [
+          {
+            "date": "2026-12-07",
+            "value": 3805.699951171875,
+            "value_text": "3,805.699951"
+          },
+          {
+            "date": "2026-12-08",
+            "value": 3783.60009765625,
+            "value_text": "3,783.600098"
+          },
+          {
+            "date": "2026-12-09",
+            "value": 3858.800048828125,
+            "value_text": "3,858.800049"
+          },
+          {
+            "date": "2026-12-10",
+            "value": 3705.39990234375,
+            "value_text": "3,705.399902"
+          },
+          {
+            "date": "2026-12-11",
+            "value": 3743.699951171875,
+            "value_text": "3,743.699951"
+          },
+          {
+            "date": "2026-12-14",
+            "value": 3686.5,
+            "value_text": "3,686.5"
+          },
+          {
+            "date": "2026-12-15",
+            "value": 3724.89990234375,
+            "value_text": "3,724.899902"
+          },
+          {
+            "date": "2026-12-16",
+            "value": 3676.5,
+            "value_text": "3,676.5"
+          },
+          {
+            "date": "2026-12-17",
+            "value": 3714.199951171875,
+            "value_text": "3,714.199951"
+          },
+          {
+            "date": "2026-12-18",
+            "value": 3675.10009765625,
+            "value_text": "3,675.100098"
+          }
+        ]
+      },
+      {
+        "code": "WTI",
+        "name": "西德州原油",
+        "unit": "USD/bbl",
+        "value": 81.05000305175781,
+        "value_text": "81.050003",
+        "quote_date": "2026-12-18",
+        "change": 0.4100036621,
+        "change_text": "+0.410004",
+        "change_pct": 0.5084370848254635,
+        "source": "Yahoo:CL=F · GAS JSON",
+        "series": [
+          {
+            "date": "2026-12-07",
+            "value": 81.2300033569336,
+            "value_text": "81.230003"
+          },
+          {
+            "date": "2026-12-08",
+            "value": 82.27999877929688,
+            "value_text": "82.279999"
+          },
+          {
+            "date": "2026-12-09",
+            "value": 82.3499984741211,
+            "value_text": "82.349998"
+          },
+          {
+            "date": "2026-12-10",
+            "value": 81.37000274658203,
+            "value_text": "81.370003"
+          },
+          {
+            "date": "2026-12-11",
+            "value": 77.19999694824219,
+            "value_text": "77.199997"
+          },
+          {
+            "date": "2026-12-14",
+            "value": 77.30999755859375,
+            "value_text": "77.309998"
+          },
+          {
+            "date": "2026-12-15",
+            "value": 76.12000274658203,
+            "value_text": "76.120003"
+          },
+          {
+            "date": "2026-12-16",
+            "value": 78.72000122070312,
+            "value_text": "78.720001"
+          },
+          {
+            "date": "2026-12-17",
+            "value": 80.63999938964844,
+            "value_text": "80.639999"
+          },
+          {
+            "date": "2026-12-18",
+            "value": 81.05000305175781,
+            "value_text": "81.050003"
+          }
+        ]
+      },
+      {
+        "code": "Brent",
+        "name": "布蘭特原油",
+        "unit": "USD/bbl",
+        "value": 88.2300033569336,
+        "value_text": "88.230003",
+        "quote_date": "2026-12-18",
+        "change": 0.7700042725,
+        "change_text": "+0.770004",
+        "change_pct": 0.8804073640068262,
+        "source": "Yahoo:BZ=F · GAS JSON",
+        "series": [
+          {
+            "date": "2026-12-07",
+            "value": 89.44000244140625,
+            "value_text": "89.440002"
+          },
+          {
+            "date": "2026-12-08",
+            "value": 90.72000122070312,
+            "value_text": "90.720001"
+          },
+          {
+            "date": "2026-12-09",
+            "value": 88.12999725341797,
+            "value_text": "88.129997"
+          },
+          {
+            "date": "2026-12-10",
+            "value": 89.58999633789062,
+            "value_text": "89.589996"
+          },
+          {
+            "date": "2026-12-11",
+            "value": 83.04000091552734,
+            "value_text": "83.040001"
+          },
+          {
+            "date": "2026-12-14",
+            "value": 84.5199966430664,
+            "value_text": "84.519997"
+          },
+          {
+            "date": "2026-12-15",
+            "value": 81.9000015258789,
+            "value_text": "81.900002"
+          },
+          {
+            "date": "2026-12-16",
+            "value": 84.88999938964844,
+            "value_text": "84.889999"
+          },
+          {
+            "date": "2026-12-17",
+            "value": 87.45999908447266,
+            "value_text": "87.459999"
+          },
+          {
+            "date": "2026-12-18",
+            "value": 88.2300033569336,
+            "value_text": "88.230003"
+          }
+        ]
+      },
+      {
+        "code": "USD/JPY",
+        "name": "美元／日圓",
+        "unit": "JPY",
+        "value": 161.7790069580078,
+        "value_text": "161.779007",
+        "quote_date": "2026-12-18",
+        "change": 0.2610015869,
+        "change_text": "+0.261002",
+        "change_pct": 0.16159287399589847,
+        "source": "Yahoo:JPY=X · GAS JSON",
+        "series": [
+          {
+            "date": "2026-12-08",
+            "value": 160.68699645996094,
+            "value_text": "160.686996"
+          },
+          {
+            "date": "2026-12-09",
+            "value": 160.9720001220703,
+            "value_text": "160.972"
+          },
+          {
+            "date": "2026-12-10",
+            "value": 161.53700256347656,
+            "value_text": "161.537003"
+          },
+          {
+            "date": "2026-12-11",
+            "value": 161.55999755859375,
+            "value_text": "161.559998"
+          },
+          {
+            "date": "2026-12-13",
+            "value": 161.3820037841797,
+            "value_text": "161.382004"
+          },
+          {
+            "date": "2026-12-14",
+            "value": 161.71499633789062,
+            "value_text": "161.714996"
+          },
+          {
+            "date": "2026-12-15",
+            "value": 161.7760009765625,
+            "value_text": "161.776001"
+          },
+          {
+            "date": "2026-12-16",
+            "value": 162.1320037841797,
+            "value_text": "162.132004"
+          },
+          {
+            "date": "2026-12-17",
+            "value": 161.51800537109375,
+            "value_text": "161.518005"
+          },
+          {
+            "date": "2026-12-18",
+            "value": 161.7790069580078,
+            "value_text": "161.779007"
+          }
+        ]
+      },
+      {
+        "code": "USD/TWD",
+        "name": "美元／台幣",
+        "unit": "TWD",
+        "value": 33.07099914550781,
+        "value_text": "33.070999",
+        "quote_date": "2026-12-18",
+        "change": -0.0340003967,
+        "change_text": "-0.034",
+        "change_pct": -0.10270471883445066,
+        "source": "Yahoo:USDTWD=X · GAS JSON",
+        "series": [
+          {
+            "date": "2026-12-08",
+            "value": 32.959999084472656,
+            "value_text": "32.959999"
+          },
+          {
+            "date": "2026-12-09",
+            "value": 32.99800109863281,
+            "value_text": "32.998001"
+          },
+          {
+            "date": "2026-12-10",
+            "value": 33.0359992980957,
+            "value_text": "33.035999"
+          },
+          {
+            "date": "2026-12-11",
+            "value": 33.036598205566406,
+            "value_text": "33.036598"
+          },
+          {
+            "date": "2026-12-13",
+            "value": 33.04399871826172,
+            "value_text": "33.043999"
+          },
+          {
+            "date": "2026-12-14",
+            "value": 33.05500030517578,
+            "value_text": "33.055"
+          },
+          {
+            "date": "2026-12-15",
+            "value": 33.10300064086914,
+            "value_text": "33.103001"
+          },
+          {
+            "date": "2026-12-16",
+            "value": 33.077999114990234,
+            "value_text": "33.077999"
+          },
+          {
+            "date": "2026-12-17",
+            "value": 33.10499954223633,
+            "value_text": "33.105"
+          },
+          {
+            "date": "2026-12-18",
+            "value": 33.07099914550781,
+            "value_text": "33.070999"
+          }
+        ]
+      },
+      {
+        "code": "USD/KRW",
+        "name": "美元／韓元",
+        "unit": "KRW",
+        "value": 1344.02001953125,
+        "value_text": "1,344.02002",
+        "quote_date": "2026-12-18",
+        "change": 4.1199951172,
+        "change_text": "+4.119995",
+        "change_pct": 0.3074852632383279,
+        "source": "Yahoo:KRW=X · GAS JSON",
+        "series": [
+          {
+            "date": "2026-12-09",
+            "value": 1317.6500244140625,
+            "value_text": "1,317.650024"
+          },
+          {
+            "date": "2026-12-10",
+            "value": 1330.4599609375,
+            "value_text": "1,330.459961"
+          },
+          {
+            "date": "2026-12-11",
+            "value": 1324.969970703125,
+            "value_text": "1,324.969971"
+          },
+          {
+            "date": "2026-12-12",
+            "value": 1323.699951171875,
+            "value_text": "1,323.699951"
+          },
+          {
+            "date": "2026-12-13",
+            "value": 1324.6400146484375,
+            "value_text": "1,324.640015"
+          },
+          {
+            "date": "2026-12-14",
+            "value": 1324.3499755859375,
+            "value_text": "1,324.349976"
+          },
+          {
+            "date": "2026-12-15",
+            "value": 1340.1700439453125,
+            "value_text": "1,340.170044"
+          },
+          {
+            "date": "2026-12-16",
+            "value": 1354.7900390625,
+            "value_text": "1,354.790039"
+          },
+          {
+            "date": "2026-12-17",
+            "value": 1339.9000244140625,
+            "value_text": "1,339.900024"
+          },
+          {
+            "date": "2026-12-18",
+            "value": 1344.02001953125,
+            "value_text": "1,344.02002"
+          }
+        ]
+      }
+    ],
+    "historical_note": "依目前 Google Sheets 資料庫序列；早期亞幣日期尚未全面複核，非舊報告當時的快照。"
+  },
+  "ai": {
+    "date": "2026-12-18",
+    "generated_at": "2026-12-19T13:50:26.146685+08:00",
+    "source_generated_at": "2026-12-19T13:47:39+08:00",
+    "source_quotes": [
+      [
+        "US10Y",
+        "2026-12-18",
+        4.979000091552734,
+        0.0080003738
+      ],
+      [
+        "DXY",
+        "2026-12-18",
+        106.44100189208984,
+        0.3479995728
+      ],
+      [
+        "Gold",
+        "2026-12-18",
+        3675.10009765625,
+        -39.0998535156
+      ],
+      [
+        "WTI",
+        "2026-12-18",
+        81.05000305175781,
+        0.4100036621
+      ],
+      [
+        "Brent",
+        "2026-12-18",
+        88.2300033569336,
+        0.7700042725
+      ],
+      [
+        "USD/JPY",
+        "2026-12-18",
+        161.7790069580078,
+        0.2610015869
+      ],
+      [
+        "USD/TWD",
+        "2026-12-18",
+        33.07099914550781,
+        -0.0340003967
+      ],
+      [
+        "USD/KRW",
+        "2026-12-18",
+        1344.02001953125,
+        4.1199951172
+      ]
+    ],
+    "models": {
+      "pricing": "gemini-4-carbon",
+      "presenter": "gemini-4-hydrogen",
+      "image": "gemini-nano-banana-3"
+    },
+    "logic": {
+      "pricing_context": {
+        "market_was_pricing": "美歐日主要央行持續釋出緊縮與抗通膨立場，市場原已定價政策利率將維持高檔較長時間。",
+        "new_information": "伊朗襲擊油輪事件推升WTI原油至81.050003美元、布蘭特原油至88.230003美元，加劇能源供給中斷與二次通膨擔憂；美國10年期公債殖利率進一步攀升至4.979%，逼近5.0%整數心理關卡。",
+        "pricing_question": "在中東地緣衝突升溫推升油價的背景下，市場是由避險情緒主導，還是由通膨與高利率預期主導跨資產定價？"
+      },
+      "input_material_mapping": {
+        "inflation_materials": [
+          "伊朗襲擊油輪事件加劇能源供給中斷與通膨預期擔憂",
+          "WTI原油報81.05000305175781美元/桶（相鄰報價變動+0.4100036621）",
+          "布蘭特原油報88.2300033569336美元/桶（相鄰報價變動+0.7700042725）",
+          "中東荷姆茲海峽周邊局勢演變及油價是否引發二次通膨定價列為觀察點",
+          "即將公布之通膨與就業硬數據尚待驗證"
+        ],
+        "rate_materials": [
+          "美歐日央行持續釋出緊縮與抗通膨立場，強化政策利率維持高檔預期",
+          "美國10年期公債殖利率報4.979000091552734%（相鄰報價變動+0.0080003738）",
+          "觀察美國10年期公債殖利率是否有效突破5.0%整數心理關卡"
+        ],
+        "dollar_materials": [
+          "美元指數報106.44100189208984（相鄰報價變動+0.3479995728）",
+          "美債殖利率攀升與高實質利率環境支撐強美元",
+          "美歐日央行皆釋出緊縮與抗通膨立場"
+        ],
+        "gold_materials": [
+          "黃金報3675.10009765625美元/盎司（相鄰報價變動-39.0998535156）",
+          "強美元與高實質利率環境壓抑不孳息資產，避險買盤被利率壓力抵消",
+          "伊朗襲擊油輪事件帶來地緣政治風險背景"
+        ],
+        "asia_fx_materials": [
+          "美元兌日圓報161.7790069580078（相鄰報價變動+0.2610015869），美元走強拖累日圓走貶",
+          "美元兌台幣報33.07099914550781（相鄰報價變動-0.0340003967），呈現小幅下行",
+          "美元兌韓元報1344.02001953125（相鄰報價變動+4.1199951172），呈現上行",
+          "區域匯市對強美元的傳導呈現分歧"
+        ],
+        "mapping_summary": "當日素材集中於中東油輪遇襲引發的能源供給風險，以及美歐日央行的抗通膨緊縮立場；價格反應呈現油價、美債殖利率與美元同步上行，黃金回落，而亞洲貨幣則在日圓、韓圜走弱與台幣小幅走強之間出現分歧，惟實體經濟硬數據與亞幣本地資金細節尚待確認。"
+      },
+      "inflation_expectation": {
+        "energy": {
+          "direction": "up",
+          "importance": "high",
+          "evidence": [
+            "伊朗襲擊油輪事件推升油價，加劇能源供給中斷擔憂",
+            "WTI原油報81.05000305175781美元/桶（變動+0.4100036621），布蘭特原油報88.2300033569336美元/桶（變動+0.7700042725）",
+            "中東荷姆茲海峽周邊局勢演變列為二次通膨定價關鍵觀察"
+          ],
+          "judgment": "地緣衝突直接衝擊原油運輸安全並推升油價，為短線推升通膨預期的最主要來源。"
+        },
+        "supply_chain": {
+          "direction": "up",
+          "importance": "medium",
+          "evidence": [
+            "伊朗襲擊油輪事件影響航運安全",
+            "荷姆茲海峽周邊局勢演變攸關能源供應鏈穩定"
+          ],
+          "judgment": "油輪遇襲提高中東航道與能源運輸瓶頸風險，支撐供給端通膨擔憂，但非能源領域之廣泛供應鏈數據尚待確認。"
+        },
+        "price_data": {
+          "direction": "unclear",
+          "importance": "low",
+          "evidence": [
+            "當日無最新CPI、PPI或PCE數據公布，僅將即將公布之通膨硬數據列為後續觀察點"
+          ],
+          "judgment": "缺乏當日新公布的物價硬數據，無法由實際物價分項驗證通膨變化，待後續數據確認。"
+        },
+        "demand": {
+          "direction": "unclear",
+          "importance": "low",
+          "evidence": [
+            "daily_summary未提供PMI、NMI或零售銷售等需求端資料"
+          ],
+          "judgment": "資料不足以確認需求端對通膨預期的推升或緩解作用。"
+        },
+        "labor_market": {
+          "direction": "unclear",
+          "importance": "low",
+          "evidence": [
+            "當日無就業數據公布，即將公布之就業硬數據列為驗證高利率維持更久的觀察點"
+          ],
+          "judgment": "勞動市場動能尚待即將公布的硬數據驗證，目前方向待確認。"
+        },
+        "policy_expectation": {
+          "direction": "mixed",
+          "importance": "medium",
+          "evidence": [
+            "美歐日央行持續釋出緊縮與抗通膨立場"
+          ],
+          "judgment": "主要央行維持抗通膨緊縮態度，一方面反映官方對通膨黏著度仍具戒心，另一方面緊縮政策立場亦有助於抑制中長期通膨預期失控，訊號呈雙向交錯。"
+        },
+        "summary": {
+          "overall_direction": "up",
+          "strength": "medium",
+          "dominant_force": "伊朗襲擊油輪事件推升WTI與布蘭特原油價格，引發能源供給中斷與二次通膨擔憂。",
+          "offsetting_force": "美歐日央行持續釋出緊縮抗通膨立場，且目前尚缺當日最新通膨與就業硬數據進一步佐證需求端壓力。",
+          "judgment": "今日通膨預期主要由能源供給風險短線推升，但因缺乏實體物價與就業硬數據共振，目前較像供給端事件驅動的中度上行，能否演變為二次通膨趨勢仍需觀察荷姆茲海峽局勢與後續硬數據。"
+        }
+      },
+      "rate_pricing": {
+        "direction": "up",
+        "link_with_inflation_expectation": "利率與通膨預期同向上行；油輪遇襲推升油價並加劇通膨擔憂，市場將能源通膨風險傳導至央行政策路徑，強化高利率維持更久的定價。",
+        "fed_policy_signal": "包含美國在內的美歐日央行持續釋出緊縮與抗通膨立場，促使市場強化政策利率維持高檔的預期，支撐美債殖利率升至4.979000091552734%（變動+0.0080003738）。",
+        "treasury_supply_demand": "unclear / 待確認，當日素材未提供公債拍賣或長債供需結構細節。",
+        "term_premium": "unclear / 待確認，現有資料未提供期限溢價拆解數據，惟殖利率逼近5.0%關卡可能隱含通膨不確定性補償，仍待驗證。",
+        "safe_haven_bond_buying": "儘管發生伊朗襲擊油輪的地緣風險事件，美債殖利率仍走升而非下行，顯示避險買債需求相對有限，或已被通膨與央行緊縮預期壓過。",
+        "growth_concern_or_cut_expectation": "目前市場聚焦央行抗通膨與高利率維持更久，未見明顯成長擔憂或降息預期發酵，後續仍待就業硬數據驗證。",
+        "dominant_force": "主要央行緊縮抗通膨立場與能源價格上行帶來的通膨擔憂共振。",
+        "judgment": "利率定價目前由抗通膨緊縮預期與能源供給風險主導，壓過地緣事件通常伴隨的避險買債力量，推動美債10年期殖利率升至4.979%附近；但是否能有效突破5.0%心理關卡，仍需後續通膨與就業硬數據確認。"
+      },
+      "dollar_pricing": {
+        "direction": "up",
+        "link_with_rates": "美元與利率同向上行；美債10年期殖利率攀升至4.979000091552734%及政策利率維持高檔的預期，為美元指數升至106.44100189208984（變動+0.3479995728）提供核心支撐。",
+        "safe_haven_dollar": "中東油輪遇襲提升地緣不確定性，可能對避險美元帶來輔助支撐，但新聞素材主要將強美元與高實質利率環境並列，避險美元之獨立貢獻度尚待確認。",
+        "liquidity_demand": "unclear / 待確認，當日素材未提及美元流動性緊張或融資市場異常訊號。",
+        "other_currency_weakness": "新聞指出美歐日央行皆釋出緊縮與抗通膨立場，但美元兌日圓仍升至161.7790069580078，顯示非美央行的緊縮表態暫未能抵銷美元端的高利率優勢；歐元等其他主要貨幣具體弱點則待確認。",
+        "us_relative_growth_or_policy": "美國利率逼近5.0%關卡強化美元相對收益優勢，惟美國相對經濟韌性仍待即將公布的就業與通膨硬數據進一步驗證。",
+        "dominant_force": "美債殖利率攀升與高實質利率環境帶來的利率支撐。",
+        "judgment": "美元短線由高利率與政策維持緊縮預期主導走強，即使歐日央行同樣釋出抗通膨訊號，美元仍在美債殖利率逼近5.0%的背景下維持強勢。"
+      },
+      "gold_pricing": {
+        "direction": "down",
+        "rate_or_real_rate_pressure": "高實質利率環境與美債10年期殖利率升至4.979000091552734%顯著提高持有不孳息資產的機會成本，直接壓抑黃金表現。",
+        "dollar_effect": "美元指數上行至106.44100189208984（變動+0.3479995728），強美元對以美元計價的黃金構成額外下行壓力。",
+        "safe_haven_demand": "伊朗襲擊油輪事件雖帶來避險需求背景，但新聞明確指出避險買盤被利率壓力抵消，未能主導金價方向。",
+        "central_bank_buying": "unclear / 待確認，當日素材未提供央行買盤相關資訊。",
+        "geopolitical_risk": "中東油輪遇襲與荷姆茲海峽風險雖推升油價，但因該地緣風險主要透過「推升通膨與利率預期」傳導，反而間接削弱黃金吸引力。",
+        "dominant_force": "高實質利率環境與強美元對不孳息資產的壓抑力量。",
+        "judgment": "黃金下跌至3675.10009765625美元/盎司（變動-39.0998535156），顯示在通膨型地緣衝擊下，高實質利率與強美元的壓抑作用完全壓過地緣避險買盤，為今日定價主軸的重要驗證。"
+      },
+      "asia_fx_pricing": {
+        "twd": {
+          "reaction": "美元兌台幣報33.07099914550781（相鄰報價變動-0.0340003967），台幣呈現逆勢小幅走強。",
+          "consistent_with_dollar_pressure": "no",
+          "local_correction_factor": "待確認；新聞僅指出美元兌台幣小幅下跌至33.07附近使區域匯市傳導呈現分歧，未提供本地股市資金流、出口商結匯或台灣央行政策等具體修正原因。",
+          "judgment": "台幣未隨強美元走貶，顯示存在本地或短期資金面修正力量抵銷外部美元壓力，但因缺乏具體本地素材，目前僅能視為局部偏離，尚不足以確認為獨立趨勢。"
+        },
+        "jpy": {
+          "reaction": "美元兌日圓報161.7790069580078（相鄰報價變動+0.2610015869），日圓進一步走貶。",
+          "consistent_with_dollar_pressure": "yes",
+          "local_correction_factor": "新聞提及美歐日央行持續釋出緊縮與抗通膨立場，但日本央行的緊縮立場訊號未能構成有效支撐，美債高殖利率與強美元仍主導日圓偏弱；日圓避險屬性亦未顯現。",
+          "judgment": "日圓走勢完全順應強美元與美債殖利率上行壓力，顯示利差與美元動能壓過日本央行抗通膨表態及地緣避險效應。"
+        },
+        "krw": {
+          "reaction": "美元兌韓元報1344.02001953125（相鄰報價變動+4.1199951172），韓圜呈現走貶。",
+          "consistent_with_dollar_pressure": "yes",
+          "local_correction_factor": "待確認；daily_summary未提供韓國出口、股市外資動向或韓國央行相關新聞，無法確認是否有本地因素放大或修正跌勢。",
+          "judgment": "韓圜與日圓同樣反映強美元與高利率環境下的貶值壓力，傳導方向與基準路徑一致，本地細節則待確認。"
+        }
+      },
+      "market_contradiction": {
+        "baseline_expectation": "按照一般直覺劇本，中東發生伊朗襲擊油輪的地緣衝突時，避險資金通常會流入公債與黃金，壓低美債殖利率並推升金價，同時強美元應使亞洲貨幣普遍承壓。",
+        "actual_reaction": "實際盤面卻是油價上漲之際，美債10年期殖利率逆勢升至4.979000091552734%，黃金下跌39.0998535156美元至3675.10009765625美元；此外，日圓與韓圜隨強美元走貶，台幣卻小幅走升至33.07099914550781。",
+        "most_non_obvious_link": "地緣政治風險升溫（油輪遇襲推升油價）不僅未能推升黃金，黃金反而顯著回落；次要分歧則是強美元下台幣逆勢小幅走強。",
+        "possible_explanation": "此次地緣事件衝擊的是能源供給，在美歐日央行維持緊縮抗通膨的背景下，油價上漲被市場優先解讀為「通膨與高利率維持更久」的訊號，導致高實質利率與強美元壓力直接壓過黃金的避險買盤；至於台幣逆勢微升，因缺乏本地新聞佐證，目前屬資料待確認之局部修正。",
+        "is_correction_or_new_mainline": "offsetting_force",
+        "how_to_integrate_into_main_theme": "將地緣衝突定性為「供給端通膨催化劑」而非單純的「避險事件」，即可貫穿油價上漲、殖利率逼近5.0%、美元走強與黃金受實質利率壓抑而回落的完整主線，並將台幣分歧保留為待確認的局部修正因子，避免敘事前後矛盾。",
+        "presenter_story_angle": {
+          "opening_question": "中東發生伊朗襲擊油輪事件、油價應聲上漲，為什麼傳統避險資產黃金不但沒漲，反而大跌近39.1美元？",
+          "normal_script": "一般遇到中東地緣衝突升溫，市場直覺會尋找避險資產，預期買盤湧入黃金與美債。",
+          "where_it_breaks": "但今天定價在利率端轉彎：因為油輪遇襲推升能源價格，碰上美歐日央行持續釋出抗通膨緊縮立場，市場擔心的不是經濟急凍，而是高利率必須維持更久，推動美債10年期殖利率逼近5.0%、美元走強，進而壓垮了不孳息的黃金；同時亞幣也非鐵板一塊，日圓與韓圜受強美元拖累，台幣卻出現小幅逆勢走升的分歧。",
+          "why_it_matters": "這代表目前市場對地緣風險的定價邏輯是「通膨與利率優先於單純避險」，只要高實質利率環境不變，地緣推升的油價反而可能強化緊縮預期。",
+          "next_watch": "接下來要觀察美債10年期殖利率是否有效突破5.0%關卡、荷姆茲海峽局勢是否引發二次通膨定價，以及即將公布的通膨與就業硬數據是否驗證高利率維持更久。"
+        }
+      },
+      "pricing_assessment": {
+        "dominant_market_force": "能源供給風險推升通膨擔憂，疊加美歐日央行緊縮抗通膨立場，共同強化高利率與強美元定價。",
+        "offsetting_force": "地緣衝突帶來的黃金避險買盤（已被高實質利率壓力抵消），以及促使台幣逆勢小幅走強的未明本地修正力量。",
+        "most_non_obvious_signal": "中東油輪遇襲推升油價之際，黃金卻因強美元與高實質利率壓抑而回落至3675.10009765625美元，顯示利率定價壓過避險需求。",
+        "market_question": "能源供給風險與即將公布的硬數據，是否足以推動美債10年期殖利率有效突破5.0%並確立二次通膨定價？",
+        "one_sentence_takeaway": "今日市場將中東油輪遇襲定價為通膨與利率上行風險而非單純避險事件，高實質利率與強美元主導盤面並壓抑金價，惟後續仍待5.0%殖利率關卡與實體硬數據驗證。",
+        "next_watch": "美國10年期公債殖利率是否有效突破5.0%、荷姆茲海峽局勢與油價走勢，以及即將公布的通膨與就業硬數據。"
+      }
+    },
+    "podcast": {
+      "title": "2026-12-18 總經導讀：油價走升卻壓低金價，市場如何定價地緣通膨風險",
+      "summary": "今日市場將中東油輪遇襲事件較偏向定價為能源供給端的通膨與利率上行風險，高實質利率與強美元主導盤面並壓抑金價，亞幣則呈現日圓、韓圜走弱與台幣微升的分歧，後續仍待 5.0% 美債殖利率關卡與實體硬數據驗證。",
+      "duration_target_seconds": 180,
+      "segments": [
+        {
+          "title": "開場問題",
+          "narration": "歡迎收聽今天的總經市場導讀。今天盤面出現一個相當違反直覺的現象。中東傳出伊朗襲擊油輪事件，帶動西德州原油升至 81.05 美元，布蘭特原油來到 88.23 美元。但照理說在地緣風險升溫時受青睞的傳統避險資產黃金，今天不但沒有走高，反而回落近 39.1 美元，跌至 3675.1 美元。為什麼避險事件推升了油價，卻壓低了金價？",
+          "pause_after_seconds": 1.0
+        },
+        {
+          "title": "正常劇本",
+          "narration": "先來對照一下理論上的基準傳導劇本。一般來說，當中東發生衝突、航運安全受到威脅時，市場的第一反應通常是避險情緒升溫。資金會優先流向美國公債與黃金等避險資產，進而壓低美債殖利率、支撐金價；同時在避險與強美元環境下，亞洲貨幣往往會面臨較一致的貶值壓力。",
+          "pause_after_seconds": 0.8
+        },
+        {
+          "title": "今日斷點",
+          "narration": "然而，今天的跨資產傳導卻在利率端出現明顯轉向。首先，美債十年期殖利率並沒有因為避險買盤而走低，反而攀升至 4.979%，逼近 5.0% 的整數心理關卡；美元指數也同步走強，黃金則在利率與美元壓力下明顯回落。此外，亞洲匯市的傳導也不完全一致。日圓受強美元牽動貶至 161.78 附近，韓圜同步走弱；但美元兌台幣卻小幅下行至 33.07，台幣呈現逆勢微幅走強的分歧。",
+          "pause_after_seconds": 0.8
+        },
+        {
+          "title": "背後原因",
+          "narration": "這個斷點背後，反映的其實不是避險機制失靈，而是抵銷力量壓過了單純的避險需求。目前市場較像在將這次油輪遇襲事件，定價為能源供給端的通膨催化劑。在美、歐、日主要央行持續釋出緊縮與抗通膨立場的背景下，油價上漲優先強化了高利率維持更久的預期。高實質利率環境提高了持有不孳息資產的機會成本，直接削弱了黃金的避險買盤。不過，由於今天缺乏最新通膨與就業硬數據佐證，這股上行壓力尚待驗證；至於台幣的局部走強，目前也缺乏本地資金面細節，暫時只能視為待確認的修正因子。",
+          "pause_after_seconds": 0.8
+        },
+        {
+          "title": "收斂與觀察",
+          "narration": "總結來說，今天市場短線將中東地緣衝突定價為通膨與利率上行風險，高實質利率與強美元主導了跨資產定價，並壓過避險買盤。但單日反應仍需後續數據驗證，接下來有三個關鍵觀察點：第一，美債十年期殖利率能否有效突破 5.0% 關卡；第二，荷姆茲海峽周邊局勢與油價是否引發二次通膨定價；第三，即將公布的通膨與就業硬數據，是否支持高利率維持更久。感謝收聽，我們下次見。",
+          "pause_after_seconds": 1.0
+        }
+      ],
+      "full_script": "歡迎收聽今天的總經市場導讀。今天盤面出現一個相當違反直覺的現象。中東傳出伊朗襲擊油輪事件，帶動西德州原油升至 81.05 美元，布蘭特原油來到 88.23 美元。但照理說在地緣風險升溫時受青睞的傳統避險資產黃金，今天不但沒有走高，反而回落近 39.1 美元，跌至 3675.1 美元。為什麼避險事件推升了油價，卻壓低了金價？ 先來對照一下理論上的基準傳導劇本。一般來說，當中東發生衝突、航運安全受到威脅時，市場的第一反應通常是避險情緒升溫。資金會優先流向美國公債與黃金等避險資產，進而壓低美債殖利率、支撐金價；同時在避險與強美元環境下，亞洲貨幣往往會面臨較一致的貶值壓力。 然而，今天的跨資產傳導卻在利率端出現明顯轉向。首先，美債十年期殖利率並沒有因為避險買盤而走低，反而攀升至 4.979%，逼近 5.0% 的整數心理關卡；美元指數也同步走強，黃金則在利率與美元壓力下明顯回落。此外，亞洲匯市的傳導也不完全一致。日圓受強美元牽動貶至 161.78 附近，韓圜同步走弱；但美元兌台幣卻小幅下行至 33.07，台幣呈現逆勢微幅走強的分歧。 這個斷點背後，反映的其實不是避險機制失靈，而是抵銷力量壓過了單純的避險需求。目前市場較像在將這次油輪遇襲事件，定價為能源供給端的通膨催化劑。在美、歐、日主要央行持續釋出緊縮與抗通膨立場的背景下，油價上漲優先強化了高利率維持更久的預期。高實質利率環境提高了持有不孳息資產的機會成本，直接削弱了黃金的避險買盤。不過，由於今天缺乏最新通膨與就業硬數據佐證，這股上行壓力尚待驗證；至於台幣的局部走強，目前也缺乏本地資金面細節，暫時只能視為待確認的修正因子。 總結來說，今天市場短線將中東地緣衝突定價為通膨與利率上行風險，高實質利率與強美元主導了跨資產定價，並壓過避險買盤。但單日反應仍需後續數據驗證，接下來有三個關鍵觀察點：第一，美債十年期殖利率能否有效突破 5.0% 關卡；第二，荷姆茲海峽周邊局勢與油價是否引發二次通膨定價；第三，即將公布的通膨與就業硬數據，是否支持高利率維持更久。感謝收聽，我們下次見。",
+      "tts_notes": {
+        "tone": "中性、沉浸式、機構級市場導讀",
+        "speaking_rate": "medium",
+        "pause_style": "自然停頓",
+        "number_reading": "數字前後保留停頓"
+      }
+    },
+    "image": {
+      "status": "ok",
+      "path": "assets/v2_ai/2026-12-18-50450476014-1.png",
+      "width": 2336,
+      "height": 1752
+    },
+    "audio": {
+      "generated_at": "2026-12-19T13:49:58+08:00",
+      "date": "2026-12-18",
+      "audio_file": "assets/v2_ai/2026-12-18-50450476014-1.mp3",
+      "audio_exists": true,
+      "audio_generated_this_run": true,
+      "enabled": true,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "-8%",
+      "volume": "+0%",
+      "pitch": "-5Hz",
+      "duration_seconds": 204.504,
+      "attempts": [
+        {
+          "voice": "zh-TW-HsiaoChenNeural",
+          "status": "ok"
+        }
+      ],
+      "status": "ok"
+    },
+    "input_fingerprint": "d6a564bfd0a3de8e11c41c889396c2abea9e4152d957d4ea04c63b72950e4d72",
+    "visual_fingerprint": "2bd1d5ddf7b2a5d7870ec40b09facd234f1feac733c608dba344a3b4557fe0a9",
+    "preview_version": "2.3"
+  }
+}

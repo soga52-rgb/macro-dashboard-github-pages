@@ -1,0 +1,161 @@
+{
+  "generated_at": "2026-12-19T13:47:28+08:00",
+  "date": "2026-12-18",
+  "mode": "macro_pricing_logic_v4",
+  "logic": {
+    "pricing_context": {
+      "market_was_pricing": "市場目前關注美歐日央行抗通膨立場下，高利率維持更久（Higher for longer）是否成為常態。",
+      "new_information": "伊朗襲擊油輪事件推升WTI原油至81.05美元、布蘭特原油至88.23美元；美歐日央行持續釋出緊縮立場，促使美債殖利率攀升至4.979%（逼近5%）；美元指數偏強至106.44；黃金回落至3675.1美元；日圓貶至161.78，美元兌台幣小幅下跌至33.07。",
+      "pricing_question": "地緣政治衝突究竟會誘發避險買盤，還是主要轉化為能源引發的二次通膨預期與高利率維持更久之定價？"
+    },
+    "input_material_mapping": {
+      "inflation_materials": [
+        "伊朗襲擊油輪事件推升WTI原油至81.05美元、布蘭特原油至88.23美元，加劇能源供給中斷與通膨預期擔憂",
+        "美歐日央行持續釋出緊縮與抗通膨立場"
+      ],
+      "rate_materials": [
+        "美國10年期公債殖利率攀升至4.979%（逼近5%）",
+        "美歐日央行持續釋出緊縮立場，強化政策利率維持高檔之預期"
+      ],
+      "dollar_materials": [
+        "美元指數偏強至106.44",
+        "美債殖利率高檔提供之利差優勢支撐美元"
+      ],
+      "gold_materials": [
+        "黃金價格回落至3675.1美元",
+        "強美元與高實質利率環境壓抑不孳息資產，避險買盤被利率壓力抵消"
+      ],
+      "asia_fx_materials": [
+        "美元走強拖累日圓貶至161.78附近",
+        "美元兌台幣小幅下跌至33.07（台幣逆勢偏強）",
+        "摘要未提供韓圜相關數據與新聞"
+      ],
+      "mapping_summary": "地緣事件推升油價與能源通膨預期，傳導至美債殖利率逼近5%及美元偏強，進而壓抑黃金與日圓；台幣則受局部資金流動影響逆勢走強，呈現區域匯市分歧。"
+    },
+    "inflation_expectation": {
+      "energy": {
+        "direction": "up",
+        "importance": "high",
+        "evidence": [
+          "伊朗襲擊油輪事件推升WTI原油至81.05美元、布蘭特原油至88.23美元"
+        ],
+        "judgment": "地緣局勢引發供給中斷疑慮，能源價格大幅上行顯著推升短期通膨預期。"
+      },
+      "supply_chain": {
+        "direction": "mixed",
+        "importance": "medium",
+        "evidence": [
+          "中東荷姆茲海峽周邊局勢演變及航道供給風險"
+        ],
+        "judgment": "航道風險升溫，供給瓶頸疑慮增加，惟具體影響範圍仍待持續觀察。"
+      },
+      "price_data": {
+        "direction": "unclear",
+        "importance": "low",
+        "evidence": [],
+        "judgment": "今日摘要無具體CPI/PPI/PCE等官方物價數據公布，待後續數據驗證。"
+      },
+      "demand": {
+        "direction": "unclear",
+        "importance": "low",
+        "evidence": [],
+        "judgment": "摘要缺乏具體PMI或消費需求數據更新。"
+      },
+      "labor_market": {
+        "direction": "unclear",
+        "importance": "low",
+        "evidence": [],
+        "judgment": "摘要缺乏具體就業市場數據更新。"
+      },
+      "policy_expectation": {
+        "direction": "up",
+        "importance": "high",
+        "evidence": [
+          "美歐日央行持續釋出緊縮與抗通膨立場"
+        ],
+        "judgment": "主要央行抗通膨態度明確，強化市場對通膨黏性與政策利率維持高檔之預期。"
+      },
+      "summary": {
+        "overall_direction": "up",
+        "strength": "strong",
+        "dominant_force": "伊朗襲擊油輪事件推升油價，加劇能源供給中斷與二次通膨擔憂。",
+        "offsetting_force": "缺乏最新官方硬數據驗證，目前主要由預期與地緣供給衝擊主導。",
+        "judgment": "通膨預期顯著上行，主因地緣衝突推高原油價格，並與央行抗通膨的緊縮表態形成共振。"
+      }
+    },
+    "rate_pricing": {
+      "direction": "up",
+      "link_with_inflation_expectation": "通膨預期因能源價格飆漲而升溫，透過「高利率維持更久」機制迅速傳導至美債殖利率。",
+      "fed_policy_signal": "美歐日央行持續釋出緊縮與抗通膨立場，進一步強化市場對政策利率維持高檔的預期。",
+      "treasury_supply_demand": "摘要未提及債券拍賣或供給因素，走勢主要由通膨與政策預期推升。",
+      "term_premium": "10年期美債殖利率攀升至4.979%（逼近5%整數關卡），反映通膨風險溢價與期限溢價升高。",
+      "safe_haven_bond_buying": "地緣局勢並未引發大規模買債避險，債券賣壓與通膨預期占據主導地位。",
+      "growth_concern_or_cut_expectation": "市場定價聚焦於高利率維持更久，降息預期受到顯著抑制。",
+      "dominant_force": "能源價格上漲誘發的二次通膨疑慮，配合央行緊縮立場，推升10年期美債殖利率逼近5%。",
+      "judgment": "利率定價與通膨預期高度同向，主要由地緣通膨衝擊與政策利率高檔維持預期共同驅動。"
+    },
+    "dollar_pricing": {
+      "direction": "up",
+      "link_with_rates": "美債殖利率攀升至4.979%提供實質利差優勢，傳導至美元指數偏強至106.44。",
+      "safe_haven_dollar": "中東局勢緊張帶來局部美元避險與流動性需求。",
+      "liquidity_demand": "全球緊縮預期與高利率環境支撐市場對美元資金的流動性偏好。",
+      "other_currency_weakness": "美日利差擴大拖累日圓貶至161.78附近，非美貨幣普遍承壓。",
+      "us_relative_growth_or_policy": "美歐日央行雖均強調抗通膨，但美國相對高利率優勢支撐美元展現韌性。",
+      "dominant_force": "美債殖利率逼近5%所帶來的利差優勢與高利率預期。",
+      "judgment": "美元定價與利率方向一致，利差優勢與高利率維持更久為主要支撐力道。"
+    },
+    "gold_pricing": {
+      "direction": "down",
+      "rate_or_real_rate_pressure": "10年期美債殖利率逼近5%，大幅推高實質利率，對不孳息資產形成強烈的下行壓力。",
+      "dollar_effect": "美元指數偏強至106.44，直接壓抑美元計價的黃金價格。",
+      "safe_haven_demand": "中東地緣局勢雖提供局部避險需求，但力道不足以抵消高殖利率與強美元的打壓。",
+      "central_bank_buying": "摘要未提及央行買盤數據。",
+      "geopolitical_risk": "市場將地緣衝突主要定價為「油價通膨與利率上行」，而非單純的資產避險。",
+      "dominant_force": "美債殖利率逼近5%與美元走強帶來的實質利率壓迫感。",
+      "judgment": "黃金出現逆地緣走弱現象，主因在於高實質利率與強美元的壓制力顯著壓過地緣避險買盤，致使金價回落至3675.1美元。"
+    },
+    "asia_fx_pricing": {
+      "twd": {
+        "reaction": "美元兌台幣小幅下跌至33.07（台幣逆勢偏強）",
+        "consistent_with_dollar_pressure": "no",
+        "local_correction_factor": "反映局部個別資金流向差異或產業面資金回流，形成強美元主線下的修正因子。",
+        "judgment": "台幣與強美元主線出現局部脫鉤，逆勢偏強，惟後續連貫性仍待觀察。"
+      },
+      "jpy": {
+        "reaction": "日圓貶至161.78附近",
+        "consistent_with_dollar_pressure": "yes",
+        "local_correction_factor": "受美日利差擴大持續打壓，符合強美元下的傳導邏輯。",
+        "judgment": "日圓走勢與美元壓力高度一致，高美債殖利率持續加重日圓走貶壓力。"
+      },
+      "krw": {
+        "reaction": "資料不足",
+        "consistent_with_dollar_pressure": "unclear",
+        "local_correction_factor": "daily_summary 未提供韓圜相關數據。",
+        "judgment": "待確認。"
+      }
+    },
+    "market_contradiction": {
+      "baseline_expectation": "中東地緣局勢惡化（油輪受襲）通常會激發市場避險情緒，帶動資金流入黃金（金價上漲）與公債（殖利率下行）。",
+      "actual_reaction": "黃金逆勢回落至3675.1美元，美債殖利率反而攀升至4.979%逼近5%關卡；同時美元偏強下，台幣卻逆勢小幅走強至33.07。",
+      "most_non_obvious_link": "地緣風險未帶動黃金與美債避險，反而轉化為油價飆升引發的二次通膨預期與殖利率上行；以及台幣脫鉤強美元主線。",
+      "possible_explanation": "市場將中東事件的核心影響定價為「供給瓶頸帶來的通膨與緊縮延長」，使利率壓力全面壓制金價避險屬性；台幣強勢則源於個別資金流向影響。",
+      "is_correction_or_new_mainline": "offsetting_force",
+      "how_to_integrate_into_main_theme": "將黃金下跌解釋為「強美元與高殖利率對避險買盤的抵銷作用」，台幣走強視為強美元架構下的局部修正因子，不破壞高殖利率主導整體市場的主線。",
+      "presenter_story_angle": {
+        "opening_question": "當中東局勢惡化、油價大漲時，為何黃金沒有發揮避險功能反而下跌，美債殖利率甚至逼近5%？",
+        "normal_script": "按傳統避險劇本，地緣衝突爆發應推升金價並吸引避險資金買進美債、壓低殖利率。",
+        "where_it_breaks": "然而今日市場並未將中東衝突定價為單純避險，而是聚焦於油價飆升誘發的二次通膨，進而推升10年期美債殖利率至4.979%。",
+        "why_it_matters": "這代表「高利率維持更久」的定價力道已全面主導市場，高實質利率與強美元的壓迫感壓過了黃金的地緣避險需求。",
+        "next_watch": "觀察10年期美債殖利率是否有效突破5.0%整數關卡，以及中東荷姆茲海峽周邊局勢是否持續推高能源價格。"
+      }
+    },
+    "pricing_assessment": {
+      "dominant_market_force": "中東地緣局勢推升油價，引發二次通膨疑慮，驅動美債殖利率逼近5%與強美元。",
+      "offsetting_force": "黃金內在的地緣避險買盤（被高殖利率抵消），以及台幣逆勢走強的局部資金流。",
+      "most_non_obvious_signal": "中東衝突下黃金不升反跌至3675.1美元，顯示高殖利率與強美元的打壓力量強於避險需求。",
+      "market_question": "美國10年期公債殖利率是否突破5.0%關卡？能源價格上漲是否會被迫使央行延長高利率政策？",
+      "one_sentence_takeaway": "地緣局勢引爆能源通膨預期，美債殖利率逼近5%與強美元成為市場核心主線，全面壓制金價與非美貨幣。",
+      "next_watch": "美國10年期公債殖利率是否突破5.0%、中東荷姆茲海峽局勢發展，以及即將公布的通膨與就業硬數據。"
+    }
+  }
+}
