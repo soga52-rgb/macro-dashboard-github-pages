@@ -1,14 +1,10 @@
 name: Build daily macro dashboard
 
 on:
-  schedule:
-    - cron: "43 0 * * 1-6"  # Taiwan 08:43, Monday-Saturday
-    - cron: "17 5 * * 1-6"  # Taiwan 13:17 backup, Monday-Saturday
   workflow_dispatch:
-  # Check for a missed report when deploying a schedule fix, never on data commits.
   push:
     branches: [main]
-    paths: ['.github/workflows/daily_dashboard_build.yml']
+    paths: ['.github/macro-refresh-date.txt']
 
 permissions:
   contents: write
