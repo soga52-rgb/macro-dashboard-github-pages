@@ -5,6 +5,10 @@ on:
     - cron: "43 0 * * 1-6"  # Taiwan 08:43, Monday-Saturday
     - cron: "17 5 * * 1-6"  # Taiwan 13:17 backup, Monday-Saturday
   workflow_dispatch:
+  # Check for a missed report when deploying a schedule fix, never on data commits.
+  push:
+    branches: [main]
+    paths: ['.github/workflows/daily_dashboard_build.yml']
 
 permissions:
   contents: write
@@ -25,7 +29,7 @@ jobs:
 
       - name: Check whether scheduled refresh is needed
         id: refresh
-        if: github.event_name == 'schedule'
+        if: github.event_name != 'workflow_dispatch'
         run: node scripts/check_daily_refresh.cjs
 
       - name: Set up Python
@@ -39,34 +43,6 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           python -m pip install edge-tts mutagen pillow
-
-      - name: Prime V2 cache from last verified snapshot
-        if: steps.refresh.outputs.skip != 'true'
-        continue-on-error: true
-        env:
-          V2_PREVIEW_VERSION: "2.3"
-        run: python scripts/build_v2_ai_preview.py --prime-cache
-
-      - name: Build static dashboard from Apps Script HTML
-        if: steps.refresh.outputs.skip != 'true'
-        env:
-          DASHBOARD_HTML_SOURCE_URL: ${{ secrets.DASHBOARD_HTML_SOURCE_URL }}
-          TODAY_DAILY_SOURCE_URL: ${{ secrets.TODAY_DAILY_SOURCE_URL }}
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GEMINI_MODEL: gemini-3.5-flash
-          ENABLE_DAILY_TTS: "true"
-          DAILY_TTS_VOICE: zh-TW-HsiaoChenNeural
-          DAILY_TTS_RATE: "-8%"
-          DAILY_TTS_VOLUME: "+0%"
-          DAILY_TTS_PITCH: "-5Hz"
-          FORCE_REBUILD_DAILY_AUDIO: "false"
-        run: python scripts/build_daily_dashboard.py
-
-      - name: Export V2 market quotes
-        if: steps.refresh.outputs.skip != 'true'
-        id: export_quotes
-        continue-on-error: true
-        run: node scripts/export_market_quotes.mjs
 
       - name: Generate daily V2.4b direct GAS JSON report
         id: v2_ai
@@ -86,27 +62,64 @@ jobs:
           DAILY_TTS_PITCH: "-5Hz"
         run: |
           python -m py_compile scripts/build_v2_ai_preview.py scripts/build_v24b_daily.py
-          python scripts/build_v2_ai_preview.py --self-test
           python scripts/build_v24b_daily.py --self-test
           python scripts/build_v24b_daily.py
 
-      - name: Report quote export or independent generation failure
-        if: steps.refresh.outputs.skip != 'true' && (steps.export_quotes.outcome != 'success' || steps.v2_ai.outcome == 'failure')
-        run: |
-          echo "::warning::Legacy quote export or V2.4b generation failed; last verified independent report remains available."
-          echo "### Quote export or V2.4b generation failed; last verified report preserved" >> "$GITHUB_STEP_SUMMARY"
+      - name: Stage only validated direct report and media
+        if: steps.v2_ai.outcome == 'success'
+        run: git add data/v24b assets/v2_ai
+
+      - name: Build static dashboard from Apps Script HTML
+        if: steps.refresh.outputs.skip != 'true'
+        id: legacy
+        continue-on-error: true
+        env:
+          DASHBOARD_HTML_SOURCE_URL: ${{ secrets.DASHBOARD_HTML_SOURCE_URL }}
+          TODAY_DAILY_SOURCE_URL: ${{ secrets.TODAY_DAILY_SOURCE_URL }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: gemini-3.5-flash
+          ENABLE_DAILY_TTS: "true"
+          DAILY_TTS_VOICE: zh-TW-HsiaoChenNeural
+          DAILY_TTS_RATE: "-8%"
+          DAILY_TTS_VOLUME: "+0%"
+          DAILY_TTS_PITCH: "-5Hz"
+          FORCE_REBUILD_DAILY_AUDIO: "false"
+        run: python scripts/build_daily_dashboard.py
+
+      - name: Export V2 market quotes
+        if: steps.legacy.outcome == 'success'
+        id: export_quotes
+        continue-on-error: true
+        run: node scripts/export_market_quotes.mjs
 
       - name: Commit generated site
-        if: steps.refresh.outputs.skip != 'true'
+        if: steps.v2_ai.outcome == 'success' || steps.legacy.outcome == 'success'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-
-          git add index.html history data assets/audio README.md
-          if [ -d assets/v2_ai ]; then
-            git add assets/v2_ai
+          if [ "${{ steps.legacy.outcome }}" = success ]; then
+            git add index.html history data assets/audio README.md ':!data/v24b' ':!data/market_quotes'
+            if [ "${{ steps.export_quotes.outcome }}" = success ]; then
+              git add data/market_quotes
+            fi
           fi
-
           git diff --cached --quiet && exit 0
-          git commit -m "Update daily macro dashboard and V2 AI report"
+          git commit -m "Refresh macro dashboard reports"
           git push
+
+      - name: Confirm current verified report and surface failures
+        if: steps.refresh.outputs.skip != 'true'
+        run: |
+          if [ "${{ steps.v2_ai.outcome }}" != success ]; then
+            echo "::error::V2.4b failed. Last verified report retained. See direct GAS step."
+            exit 1
+          fi
+          result=$(mktemp)
+          GITHUB_OUTPUT="$result" node scripts/check_daily_refresh.cjs
+          if ! grep -qx 'skip=true' "$result"; then
+            echo "::error::V2.4b not current or missing verified data, image or audio."
+            exit 1
+          fi
+          if [ "${{ steps.legacy.outcome }}" = failure ] || [ "${{ steps.export_quotes.outcome }}" = failure ]; then
+            echo "::warning::Legacy update failed independently of the verified V2.4b report."
+          fi
