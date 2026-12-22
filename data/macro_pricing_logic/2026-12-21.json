@@ -1,0 +1,160 @@
+{
+  "generated_at": "2026-12-22T10:30:55+08:00",
+  "date": "2026-12-21",
+  "mode": "macro_pricing_logic_v4",
+  "logic": {
+    "pricing_context": {
+      "market_was_pricing": "市場先前已連續八週定價美元強勢與高利率環境，並持續評估美聯儲緊縮政策維持的時間長短。",
+      "new_information": "美國10年期公債殖利率向上突破5.01%關卡；WTI原油升至81.81美元，布蘭特原油達88.73美元；美元指數自高檔獲利回吐回落至106.15；黃金承壓跌至3634.6美元。",
+      "pricing_question": "當長端公債殖利率突破5%且能源推升通膨預期時，美元指數的回落屬於重大數據前的短線部位調整，抑或是利差傳導至匯率的機制暫時失效？"
+    },
+    "input_material_mapping": {
+      "inflation_materials": [
+        "WTI原油走升至81.81美元，布蘭特原油達88.73美元，能源端推升綜合通膨預期",
+        "市場對Fed維持高利率更久的緊縮預期重燃"
+      ],
+      "rate_materials": [
+        "美國10年期公債殖利率攀升至5.01%，突破5%整數關卡",
+        "市場重新定價Fed高利率維持更久的利率路徑"
+      ],
+      "dollar_materials": [
+        "美元指數自高檔回落至106.15",
+        "美元在連漲八週後，於重大通膨數據（核心PCE）公布前出現部位調整與多頭獲利了結"
+      ],
+      "gold_materials": [
+        "黃金承壓回落至3634.6美元",
+        "實質利率與長端公債殖利率上升對不孳息資產形成直接壓抑"
+      ],
+      "asia_fx_materials": [
+        "日圓與台幣受美元高檔回落影響，短線獲得喘息與反彈"
+      ],
+      "mapping_summary": "能源價格上行帶動通膨與利率預期，推升10年期美債殖利率至5.01%並打壓金價；但匯市受數據前獲利了結修正因子干擾，美元未跟隨利率衝高，暫時緩和亞幣下行壓力。"
+    },
+    "inflation_expectation": {
+      "energy": {
+        "direction": "up",
+        "importance": "high",
+        "evidence": [
+          "WTI原油走高至81.81美元",
+          "布蘭特原油達88.73美元"
+        ],
+        "judgment": "國際油價同步上揚，顯著增加能源成本並推升短期綜合通膨預期。"
+      },
+      "supply_chain": {
+        "direction": "unclear",
+        "importance": "low",
+        "evidence": [],
+        "judgment": "daily_summary未提供供應鏈瓶頸或運價相關資訊，暫難評估。"
+      },
+      "price_data": {
+        "direction": "unclear",
+        "importance": "medium",
+        "evidence": [
+          "市場等待美國核心PCE通膨數據公布"
+        ],
+        "judgment": "通膨焦點集中於即將公布的核心PCE，目前缺乏已公布之具體物價數據細項。"
+      },
+      "demand": {
+        "direction": "unclear",
+        "importance": "low",
+        "evidence": [],
+        "judgment": "每日摘要無PMI或零售銷售等需求端數據，暫無從判斷。"
+      },
+      "labor_market": {
+        "direction": "unclear",
+        "importance": "low",
+        "evidence": [],
+        "judgment": " daily_summary未提供就業市場相關數據。"
+      },
+      "policy_expectation": {
+        "direction": "up",
+        "importance": "high",
+        "evidence": [
+          "市場重新定價Fed高利率維持更久的立場"
+        ],
+        "judgment": "對政策長期維持緊縮（Higher for longer）的預期顯著回升。"
+      },
+      "summary": {
+        "overall_direction": "up",
+        "strength": "medium",
+        "dominant_force": "油價走高與對Fed維持高利率更久的預期重燃",
+        "offsetting_force": "無顯著緩和通膨之訊號",
+        "judgment": "油價推升能源成本與政策緊縮預期共振，形成通膨預期偏強的形成環境。"
+      }
+    },
+    "rate_pricing": {
+      "direction": "up",
+      "link_with_inflation_expectation": "利率與通膨預期呈現同向傳導。油價上行與通膨預期升溫，強化市場對Fed維持高利率更久的定價，驅動殖利率走高。",
+      "fed_policy_signal": "市場重新定價Fed政策路徑，預期高利率將維持更長時間。",
+      "treasury_supply_demand": "資料未特別提及公債供給或標售情況（unclear）。",
+      "term_premium": "10年期殖利率衝上5.01%，顯示長端風險溢價與長持成本獲得市場重新估值。",
+      "safe_haven_bond_buying": "未見資金因避險需求流入債市，殖利率呈現上行態勢。",
+      "growth_concern_or_cut_expectation": "市場降息預期遭修正或延後，主導長端殖利率向上走揚。",
+      "dominant_force": "原油走升帶動通膨預期與高利率維持更久之重新定價，推升10年期殖利率突破5.01%。",
+      "judgment": "美債殖利率受通膨預期及政策緊縮預期主導，向上突破5%關卡。"
+    },
+    "dollar_pricing": {
+      "direction": "down",
+      "link_with_rates": "美元與利率呈現暫時性走勢背離。美債殖利率衝高至5.01%，但美元指數卻自高檔回落至106.15。",
+      "safe_haven_dollar": "無顯著避險買盤支持美元。",
+      "liquidity_demand": "未出現流動性緊縮帶動的美元強烈需求。",
+      "other_currency_weakness": "非美貨幣壓力因美元自身部位調整而獲得暫時緩解。",
+      "us_relative_growth_or_policy": "美國高利率之利差優勢短線被數據發布前之獲利回吐力道所掩蓋。",
+      "dominant_force": "美元在連漲八週後，於關鍵核心PCE數據公布前出現部位調整與多頭獲利了結。",
+      "judgment": "美元走勢受到重大數據公布前的修正因子主導，暫時壓過利差擴大所帶來的支撐力道。"
+    },
+    "gold_pricing": {
+      "direction": "down",
+      "link_with_rates": "金價承壓下行至3634.6美元，主要受美債10年期殖利率突破5.01%所帶來的實質利率上行壓力主導。",
+      "dollar_effect": "美元雖然出現回落，但其邊際放緩力道不足以抵銷長端公債殖利率大幅上行的壓抑效果。",
+      "safe_haven_demand": "避險需求未顯現出足以推升金價的顯著動能。",
+      "central_bank_buying": "資料未提供央行買盤相關數據。",
+      "geopolitical_risk": "資料未提及地緣政治事件之直接推升作用。",
+      "dominant_force": "美國10年期公債殖利率與實質利率上行對不孳息資產的壓制力。",
+      "judgment": "實質利率與長端殖利率壓力主導黃金定價，致使金價呈現承壓回落。"
+    },
+    "asia_fx_pricing": {
+      "twd": {
+        "reaction": "短線反彈/獲得喘息",
+        "consistent_with_dollar_pressure": "no",
+        "local_correction_factor": "美元指數高檔回落減輕外圍匯率壓力",
+        "judgment": "美元回落使台幣暫時擺脫下行壓力，呈現短線喘息反彈。"
+      },
+      "jpy": {
+        "reaction": "短線反彈/獲得喘息",
+        "consistent_with_dollar_pressure": "no",
+        "local_correction_factor": "美元多頭結算帶來的外部壓力減緩",
+        "judgment": "美日利差雖擴大，但美元本身的部位調整壓過利差效應，使日圓獲得短期喘息空間。"
+      },
+      "krw": {
+        "reaction": "待確認",
+        "consistent_with_dollar_pressure": "unclear",
+        "local_correction_factor": " daily_summary未提供韓圜相關數據或資訊",
+        "judgment": "資料不足，暫標示為待確認。"
+      }
+    },
+    "market_contradiction": {
+      "baseline_expectation": "若油價推升通膨預期並帶動美債殖利率突破5.01%，標準基準路徑應為美債殖利率上升 -> 美元走強 -> 黃金與亞幣承壓。",
+      "actual_reaction": "美債殖利率衝高且黃金下跌符合基準傳導；但美元指數卻自高檔下行至106.15，亞幣（日圓、台幣）同步出現短線反彈。",
+      "most_non_obvious_link": "「美債殖利率衝高至5.01%」與「美元指數回落至106.15」之間的走勢背離。",
+      "possible_explanation": "美元指數在經歷連漲八週的高位後，市場選擇在關鍵通膨數據（核心PCE）公布前進行風險控管，引發多頭獲利了結與部位調整，暫時切斷了殖利率向匯率的傳導。",
+      "is_correction_or_new_mainline": "correction_factor",
+      "how_to_integrate_into_main_theme": "將美元走弱歸類為「數據發布前的事件性部位修正」，而非總經基本面趨勢轉向；利率對黃金與債券的緊縮定價依然完整。",
+      "presenter_story_angle": {
+        "opening_question": "當10年期美債殖利率向上突破5%時，為什麼美元指數反而從高檔回落？",
+        "normal_script": "油價走升與緊縮預期重燃推升10年期美債殖利率至5.01%，並打壓黃金跌至3634.6美元。",
+        "where_it_breaks": "傳導鏈在「殖利率到美元」出現短線斷裂，美元未隨殖利率創高，反而拉回至106.15。",
+        "why_it_matters": "這顯示匯市當前的主導力量並非基本面利差擴大，而是重大數據（核心PCE）前的獲利回吐與部位調整。",
+        "next_watch": "觀察核心PCE公布後，美元能否重新回歸利差導向並恢復對亞幣的壓制。"
+      }
+    },
+    "pricing_assessment": {
+      "dominant_market_force": "原油價格上行與對Fed長期維持高利率的預期重燃，驅動長端美債殖利率衝上5.01%並壓制黃金。",
+      "offsetting_force": "關鍵核心PCE數據發布前的部位調整與美元多頭獲利了結。",
+      "most_non_obvious_signal": "美債殖利率突破5.01%與美元指數回落至106.15之間的矛盾背離。",
+      "market_question": "美元的回落是數據前的短期部位整理，抑或市場對高殖利率吸金邊際效應遞減的早期訊號？",
+      "one_sentence_takeaway": "高利率與油價推升長端殖利率並壓抑金價，但美元受數據前獲利了結干擾出現修正背離，使亞幣獲得短線喘息。",
+      "next_watch": "美國核心PCE通膨數據是否超預期、10年期美債殖利率能否站穩5.0%、國際原油上行動能延續性。"
+    }
+  }
+}
