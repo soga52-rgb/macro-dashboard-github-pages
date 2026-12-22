@@ -1,35 +1,35 @@
 {
-  "generated_at": "2026-12-22T10:29:38+08:00",
+  "generated_at": "2026-12-23T07:45:22+08:00",
   "source": "Google Sheets Today Daily Source",
   "mode": "today_daily_source",
   "data_status": "complete",
   "daily_summary": {
-    "date": "2026-12-21",
-    "headline": "高利率預期與美元調節分歧",
-    "executive_summary": "市場目前最重視美債殖利率突破5%後，高利率是否維持更久，以及通膨與能源成本是否反彈。今日主線為緊縮預期推升10年期公債殖利率並壓抑黃金，但關鍵矛盾在於美元未同步走強，主因核心PCE公布前多頭獲利了結，成為匯率端的修正因子，連帶使日圓與台幣等亞洲貨幣短線獲得喘息。",
+    "date": "2026-12-22",
+    "headline": "美債破五壓金價，美元逢高調節",
+    "executive_summary": "市場目前最重視核心PCE數據前夕，利率是否維持高檔更久與通膨預期重燃的風險。美債10年期殖利率突破5.01%並壓制黃金下行，油價走揚亦為通膨預期提供並行支撐；然而，美元指數在連漲八週後因數據公布前夕的多頭獲利了結而回落至106.13，成為關鍵修正因子，導致利率向匯率的傳導出現分歧。",
     "market_signals": [
       "美債殖利率破5%",
-      "美元高檔獲利回吐",
-      "油價走高推升預期"
+      "美元高檔調節回落",
+      "油價走揚推升預期"
     ],
-    "macro_chain": "油價走升與緊縮預期重燃 -> 美國10年期公債殖利率衝上5.01% -> 美元指數受數據前獲利了結壓制回落至106.15 -> 日圓與台幣短線反彈／黃金受實質利率壓制下行",
-    "divergence": "今日核心背離在於「美債殖利率走高，但美元指數回落」。主導敘事為油價上行與升息預期重燃推升10年期殖利率至5.01%，並壓制不孳息資產黃金走弱；然而匯率端出現顯著修正因子，美元在關鍵核心PCE數據公布前遭遇多頭獲利了結，致使美元未跟隨利率創高，傳導鏈在「殖利率到美元」出現部分斷裂，後續利差定價是否重回匯市仍待觀察。",
-    "market_snapshot": "WTI｜81.81｜上行｜油價上行，增加能源成本與短期通膨預期的上行壓力；若非今日主線，應視為修正因子或並行訊號。\nUS10Y｜5.01%｜上行｜長端利率突破5%整數關卡，反映市場對緊縮政策維持更久的重新定價。\nDXY｜106.15｜偏弱｜連漲八週後出現獲利回吐，未同步反映利差優勢，暫時緩和亞洲貨幣壓力。",
+    "macro_chain": "[油價走揚與通膨預期重燃] -> [美債10年期殖利率升破5.01%] -> [美元指數獲利了結回落至106.13] -> [黃金承壓走跌，亞洲貨幣壓力暫獲喘息但走勢分歧]",
+    "divergence": "今日核心背離在於「美債殖利率走高但美元回落」。主導敘事為油價上行推升通膨預期，帶動長端利率突破5%並直接壓抑不孳息的黃金；修正因子則是美元多頭在重要通膨數據公布前獲利回吐，造成美元指數走軟，資產傳導出現階段性分歧，後續美元能否重新反映利差優勢仍待觀察。",
+    "market_snapshot": "WTI｜84.52｜up｜油價上行，增加能源成本與短期通膨預期的上行壓力；若非今日主線，應視為修正因子或並行訊號。\nUS10Y｜5.01%｜up｜長端利率突破5%關卡，反映通膨擔憂與市場對高利率維持更久的定價。\nDXY｜106.13｜down｜多頭在連漲八週及核心PCE前夕獲利了結，利差優勢短暫受部位調整壓抑。",
     "news_evidence": [
-      "美國10年期公債殖利率攀升至5.01%，市場重新定價Fed高利率維持更久的路徑。",
-      "WTI與Brent原油同步走揚，布蘭特原油達88.73美元，能源端推升綜合通膨預期。",
-      "美元指數自高檔回落至106.15，反映重大通膨數據前的部位調整與獲利回吐。",
-      "黃金承壓回落至3634.6美元，實質利率與長端殖利率壓力主導金價走勢。"
+      "美國10年期公債殖利率攀升至5.01%，站上關鍵整數大關，強化高利率維持更久預期。",
+      "WTI與Brent原油期貨同步走揚，能源端走升為短期綜合通膨預期帶來上行支撐。",
+      "美元指數在連漲八週後拉回整固至106.13，關鍵核心PCE數據公布前夕多頭獲利了結。",
+      "黃金受實質利率預期走高壓制跌至3615.8美元，觸及近三週低點。"
     ],
     "watchpoints": [
-      "美國核心PCE通膨數據是否超預期，決定美元能否重新對齊利率利差走強。",
-      "美國10年期公債殖利率能否站穩5.0%關卡，若續揚恐引發跨資產波動擴大。",
-      "國際原油價格上行動能是否延續，進一步修正市場對通膨降溫的樂觀預期。"
+      "即將公布的美國核心PCE數據，若高於預期將強化緊縮定價並推動美元重拾動能。",
+      "美國10年期公債殖利率能否站穩5.0%關卡，若持續攀升恐引發更廣泛的金融條件緊縮。",
+      "國際油價（WTI與Brent）上行趨勢是否延續，進一步加大能源通膨二次升溫風險。"
     ],
     "visual_note": {
-      "title": "美債突破五趴壓制金價，美元數據前獲利了結分歧",
-      "file_id": "1JPF1l5LgTOLIe8NrT6vao-sNDeKJiGPL",
-      "url": "https://drive.google.com/file/d/1JPF1l5LgTOLIe8NrT6vao-sNDeKJiGPL/view?usp=drivesdk",
+      "title": "美債殖利率升破5%壓抑金價，美元高檔獲利回吐現分歧",
+      "file_id": "1PCRzkLSeDiMXG9EJZ1fGzE9RJSRVBoGx",
+      "url": "https://drive.google.com/file/d/1PCRzkLSeDiMXG9EJZ1fGzE9RJSRVBoGx/view?usp=drivesdk",
       "model": "gemini-3.1-flash-image"
     },
     "news_narrative": {
@@ -59,6 +59,6 @@
       ],
       "news_links_json": "[\n  {\n    \"rank\": 1,\n    \"theme\": \"Rates｜Treasury Yields / 美債殖利率\",\n    \"source\": \"鉅亨網\",\n    \"title\": \"〈貴金屬盤後〉美債殖利率突破5% 金價觸近三周低點 - 鉅亨網\",\n    \"url\": \"https://news.google.com/rss/articles/CBMiT0FVX3lxTE4wanRGYnJiX0duUWttdmp3eXFtdlB1cjNYSjNkaU5sQWViak9aM1phQVYwOWlfdnNjWmFWMFk3djkwelZGVnpMdE5HVzZUTnM?oc=5\",\n    \"published_at\": \"Mon, 21 Dec 2026 22:20:24 GMT\",\n    \"score\": 122,\n    \"matched_keywords\": \"美債殖利率:treasury/yield/yields | 變數:TREASURY_YIELDS | 類型:DATA | 來源角色:CNYES_MACRO\"\n  },\n  {\n    \"rank\": 2,\n    \"theme\": \"FX｜Dollar / FX / 美元與匯率\",\n    \"source\": \"鉅亨網\",\n    \"title\": \"〈紐約匯市〉美元連漲八周後回落 市場緊盯核心PCE - 鉅亨網\",\n    \"url\": \"https://news.google.com/rss/articles/CBMiT0FVX3lxTE1xeWEzbTc5SVpnUnJkc1BXbnZrMjVDalQ1b01BUG4xNFdUR21MbFZFSDlJdjNJbUtES1Z2cURUWXY2OUlQMl9va19uUXZKZUE?oc=5\",\n    \"published_at\": \"Mon, 21 Dec 2026 22:01:14 GMT\",\n    \"score\": 118.6,\n    \"matched_keywords\": \"通膨數據:pce | 美元與亞洲匯率:dollar | 變數:DOLLAR_FX | 類型:DATA | 來源角色:CNYES_MACRO\"\n  },\n  {\n    \"rank\": 3,\n    \"theme\": \"Asset｜Gold / 黃金\",\n    \"source\": \"鉅亨網\",\n    \"title\": \"AI支出放緩也不怕！美銀看好這族群迎「新黃金時代」 點名7大受惠股 - 鉅亨網\",\n    \"url\": \"https://news.google.com/rss/articles/CBMiT0FVX3lxTE4wUFNDX3dXMEt0a1VrZmU3QnEyVGRtR1BUNzZUcEhfdy1zX2hxY2ktRG9wZmJWZ2M3c3ZERG1IeUdxT0pNWmc1dFlhLTU3LUU?oc=5\",\n    \"published_at\": \"Mon, 21 Dec 2026 17:00:29 GMT\",\n    \"score\": 116.2,\n    \"matched_keywords\": \"能源與原物料:gold | 風險情緒／避險資金:gold | 變數:GOLD | 類型:DATA | 來源角色:CNYES_MACRO\"\n  },\n  {\n    \"rank\": 4,\n    \"theme\": \"FX｜Dollar / FX / 美元與匯率\",\n    \"source\": \"鉅亨網\",\n    \"title\": \"【遠東商銀】美、日利差仍大，日圓回吐漲幅 - 鉅亨網\",\n    \"url\": \"https://news.google.com/rss/articles/CBMiT0FVX3lxTE9lQ2FvYXh0bXdwMXZIaFkxdG5wVUZpNUpKRVJLMnM1T09qT28xZWdGSkdIM1UzWkxRZkFWVW5OZkNVRnVnZzhtMHJ4MlVCZ1U?oc=5\",\n    \"published_at\": \"Mon, 21 Dec 2026 00:36:30 GMT\",\n    \"score\": 109.6,\n    \"matched_keywords\": \"美元與亞洲匯率:dollar | 變數:DOLLAR_FX | 類型:DATA | 來源角色:CNYES_MACRO\"\n  },\n  {\n    \"rank\": 5,\n    \"theme\": \"Asset｜Gold / 黃金\",\n    \"source\": \"Reuters\",\n    \"title\": \"Gold slips to near three-week low as rate-hike bets lift yields - Reuters\",\n    \"url\": \"https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzMxdUZabDhHRUlxMG4wWTI1d1Q2UzRyZlRPSnozakFyRjZ0cHI2Zm5Bakc4dFdwU0JnNGFEYjlvVmVUM3c5THlWdUhiTDh3NjFkYWJuU0R5WVR4U0I4SFJlQTN4dFVFQTNRVEEzMDRWcE9USW1FdnEyT09kZ2tmQy1pMlBnZmJXNXo5QmxsWnFtX21td0V4NE4tMkFUTnpqMFE?oc=5\",\n    \"published_at\": \"Mon, 21 Dec 2026 19:18:35 GMT\",\n    \"score\": 109.2,\n    \"matched_keywords\": \"美債殖利率:yield/yields | 能源與原物料:gold | 風險情緒／避險資金:gold | 變數:GOLD | 類型:BACKUP | 來源角色:WIRE_CONFIRMATION\"\n  }\n]"
     },
-    "raw_daily_summary_package": "日期：2026-12-21\n今日主線：高利率預期與美元調節分歧\n\nExecutive Summary：\n市場目前最重視美債殖利率突破5%後，高利率是否維持更久，以及通膨與能源成本是否反彈。今日主線為緊縮預期推升10年期公債殖利率並壓抑黃金，但關鍵矛盾在於美元未同步走強，主因核心PCE公布前多頭獲利了結，成為匯率端的修正因子，連帶使日圓與台幣等亞洲貨幣短線獲得喘息。\n\n今日核心訊號：\n- 美債殖利率破5%\n- 美元高檔獲利回吐\n- 油價走高推升預期\n\n核心資產重點：\nWTI｜81.81｜上行｜油價上行，增加能源成本與短期通膨預期的上行壓力；若非今日主線，應視為修正因子或並行訊號。\nUS10Y｜5.01%｜上行｜長端利率突破5%整數關卡，反映市場對緊縮政策維持更久的重新定價。\nDXY｜106.15｜偏弱｜連漲八週後出現獲利回吐，未同步反映利差優勢，暫時緩和亞洲貨幣壓力。\n\n矛盾 / 背離：\n今日核心背離在於「美債殖利率走高，但美元指數回落」。主導敘事為油價上行與升息預期重燃推升10年期殖利率至5.01%，並壓制不孳息資產黃金走弱；然而匯率端出現顯著修正因子，美元在關鍵核心PCE數據公布前遭遇多頭獲利了結，致使美元未跟隨利率創高，傳導鏈在「殖利率到美元」出現部分斷裂，後續利差定價是否重回匯市仍待觀察。\n\n總經傳導鏈：\n油價走升與緊縮預期重燃 -> 美國10年期公債殖利率衝上5.01% -> 美元指數受數據前獲利了結壓制回落至106.15 -> 日圓與台幣短線反彈／黃金受實質利率壓制下行\n\n新聞佐證：\n- 美國10年期公債殖利率攀升至5.01%，市場重新定價Fed高利率維持更久的路徑。\n- WTI與Brent原油同步走揚，布蘭特原油達88.73美元，能源端推升綜合通膨預期。\n- 美元指數自高檔回落至106.15，反映重大通膨數據前的部位調整與獲利回吐。\n- 黃金承壓回落至3634.6美元，實質利率與長端殖利率壓力主導金價走勢。\n\n待觀察問題：\n- 美國核心PCE通膨數據是否超預期，決定美元能否重新對齊利率利差走強。\n- 美國10年期公債殖利率能否站穩5.0%關卡，若續揚恐引發跨資產波動擴大。\n- 國際原油價格上行動能是否延續，進一步修正市場對通膨降溫的樂觀預期。"
+    "raw_daily_summary_package": "日期：2026-12-22\n今日主線：美債破五壓金價，美元逢高調節\n\nExecutive Summary：\n市場目前最重視核心PCE數據前夕，利率是否維持高檔更久與通膨預期重燃的風險。美債10年期殖利率突破5.01%並壓制黃金下行，油價走揚亦為通膨預期提供並行支撐；然而，美元指數在連漲八週後因數據公布前夕的多頭獲利了結而回落至106.13，成為關鍵修正因子，導致利率向匯率的傳導出現分歧。\n\n今日核心訊號：\n- 美債殖利率破5%\n- 美元高檔調節回落\n- 油價走揚推升預期\n\n核心資產重點：\nWTI｜84.52｜up｜油價上行，增加能源成本與短期通膨預期的上行壓力；若非今日主線，應視為修正因子或並行訊號。\nUS10Y｜5.01%｜up｜長端利率突破5%關卡，反映通膨擔憂與市場對高利率維持更久的定價。\nDXY｜106.13｜down｜多頭在連漲八週及核心PCE前夕獲利了結，利差優勢短暫受部位調整壓抑。\n\n矛盾 / 背離：\n今日核心背離在於「美債殖利率走高但美元回落」。主導敘事為油價上行推升通膨預期，帶動長端利率突破5%並直接壓抑不孳息的黃金；修正因子則是美元多頭在重要通膨數據公布前獲利回吐，造成美元指數走軟，資產傳導出現階段性分歧，後續美元能否重新反映利差優勢仍待觀察。\n\n總經傳導鏈：\n[油價走揚與通膨預期重燃] -> [美債10年期殖利率升破5.01%] -> [美元指數獲利了結回落至106.13] -> [黃金承壓走跌，亞洲貨幣壓力暫獲喘息但走勢分歧]\n\n新聞佐證：\n- 美國10年期公債殖利率攀升至5.01%，站上關鍵整數大關，強化高利率維持更久預期。\n- WTI與Brent原油期貨同步走揚，能源端走升為短期綜合通膨預期帶來上行支撐。\n- 美元指數在連漲八週後拉回整固至106.13，關鍵核心PCE數據公布前夕多頭獲利了結。\n- 黃金受實質利率預期走高壓制跌至3615.8美元，觸及近三週低點。\n\n待觀察問題：\n- 即將公布的美國核心PCE數據，若高於預期將強化緊縮定價並推動美元重拾動能。\n- 美國10年期公債殖利率能否站穩5.0%關卡，若持續攀升恐引發更廣泛的金融條件緊縮。\n- 國際油價（WTI與Brent）上行趨勢是否延續，進一步加大能源通膨二次升溫風險。"
   }
 }
