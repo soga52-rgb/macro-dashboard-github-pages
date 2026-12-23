@@ -8,12 +8,15 @@
 <script defer src="market-quotes.js?v=2.4b.1"></script>
 <script defer src="freshness.js?v=2.4a.1"></script>
 <script defer src="dashboard.js?v=2.4b.2"></script>
+<style>
+#weekly-link[aria-disabled="true"]{background:#eef0f1;color:#636970;border-color:#dce0e2;cursor:not-allowed;text-decoration:none}
+</style>
 </head>
 <body>
 <main class="shell">
 <header class="top">
 <div><div class="eyebrow">DAILY MACRO DASHBOARD · V2.1 PREVIEW</div><h1>全球總經觀測站</h1><p class="sub" id="date-label">讀取市場資料中</p></div>
-<div class="version-links"><a class="pill" href="https://soga52-rgb.github.io/weekly-macro-video/v25/">週趨勢分析</a><a class="pill" href="?ai=v2.3">V2.3 精簡版</a><a class="pill" href="?ai=v2.2">V2.2 比較版</a><a class="pill" href="./index.html">V2.1</a><a class="pill" href="../index.html">返回現行版</a></div>
+<div class="version-links"><a class="pill" id="weekly-link" role="link" aria-disabled="true">週趨勢分析（核對中）</a><a class="pill" href="?ai=v2.3">V2.3 精簡版</a><a class="pill" href="?ai=v2.2">V2.2 比較版</a><a class="pill" href="./index.html">V2.1</a><a class="pill" href="../index.html">返回現行版</a></div>
 </header>
 <nav class="toolbar" aria-label="歷史日期"><label for="dates">市場資料日</label><select id="dates" disabled><option>載入中</option></select></nav>
 <div id="freshness" class="freshness" role="status" hidden></div>
@@ -21,4 +24,36 @@
 <div id="dashboard"></div>
 <footer>資料來源：現行 GAS 每日摘要與 GitHub 總經定價分析。V2 預覽不提供投資建議。</footer>
 </main>
+<script>
+window.addEventListener('pageshow', async () => {
+  const link = document.getElementById('weekly-link');
+  const weekly = 'https://soga52-rgb.github.io/weekly-macro-video/v25/';
+  link.removeAttribute('href');
+  link.setAttribute('aria-disabled', 'true');
+  link.textContent = '週趨勢分析（核對中）';
+  const stamp = Date.now();
+  async function read(url) {
+    const response = await fetch(url + '?t=' + stamp, {cache:'no-store', signal:AbortSignal.timeout(10000)});
+    if (!response.ok) throw Error();
+    return response.json();
+  }
+  try {
+    const [daily, week] = await Promise.all([read('../data/v24b/latest_meta.json'), read(weekly + 'latest.json')]);
+    const valid = d => /^\d{4}-\d{2}-\d{2}$/.test(d) && new Date(d).toISOString().slice(0,10) === d;
+    if (!valid(daily.date) || !valid(week.start) || !valid(week.end) || week.start >= week.end) throw Error();
+    if (week.end !== daily.date) {
+      link.textContent = '週趨勢分析（' + (week.end < daily.date ? '尚未更新' : '日期不符') + '）';
+      link.title = '週報截至 ' + week.end + '，最新日報為 ' + daily.date;
+      return;
+    }
+    link.href = weekly;
+    link.removeAttribute('aria-disabled');
+    link.textContent = '週趨勢分析';
+    link.title = week.start + ' ～ ' + week.end;
+  } catch {
+    link.textContent = '週趨勢分析（無法核對）';
+    link.title = '暫時無法核對日期，請重新整理';
+  }
+});
+</script>
 </body></html>
