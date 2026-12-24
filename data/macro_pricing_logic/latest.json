@@ -1,164 +1,168 @@
 {
-  "generated_at": "2026-12-24T07:40:12+08:00",
-  "date": "2026-12-23",
+  "generated_at": "2026-12-25T07:36:10+08:00",
+  "date": "2026-12-24",
   "mode": "macro_pricing_logic_v4",
   "logic": {
     "pricing_context": {
-      "market_was_pricing": "就業市場彈性支撐高利率維持更久（Higher for longer）敘事。",
-      "new_information": "美國上週初領失業金人數降至18.1萬人低於預期；WTI原油價格下跌至每桶81.18美元。",
-      "pricing_question": "在強勁就業數據推升美債殖利率突破5%並帶動強美元之際，油價下行如何修正通膨預期？黃金為何逆勢與美債殖利率及美元同步走強？"
+      "market_was_pricing": "市場先前主導定價為通膨黏性與政策利率長期維持高檔（Higher for longer）的緊縮邏輯。",
+      "new_information": "EIA原油庫存上升導致WTI跌至80.93美元、Brent跌至88.22美元；初領失業金人數降至18.1萬人顯示就業韌性；美中貿易休戰消息降溫地緣風險。",
+      "pricing_question": "通膨黏性與就業韌性所推升的高利率預期，是否會被原油庫存增加與貿易休戰帶來的避險買盤退潮所修正？"
     },
     "input_material_mapping": {
       "inflation_materials": [
-        "美國上週初領失業金人數降至18.1萬人，顯示勞動市場維持緊俏",
-        "西德州原油（WTI）跌至每桶81.18美元，提供能源通膨降溫訊號"
+        "EIA原油庫存上升拖累WTI跌至80.93美元、Brent跌至88.22美元，緩和短期能源通膨預期",
+        "PCE物價壓力維持黏性，支撐政策利率長期維持高檔預期",
+        "美國上周初領失業金人數降至18.1萬人，連兩周低於預期，顯示就業市場仍具高度韌性"
       ],
       "rate_materials": [
-        "美國10年期公債殖利率走揚至5.03%",
-        "初領失業金低於預期（18.1萬人）強化就業韌性，推動市場推遲降息時點並重新定價高利率維持更久"
+        "美國10年期公債殖利率於5.028%持平震盪",
+        "PCE物價黏性與就業韌性支撐高利率維持更久的預期",
+        "美中貿易休戰消息降低外部地緣風險溢價，壓制長端殖利率衝勁"
       ],
       "dollar_materials": [
-        "美元指數升至106.34",
-        "美日利差優勢與避險需求支撐美元強勢"
+        "美元指數回落至106.064",
+        "美中貿易休戰消息降低外部地緣風險溢價，限制美元買盤",
+        "避險需求因貿易緊張降溫而回落"
       ],
       "gold_materials": [
-        "金價上行至每盎司3641.4美元",
-        "逆勢脫離傳統利率負相關，反映對長期高利率恐引發信用與政策風險之避險需求"
+        "黃金價格上行至3646.7美元",
+        "美元指數走軟與實質利率上行受阻，為黃金提供反彈動能"
       ],
       "asia_fx_materials": [
-        "美元兌日圓達161.75（日圓偏弱，承壓逼近高檔）",
-        "美元兌台幣33.04（台幣偏強，反映區域特定資金流向調節）"
+        "美元指數回檔緩和非美貨幣壓力，帶動台幣偏強",
+        "USDJPY升至161.954日圓偏弱，反映龐大美日利差優勢壓制",
+        "韓圜相關數據未於 daily_summary 中提供"
       ],
-      "mapping_summary": "就業數據強勁推升殖利率與美元，油價回落提供通膨修正因子，黃金則反映高利率環境下的信用風險避險，亞幣呈現日圓承壓而台幣受資金流調節偏強的分歧。"
+      "mapping_summary": "通膨素材呈現就業與PCE黏性 vs 原油增庫降溫的拉鋸；利率素材在鷹派政策與風險溢價回落中持平；美元受避險消退拖累走弱，帶動台幣與黃金反彈，唯日圓因利差仍處於分歧偏弱狀態。"
     },
     "inflation_expectation": {
       "energy": {
         "direction": "down",
-        "importance": "medium",
+        "importance": "high",
         "evidence": [
-          "西德州原油跌至每桶81.18美元"
+          "EIA原油庫存上升拖累WTI跌至80.93美元、Brent跌至88.22美元"
         ],
-        "judgment": "油價走跌提供能源通膨壓力回落的訊號，發揮修正抵銷作用。"
+        "judgment": "EIA原油庫存增加推動油價下行，直接緩和了短期能源通膨預期。"
       },
       "supply_chain": {
-        "direction": "unclear",
+        "direction": "mixed",
         "importance": "low",
-        "evidence": [],
-        "judgment": "資料不足，摘要中未提及供應鏈相關訊息。"
+        "evidence": [
+          "美中貿易休戰消息降低外部地緣風險溢價"
+        ],
+        "judgment": "貿易休戰有利於減緩關稅與貿易障礙對供應鏈的潛在衝擊。"
       },
       "price_data": {
-        "direction": "unclear",
-        "importance": "medium",
+        "direction": "up",
+        "importance": "high",
         "evidence": [
-          "即將公布美國PCE核心物價指數"
+          "PCE物價壓力維持黏性"
         ],
-        "judgment": "通膨硬數據尚待公布，未來需視PCE指數驗證通膨降溫力道。"
+        "judgment": "PCE物價持續展現黏性，支持底層通膨壓力難以快速消退的判斷。"
       },
       "demand": {
         "direction": "unclear",
-        "importance": "medium",
-        "evidence": [
-          "油價走跌可能反映需求疲弱與成長降溫訊號"
-        ],
-        "judgment": "若油價下跌來自需求端拉回，可能隱含市場對經濟成長放緩的疑慮，仍需後續數據佐證。"
+        "importance": "low",
+        "evidence": [],
+        "judgment": "資料不足，每日摘要未包含最新PMI或零售銷售等需求端數據。"
       },
       "labor_market": {
         "direction": "up",
         "importance": "high",
         "evidence": [
-          "美國上週初領失業金人數降至18.1萬人"
+          "美國上周初領失業金人數降至18.1萬人，連兩周低於預期"
         ],
-        "judgment": "初領失業金低於預期顯示勞動市場維持緊俏，支撐服務端通膨與就業韌性。"
+        "judgment": "初領失業金人數低於預期顯示勞動市場極具韌性，可能持續支撐薪資增長與內需通膨。"
       },
       "policy_expectation": {
         "direction": "up",
-        "importance": "high",
+        "importance": "medium",
         "evidence": [
-          "市場推遲降息時點並重新定價高利率維持更久"
+          "支撐政策利率長期維持高檔的市場預期"
         ],
-        "judgment": "就業數據推遲降息預期，市場對政策高利率維持長度的評估上調。"
+        "judgment": "就業與PCE數據共同強化了政策利率長時間錨定在高位的預期。"
       },
       "summary": {
         "overall_direction": "mixed",
         "strength": "medium",
-        "dominant_force": "勞動市場數據展現韌性（初領失業金18.1萬人）推升就業通膨壓力與降息延後預期。",
-        "offsetting_force": "WTI油價下行至81.18美元減緩能源通膨預期。",
-        "judgment": "通膨預期呈現多空拉鋸，就業緊俏推高價格黏性預期，但油價下行帶來部分修正力道。"
+        "dominant_force": "PCE通膨黏性與強勁的勞工市場（初領失業金18.1萬人）提供底部支撐",
+        "offsetting_force": "EIA原油庫存上升帶動油價回檔（WTI 80.93）帶來短期修正效果",
+        "judgment": "通膨預期呈現多空力量拉鋸，雖然就業與PCE維持中長期通膨壓力，但原油走弱緩和了短期衝擊。"
       }
     },
     "rate_pricing": {
-      "direction": "up",
-      "link_with_inflation_expectation": "通膨預期多空交錯，但就業數據緊俏直接推升市場對降息時點延後的定價，引導名目利率走高。",
-      "fed_policy_signal": "市場依據就業硬數據重新推遲Fed降息時間點，定價高利率維持更久。",
-      "treasury_supply_demand": "10年期公債殖利率突破5.03%，反映債市面臨拋售壓力。",
-      "term_premium": "高利率維持更久預期帶動長端殖利率重返5%上方。",
-      "safe_haven_bond_buying": "無明顯避險買債跡象，長端殖利率保持上行趨勢。",
-      "growth_concern_or_cut_expectation": "降息預期被延後，就業韌性壓過短期成長擔憂。",
-      "dominant_force": "強勁就業數據（初領失業金降至18.1萬人）帶動高利率維持更久敘事。",
-      "judgment": "美債10年期殖利率突破5.03%，市場主導定價為就業韌性引發的降息延後與長端利率上行。"
+      "direction": "mixed",
+      "link_with_inflation_expectation": "通膨預期的多空拉鋸導致債券市場方向不明顯，美債10年期殖利率於5.028%持平震盪。",
+      "fed_policy_signal": "PCE黏性與就業韌性支持Fed長期維持高利率的市場定價。",
+      "treasury_supply_demand": "待確認，每日摘要未提及公債標售或供給端數據。",
+      "term_premium": "美中貿易休戰消息降溫外部風險，壓制了長端公債的期限溢價衝勁。",
+      "safe_haven_bond_buying": "地緣風險溢價回落消退了部分避險買債動能。",
+      "growth_concern_or_cut_expectation": "就業市場強勁降溫了市場對衰退降息的迫切預期。",
+      "dominant_force": "高利率維持更久預期與貿易休戰帶來的地緣風險溢價回落形成對衝",
+      "judgment": "美國10年期公債殖利率於5.028%持平震盪，反映市場在鷹派通膨底線與外部風險溢價降溫之間取得暫時平衡。"
     },
     "dollar_pricing": {
-      "direction": "up",
-      "link_with_rates": "同向，美債殖利率突破5%帶動美日等利差擴大，支撐美元強勢。",
-      "safe_haven_dollar": "利差優勢與高利率環境下的防禦性需求共同支撐美元偏強運行。",
-      "liquidity_demand": "資料未特別標示流動性緊縮需求。",
-      "other_currency_weakness": "美日利差維持高檔使日圓承壓（161.75），顯現其他貨幣相對弱勢。",
-      "us_relative_growth_or_policy": "美國就業韌性強化美國經濟相對強韌的敘事。",
-      "dominant_force": "美債殖利率上行帶來的利差優勢與美國相對經濟韌性。",
-      "judgment": "美元指數升至106.34，反映殖利率衝高帶來的利差支撐與經濟韌性定價。"
+      "direction": "down",
+      "link_with_rates": "美債殖利率在5.028%高位持平而未進一步推升，削弱了利差對美元的邊際推升力道。",
+      "safe_haven_dollar": "美中貿易休戰消息降低地緣風險溢價，導致避險美元買盤回檔。",
+      "liquidity_demand": "待確認，每日摘要未顯示美元流動性緊張訊號。",
+      "other_currency_weakness": "非美貨幣壓力普遍獲得緩和，唯日圓受自身美日利差因素牽制。",
+      "us_relative_growth_or_policy": "美國就業韌性仍存，但短線定價權被避險需求回落所主導。",
+      "dominant_force": "美中貿易休戰導致避險需求回落主導美元指數修正",
+      "judgment": "美元指數回落至106.064，主因貿易休戰降低避險買盤，且美債殖利率停滯無法提供額外支撐。"
     },
     "gold_pricing": {
       "direction": "up",
-      "rate_or_real_rate_pressure": "美債殖利率突破5.03%對金價形成傳統壓抑，但該壓力被信用避險買盤抵銷。",
-      "dollar_effect": "美元指數升至106.34，金價逆勢脫離傳統美元負相關性。",
-      "safe_haven_demand": "強勁，市場轉向關注長期高利率環境下可能引發的信用與政策風險。",
-      "central_bank_buying": "資料未提及。",
-      "geopolitical_risk": "資料未提及。",
-      "dominant_force": "市場對長期高利率引發信用與政策風險升溫的對沖避險需求。",
-      "judgment": "金價上行至3641.4美元，逆勢與美元及殖利率同步走高，反映市場進行防禦性資產配置。"
+      "rate_or_real_rate_pressure": "名目殖利率於5.028%持平震盪，實質利率上行受阻，減輕了對黃金的持有成本壓力。",
+      "dollar_effect": "美元指數回落至106.064，直接為以美元計價的黃金提供上行反彈動能。",
+      "safe_haven_demand": "貿易休戰雖使地緣避險溢價降溫，但美元弱勢效果對金價的支撐力道更顯著。",
+      "central_bank_buying": "待確認，每日摘要未提及央行購金動向。",
+      "geopolitical_risk": "美中貿易休戰使極端地緣風險有所緩解。",
+      "dominant_force": "美元指數走軟與實質利率上行受阻提供反彈動能",
+      "judgment": "金價上行至3646.7美元，主導因子為美元回檔與殖利率攻勢停滯所釋放的價格彈性。"
     },
     "asia_fx_pricing": {
       "twd": {
-        "reaction": "USDTWD 33.04，台幣偏強",
-        "consistent_with_dollar_pressure": "no",
-        "local_correction_factor": "區域特定資金流向調節",
-        "judgment": "台幣逆勢走強反映局部資金調節，與美元強勢主線呈現短期背離，具體持續性待觀察。"
+        "reaction": "偏強",
+        "consistent_with_dollar_pressure": "yes",
+        "local_correction_factor": "美元指數回落至106.064緩和整體非美貨幣壓力，台幣順應大盤走強。",
+        "judgment": "台幣偏強反映美元指數回落的直接傳導，與整體美元走弱趨勢一致。"
       },
       "jpy": {
-        "reaction": "USDJPY 161.75，日圓偏弱",
-        "consistent_with_dollar_pressure": "yes",
-        "local_correction_factor": "美日高利差環境維持",
-        "judgment": "日圓完全符合美債殖利率上行與強美元傳導邏輯，持續面臨貶值壓力。"
+        "reaction": "偏弱（USDJPY 161.954）",
+        "consistent_with_dollar_pressure": "no",
+        "local_correction_factor": "龐大的美日實質利差深鎖，壓制日圓隨美元回落而升值的空間。",
+        "judgment": "日圓走勢與整體弱美元環境呈現分歧，USDJPY升至161.954逼近162關卡，顯示美日利差優勢完全蓋過美洲大盤美元回落的影響。"
       },
       "krw": {
         "reaction": "待確認",
         "consistent_with_dollar_pressure": "unclear",
-        "local_correction_factor": "資料不足",
-        "judgment": "摘要未提及韓圜相關數據，狀態標示為待確認。"
+        "local_correction_factor": "資料不足，每日摘要未提及韓圜具體走勢與驅動因素。",
+        "judgment": "資料不足，待後續數據補充驗證。"
       }
     },
     "market_contradiction": {
-      "baseline_expectation": "在就業強勁推升10年期公債殖利率突破5.03%且美元指數升至106.34時，黃金通常因資金成本與強美元承壓，且亞幣應普遍對美元貶值。",
-      "actual_reaction": "金價逆勢上漲至3641.4美元，與美元及美債殖利率同步走高；台幣亦逆勢偏強至33.04。",
-      "most_non_obvious_link": "黃金脫離與殖利率及美元的傳統負相關，呈現三者同步走高。",
-      "possible_explanation": "就業強勁固然推高名目利率，但市場開始定價「長期高利率」恐引發系統性信用風險與政策風險，促使避險資金提前佈局黃金對沖。",
-      "is_correction_or_new_mainline": "new_mainline_signal",
-      "how_to_integrate_into_main_theme": "將高利率維持更久確立為第一層主線，同時將黃金走強定性為對高利率負面後果（信用風險）的早期防禦定價，兩者並存不衝突。",
+      "baseline_expectation": "在就業強勁（初領失業金18.1萬）與PCE通膨具黏性的環境下，基準傳導預計帶動殖利率與美元突破上行並壓抑黃金；且美元回落時亞幣應一致走升。",
+      "actual_reaction": "美債殖利率停滯於5.028%、美元指數走弱至106.064、黃金上行至3646.7美元，同時日圓逆勢走弱至161.954。",
+      "most_non_obvious_link": "就業與通膨黏性並未推升殖利率與美元突破，反而因貿易休戰讓美元回檔；同時美元回檔卻未能帶動日圓，日圓反而逼近162關卡。",
+      "possible_explanation": "美中貿易休戰迅速抽離了避險溢價，修正了過度拉升的美元；而美日極大利差的結構性力量遠強於短期美元指數的微幅回落，導致日圓走勢脫鉤。",
+      "is_correction_or_new_mainline": "correction_factor",
+      "how_to_integrate_into_main_theme": "將貿易休戰與原油增庫定位為修正高通膨與緊縮預期的修正因子，美日利差則作為日圓獨立運行的資產特定修正因子。",
       "presenter_story_angle": {
-        "opening_question": "當美國10年期公債殖利率突破5%、美元指數衝上106.34，為何黃金還能逆勢大漲至3641美元？",
-        "normal_script": "強勁的初領失業金數據（18.1萬人）強化了就業韌性，推動市場推遲降息預期，美債殖利率衝高至5.03%，帶動美元走強並壓迫日圓至161.75。",
-        "where_it_breaks": "傳統定價邏輯下，高利率與強美元會壓抑無息資產黃金，但今日金價卻逆勢上揚至3641.4美元。",
-        "why_it_matters": "這可能代表市場定價正從單純的「利差與通膨」擴展至「長期高利率是否會引發信用風險」的防禦性需求。",
-        "next_watch": "觀察即將公布的PCE物價數據能否讓殖利率回落，以及黃金這股信用避險買盤是否具有持續性。"
+        "opening_question": "為什麼在美國就業如此強勁、通膨依然黏性的日子裡，美元與美債殖利率沒有衝高，日圓反而孤立地下跌逼近162關卡？",
+        "normal_script": "按照標準總經邏輯，18.1萬人的強勁就業與PCE黏性會推高美債殖利率與美元，壓抑黃金與非美貨幣。",
+        "where_it_breaks": "但今日原油庫存增加壓低油價，美中貿易休戰更讓避險買盤退場，使10年期殖利率停在5.028%、美元回落至106.064，進而給了黃金（3646.7）與台幣反彈空間；但日圓因美日利差太深而完全無法享受弱美元紅利。",
+        "why_it_matters": "這顯示市場對高利率的定價已進入消化期，短線定價權被貿易風險溢價消退與個別利差結構所切割。",
+        "next_watch": "觀察即將公布的非農與CPI是否重新啟動殖利率突破，以及日本央行在USDJPY逼近162時的政策態度。"
       }
     },
     "pricing_assessment": {
-      "dominant_market_force": "就業數據強勁（初領失業金18.1萬人）推升高利率維持更久預期，主導美債殖利率突破5.03%與美元升至106.34。",
-      "offsetting_force": "WTI油價下行至81.18美元提供通膨降溫修正；區域資金調節使台幣逆勢偏強。",
-      "most_non_obvious_signal": "黃金脫離傳統負相關，與美債殖利率及美元指數同步走強。",
-      "market_question": "美債殖利率突破5%之後，長期高利率環境是否會觸發信用風險，使黃金的避險溢價長期化？",
-      "one_sentence_takeaway": "市場定價以就業韌性帶來的高利率與強美元為主主線，同時資金藉由黃金買盤防禦高利率環境下的信用與政策風險。",
-      "next_watch": "美國PCE核心物價數據變化、國際油價跌勢是否延續，以及黃金避險買盤的持續性。"
+      "dominant_market_force": "美中貿易休戰導致避險買盤退潮，疊加原油庫存增加緩和短期通膨預期",
+      "offsetting_force": "美國初領失業金18.1萬人展現就業韌性，配合PCE黏性提供長期高利率預期底線",
+      "most_non_obvious_signal": "美元指數走弱至106.064帶動台幣與黃金反彈，但日圓受美日利差深鎖逆勢走弱至161.954",
+      "market_question": "貿易休戰與油價回落帶來的資產價格修正，是否會被接下來強勁的非農與CPI數據所中斷？",
+      "one_sentence_takeaway": "貿易休戰與原油增庫壓制美元與殖利率衝勁，帶動金價與台幣反彈，但美日利差極致仍深鎖日圓於弱勢。",
+      "next_watch": "非農就業報告與CPI數據以驗證通膨黏性是否重啟美債殖利率上行，以及USDJPY逼近162時日本央行的政策信號。"
     }
   }
 }
