@@ -7,12 +7,12 @@
     {
       "code": "WTI",
       "name": "西德州原油（WTI）",
-      "value": 80.93,
-      "value_text": "80.93",
+      "value": 80.63,
+      "value_text": "80.63",
       "unit": "USD/bbl",
-      "change": -0.25,
-      "change_text": "-0.25",
-      "change_pct": -0.3079576250307957,
+      "change": -0.55,
+      "change_text": "-0.55",
+      "change_pct": -0.6775067750677646,
       "quote_date": "2026-12-24",
       "source": "Yahoo:CL=F",
       "series": [
@@ -63,20 +63,20 @@
         },
         {
           "date": "2026-12-24",
-          "value": 80.93,
-          "value_text": "80.93"
+          "value": 80.63,
+          "value_text": "80.63"
         }
       ]
     },
     {
       "code": "Brent",
       "name": "布蘭特原油（Brent）",
-      "value": 90.8,
-      "value_text": "90.8",
+      "value": 87.94,
+      "value_text": "87.94",
       "unit": "USD/bbl",
-      "change": 2.5,
-      "change_text": "+2.5",
-      "change_pct": 2.8312570781426953,
+      "change": -0.36,
+      "change_text": "-0.36",
+      "change_pct": -0.4077010192525475,
       "quote_date": "2026-12-24",
       "source": "Yahoo:BZ=F",
       "series": [
@@ -127,8 +127,8 @@
         },
         {
           "date": "2026-12-24",
-          "value": 90.8,
-          "value_text": "90.8"
+          "value": 87.94,
+          "value_text": "87.94"
         }
       ]
     },
@@ -263,12 +263,12 @@
     {
       "code": "Gold",
       "name": "黃金（Gold）",
-      "value": 3646.7,
-      "value_text": "3,646.7",
+      "value": 3651.5,
+      "value_text": "3,651.5",
       "unit": "USD/oz",
-      "change": 5.3,
-      "change_text": "+5.3",
-      "change_pct": 0.14554841544460173,
+      "change": 10.1,
+      "change_text": "+10.1",
+      "change_pct": 0.27736584830010186,
       "quote_date": "2026-12-24",
       "source": "Yahoo:GC=F",
       "series": [
@@ -319,8 +319,8 @@
         },
         {
           "date": "2026-12-24",
-          "value": 3646.7,
-          "value_text": "3,646.7"
+          "value": 3651.5,
+          "value_text": "3,651.5"
         }
       ]
     }
