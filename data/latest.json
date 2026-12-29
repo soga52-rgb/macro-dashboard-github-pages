@@ -1,39 +1,39 @@
 {
-  "generated_at": "2026-12-29T07:36:39+08:00",
+  "generated_at": "2026-12-30T07:36:22+08:00",
   "source": "Google Sheets Today Daily Source",
   "mode": "today_daily_source",
   "data_status": "complete",
   "daily_summary": {
-    "date": "2026-12-28",
-    "headline": "債券供需緊縮推升強美元",
-    "executive_summary": "市場重新評估公債標售需求偏弱的供需壓力，推動美國10年期公債殖利率升破5.03%，壓過了機構對長線衰退的降息定價。強美元與實質利率攀升成為主導敘事，壓抑不孳息的黃金並對日圓與台幣等亞洲貨幣帶來顯著貶值壓力。油價走勢分歧與長線成長降溫疑慮則作為通膨預期多空拉鋸的修正因子，後續傳導仍待觀察。",
+    "date": "2026-12-29",
+    "headline": "美債供需承壓與強美元",
+    "executive_summary": "市場目前聚焦美債標售買氣不足推升期限溢酬，油價走跌則作為通膨預期的修正因子。公債殖利率衝高帶動美元走強，壓制無孳息資產黃金並令日圓承壓，惟台幣逆勢走升顯示亞幣傳導出現局部脫鉤分歧。",
     "market_signals": [
-      "美債十載破五趴",
-      "美元指數衝高破百六",
-      "日圓貶破百六二"
+      "美債殖利率破五",
+      "美元走強金價跌",
+      "亞幣走勢見分歧"
     ],
-    "macro_chain": "[公債標售疲弱與地緣風險] -> [美債10年期殖利率衝破5.036%] -> [利差與避險推動DXY升破106.4] -> [日圓破162.6、台幣破33、黃金承壓回檔]",
-    "divergence": "在地緣衝突與衰退風險警訊下，黃金未見避險買盤反而跌至3607美元，主因美債10年期殖利率升破5%與強美元施加實質利率壓迫。公債供需緊張主導利率與美元走強為今日主線，而油價內部WTI下跌與布蘭特上行的分歧，以及長線降息預期則構成通膨預期重估的修正因子，後續長天期標售買氣仍待觀察。",
-    "market_snapshot": "WTI｜80.12｜下行｜油價下行，可能緩和能源通膨壓力；若由需求疲弱造成，亦需視為成長降溫訊號。\nUS10Y｜5.036%｜上行｜反映公債標售買氣疲弱與長端期限溢酬擴大，短期供需壓力蓋過長線降息期待。\nDXY｜106.403｜上行｜利差優勢疊加地緣避險需求帶動美元走強，對日圓與台幣等亞洲貨幣構成顯著壓力。",
+    "macro_chain": "[公債標售疲弱與避險買氣] -> [美國10年期公債殖利率升至5.06%] -> [美元指數走強至106.78] -> [日圓承壓破底 / 黃金受實質利率壓制走跌 / 台幣逆勢偏強分歧]",
+    "divergence": "主線由美債標售疲弱引發的殖利率上行與避險強美元主導；原油回落為通膨修正因子；地緣升溫下黃金未漲反跌，反映高實質利率壓制占上風；台幣逆勢偏強與日圓破底形成對比，亞幣內部傳導分歧仍屬待觀察訊號。",
+    "market_snapshot": "WTI｜78.75｜下行｜油價下行，可能緩和能源通膨壓力；若由需求疲弱造成，亦需視為成長降溫訊號。\nUS10Y｜5.064%｜上行｜長端公債標售需求偏弱推升期限溢酬，反映利率可能維持高檔更久。\nDXY｜106.78｜偏強｜利差優勢與避險買盤支撐美元，加劇日圓等亞洲貨幣貶值壓力。",
     "news_evidence": [
-      "美國財政部2年期與5年期公債標售需求疲弱，推升美國10年期公債殖利率上行至5.036%。",
-      "地緣政治衝突與晶片出口限制推動市場尋求美元避險，美元指數攀升至106.403。",
-      "高盛報告提及2027年衰退風險升至20%，長線降息預期與當前利率衝高形成多空拉鋸。",
-      "能源市場走勢分歧，西德州原油跌至80.12美元，布蘭特原油則受供應疑慮推升至88.07美元。"
+      "美國財政部7年期公債標售買氣低於預期，推升10年期美債殖利率至5.06%。",
+      "WTI與Brent原油期貨同步回落，緩和短期能源通膨預期壓力，成為通膨修正因子。",
+      "地緣政治擔憂與利率利差優勢提振美元指數至106.78，日圓創下干預後新低。",
+      "強美元與高長端利率雙重壓制無孳息資產，導致黃金避險買盤受抑走跌至3556美元。"
     ],
     "watchpoints": [
-      "即將登場的美國長天期公債標售買氣，確認財政部供給壓力是否持續推升殖利率。",
-      "布蘭特原油是否因地緣衝突持續攀升，進而牽動綜合通膨預期反彈。",
-      "美元指數於106.4上方的支撐力道，以及日圓逼近163關卡時官方的匯率干預風險。"
+      "美國後續長天期公債標售買氣與財政部發債節奏是否持續推高期限溢酬。",
+      "日圓續跌是否引發日本官方匯市干預或政策預期調整。",
+      "地緣局勢變動是否逆轉原油跌勢並重新推升通膨預期。"
     ],
     "visual_note": {
-      "title": "美債供需失衡推升利率破五，強美元壓抑亞洲貨幣與黃金",
-      "file_id": "1g2gX48VAqN905-QBgP9-dOok2t0L1Ohu",
-      "url": "https://drive.google.com/file/d/1g2gX48VAqN905-QBgP9-dOok2t0L1Ohu/view?usp=drivesdk",
+      "title": "美債供需推升長端利率，強美元壓制金價亞幣分歧",
+      "file_id": "1MgxIeSBk38vOJAFC5_S5vCj9n-42F67s",
+      "url": "https://drive.google.com/file/d/1MgxIeSBk38vOJAFC5_S5vCj9n-42F67s/view?usp=drivesdk",
       "model": "gemini-3.1-flash-image"
     },
     "news_narrative": {
-      "title": "高利率維持更久與地緣避險",
+      "title": "美債供需承壓與避險美元",
       "support_level": "中",
       "cards": [
         {
@@ -42,23 +42,23 @@
         },
         {
           "label": "摘要",
-          "text": "市場重新權衡高盛預警的長線衰退風險與當前公債標售需求偏弱的供需壓力，推動美國10年期公債殖利率升至5.036%。地緣政治事件與晶片限制帶動避險資金湧入美元指數升至106.403，壓制金價並使日圓、台幣及韓元等亞洲貨幣全面走弱，長線降息期待成為修正因子。"
+          "text": "國際油價回落提供通膨修正因子，然而美國財政部7年期公債標售需求低於預期，推高美國10年期公債殖利率至5.06%。疊加空襲古巴與晶片戰等地緣擔憂，避險買盤支撐美元指數走強並壓低金價。亞洲貨幣方面日圓破底，但台幣與韓元逆勢偏強，反映傳導鏈出現區域分歧。"
         },
         {
           "label": "支持新聞",
-          "text": "1. 新聞重點：美國財政部2年期與5年期公債標售需求偏弱，疊加晶片出口限制與空襲古巴的地緣政治事件衝擊市場情緒。\n2. 市場影響：推高美國10年期公債殖利率與美元指數，壓制金價表現並拖累亞洲貨幣全面走貶。\n3. 驗證結論：資產走勢部分支持高利率維持更久與強美元主線，但長線經濟放緩預期構成分歧修正因子。"
+          "text": "1. 新聞重點：美國財政部發行7年期公債遭遇低於預期的市場買氣，加上晶片出口管制與美軍空襲古巴推升避險情緒，導致全球債市走跌。\n2. 市場影響：推高美國10年期公債殖利率並支撐美元指數偏強，同時打壓無孳息資產黃金，造成日圓創干預後新低。\n3. 驗證結論：資產走勢部分支持利率與強美元鏈條，但原油下跌與台幣、韓元走強呈現局部脫鉤，顯示市場更受美債供需與避險心理主導。"
         },
         {
           "label": "異常訊號",
-          "text": "1. 高盛報告提及2027年衰退風險升至20%且聯準會可能轉向降息，本應壓低利率預期，但美債2年期與5年期標售需求疲軟直接推升公債殖利率，形成短期供需壓過長線降息預期的分歧。\n2. 地緣政治衝突爆發時金價並未發揮避險功能反而下行至3607美元，主因美國10年期公債殖利率站上5%大關與強美元壓制了不孳息資產的吸引力。\n3. 西德州原油下跌至80.12美元，而布蘭特原油上行至88.07美元，顯示能源市場內部對全球需求放緩與地緣供應風險的定價存在拉鋸。"
+          "text": "1. 原油價格走跌（WTI 78.75美元、Brent 86.92美元）與公債殖利率上行脫鉤：油價並未帶來通膨壓力，殖利率上揚純屬公債標售買氣不足與供給消化問題。\n2. 亞洲貨幣走勢分歧：日圓在強美元與利差擴大下重挫破底，但台幣與韓元卻逆勢偏強，顯示地緣與換匯需求在亞幣內部存在結構性差異，屬於待觀察訊號。\n3. 黃金避險功能失靈：在美軍空襲古巴的地緣震盪下，金價未漲反跌，顯示利率高企與強勢美元對黃金的估值壓制占據上風。"
         },
         {
           "label": "觀察重點",
-          "text": "1. 觀察即將進行的美國長天期公債標售買氣與長端利差變化，確認財政部供給壓力是否持續推升殖利率。\n2. 追蹤地緣政治衝突是否擴大並進一步推升布蘭特原油，進而牽動綜合通膨預期反彈。\n3. 留意聯準會官員談話與降息路徑定價，檢驗市場對高利率維持更久敘事的定價是否鬆動。\n4. 觀察美元指數在106.4上方能否持穩，以及亞洲貨幣在日圓逼近162.7與台幣破33關卡後的央行干預風險。"
+          "text": "1. 後續美債長天期標售買氣與財政部發債節奏是否持續推升期限溢酬。\n2. FOMC 會議紀要與聯準會官員對高利率維持更久（Higher-for-longer）的態度。\n3. 古巴空襲後續地緣局勢是否升溫至足以逆轉油價跌勢並加劇全球避險情緒。\n4. 日圓跌勢是否引發日本央行或美日官方再次進行匯市干預。"
         }
       ],
-      "news_links_json": "[\n  {\n    \"rank\": 1,\n    \"theme\": \"FX｜Dollar / FX / 美元與匯率\",\n    \"source\": \"鉅亨網\",\n    \"title\": \"〈紐約匯市〉美元走揚 晶片出口限制與美國空襲古巴衝擊市場 - 鉅亨網\",\n    \"url\": \"https://news.google.com/rss/articles/CBMiT0FVX3lxTE1BUVlXSU1PRDh1TUpEcVRxNWFrNG5JcnkyTEd1bW1GazdOS0hfaENzakVSTnNlT0Y5eWNOQ25KYTcxRWJqUGotb0Q5VWs0THM?oc=5\",\n    \"published_at\": \"Mon, 28 Dec 2026 21:31:44 GMT\",\n    \"score\": 116.6,\n    \"matched_keywords\": \"美元與亞洲匯率:dollar | 變數:DOLLAR_FX | 類型:DATA | 來源角色:CNYES_MACRO\"\n  },\n  {\n    \"rank\": 2,\n    \"theme\": \"Rates｜Treasury Yields / 美債殖利率\",\n    \"source\": \"MarketWatch\",\n    \"title\": \"U.S. Treasury Yields Steady Amid U.S. Strike on Cuba - MarketWatch\",\n    \"url\": \"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOXVJRXY1YVkxVlZFVEZLdEJuU0R4dS0wZkJ6RkhPVGdtSktoU09BdXByenQxUzRMcDRXcXBsLXdMMlpBVVdSS2ZwWHY0a3BZaGtiUXljNngzVnhaNUpqeGpiaEJBbmlrT3ZpWDZTZEt0eWo4ZkRzR190STdFR3QxVUJNOUZlTkN6YWRiaHpNYlJ5aWpfYjlDemFndU9WMGtjY1JzNnZGTFZmT00?oc=5\",\n    \"published_at\": \"Mon, 28 Dec 2026 21:05:00 GMT\",\n    \"score\": 115,\n    \"matched_keywords\": \"美債殖利率:treasury/yield/yields | 變數:TREASURY_YIELDS | 類型:REACTION | 來源角色:MARKET_REACTION\"\n  },\n  {\n    \"rank\": 3,\n    \"theme\": \"Rates｜Treasury Yields / 美債殖利率\",\n    \"source\": \"MarketWatch\",\n    \"title\": \"U.S. Treasury Auction of 5-Year Note Shows Signs of Slightly Weaker Demand - MarketWatch\",\n    \"url\": \"https://news.google.com/rss/articles/CBMixwFBVV95cUxNdEM5M0xHMGxHQ05uZEJ1SUNiNmUwRm9uQlVGcVk1RktscFhQTDVQNEZ0SHNZNEhnNzc4SVFaMUZzRjF6TmJMR2xIYmZXT0o1OG1kb0lqLUN6Q0lZN2ZDNWhoZ3NCc0hkVHR2anRxZDh1bXFlQ3VZU0tzWEpST1hLOG1UMEJCc2tjcE9BLTNtemIzZGNlZmUzWjRuV012ZUZYMTFIcnd6NnkxMVY3X2JHMTRvNUtkcW9OR2lLRUVpd1RLU3NWcnJr?oc=5\",\n    \"published_at\": \"Mon, 28 Dec 2026 18:22:00 GMT\",\n    \"score\": 113,\n    \"matched_keywords\": \"美債殖利率:treasury/yield/yields | 變數:TREASURY_YIELDS | 類型:REACTION | 來源角色:MARKET_REACTION\"\n  },\n  {\n    \"rank\": 4,\n    \"theme\": \"Rates｜Treasury Yields / 美債殖利率\",\n    \"source\": \"MarketWatch\",\n    \"title\": \"U.S. 2-Year Treasury Auction Draws Slightly Weaker-Than-Expected Demand - MarketWatch\",\n    \"url\": \"https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWkJSdHVCWk1PREFBWkt3Q3FTQ2RNZGNaWjdURzlGTXJ3Z09mNWVXSndLMnpxRmlmUGV1MnV5WTFvNm53MlVKb3k3T0ZLckViRDM5UVlpanNNY1ZHLWVLMFNOVDI3ZDVuMWtsN2tIeEVuQVpONXhaM2QyRXZsOWpxNDNWVW9wbldvb2M5aTVlZmVrbHZzQmUybEZwZVFwOEQ3UW1lbHRrdVhKOHVaZlMzS2ZwNVBPTGR4WXpmVlJpUXotd0E?oc=5\",\n    \"published_at\": \"Mon, 28 Dec 2026 17:01:00 GMT\",\n    \"score\": 113,\n    \"matched_keywords\": \"美債殖利率:treasury/yield/yields | 變數:TREASURY_YIELDS | 類型:REACTION | 來源角色:MARKET_REACTION\"\n  },\n  {\n    \"rank\": 5,\n    \"theme\": \"Fed Policy｜Fed / 聯準會\",\n    \"source\": \"鉅亨網\",\n    \"title\": \"強美元並非經濟韌性：反而可能倒逼聯準會停止升息 - 鉅亨網\",\n    \"url\": \"https://news.google.com/rss/articles/CBMiT0FVX3lxTFBUTkpJYXpmZ3JIM0xobjlYNl9ZOE9xdmExZ3N3TV9EQ3FqWk9rWGtXT3hVWVczLVh6ckZxUlRnSElHWG1fN2Q1aC1MWVlHTVU?oc=5\",\n    \"published_at\": \"Mon, 28 Dec 2026 15:00:29 GMT\",\n    \"score\": 112.4,\n    \"matched_keywords\": \"聯準會政策:fed | 變數:FED | 類型:DATA | 來源角色:CNYES_MACRO\"\n  },\n  {\n    \"rank\": 6,\n    \"theme\": \"Fed Policy｜Fed / 聯準會\",\n    \"source\": \"鉅亨網\",\n    \"title\": \"高盛2027年美國經濟十大判斷：AI通膨壓力消退、聯準會11月轉向降息、衰退風險升至20% - 鉅亨網\",\n    \"url\": \"https://news.google.com/rss/articles/CBMiT0FVX3lxTE92ajYzR29oYm52cUpoNmlaeHgtN1dVTXBncVlpblJqWU1kLS1fX0c5c21HbktzWW11d2xQMmx3ZnVEMjRLemYzdlc3TGtfUmc?oc=5\",\n    \"published_at\": \"Mon, 28 Dec 2026 14:00:45 GMT\",\n    \"score\": 112.4,\n    \"matched_keywords\": \"聯準會政策:fed | 變數:FED | 類型:DATA | 來源角色:CNYES_MACRO\"\n  },\n  {\n    \"rank\": 7,\n    \"theme\": \"Fed Policy｜Fed / 聯準會\",\n    \"source\": \"MarketWatch\",\n    \"title\": \"Two Fed hikes, then a surprise cut? Here’s Goldman Sachs’s new 2027 playbook. - MarketWatch\",\n    \"url\": \"https://news.google.com/rss/articles/CBMitgFBVV95cUxNQkVTdWpVREV3WmVvcXRUM0dRcnpIdm9sMkpGTm1WRUprYTUyUzRSdFpnSllnOEVkbGtLQkZtc2Vsb0pYYXhJbWFraDFBeFd3Qy01dmozWktjVTN3OUxHUG1ZQ0wtQjZia05FRjBET0ZneFNFM2VnSXpkTjNGWG5yQ2I5NGxSaDQ2c2FRU0pMOW5yaTl2RG1yTGRNNzd5c0lTYmppMTRyRUUzM2Etd2NHUG9ob2NlQQ?oc=5\",\n    \"published_at\": \"Mon, 28 Dec 2026 15:01:00 GMT\",\n    \"score\": 110.4,\n    \"matched_keywords\": \"聯準會政策:fed | 能源與原物料:gold | 風險情緒／避險資金:gold | 變數:FED | 類型:REACTION | 來源角色:MARKET_REACTION\"\n  },\n  {\n    \"rank\": 8,\n    \"theme\": \"Fed Policy｜Fed / 聯準會\",\n    \"source\": \"鉅亨網\",\n    \"title\": \"川普重砲批聯準會是「比中俄更危險的敵人」 喊話要求全球最低利率 - 鉅亨網\",\n    \"url\": \"https://news.google.com/rss/articles/CBMiT0FVX3lxTFByTkt1Mk9qZEtDbEVFN2JPcXFPUG9JdFVqNU5xWWh0SEVwNTk0cDd0bGdQNWRXTEZNeFRSNFdwbmJvbUxUM1Y5ekxWS2o0MFU?oc=5\",\n    \"published_at\": \"Mon, 28 Dec 2026 07:10:03 GMT\",\n    \"score\": 109.4,\n    \"matched_keywords\": \"聯準會政策:fed | 變數:FED | 類型:DATA | 來源角色:CNYES_MACRO\"\n  }\n]"
+      "news_links_json": "[\n  {\n    \"rank\": 1,\n    \"theme\": \"Rates｜Treasury Yields / 美債殖利率\",\n    \"source\": \"鉅亨網\",\n    \"title\": \"〈美股早盤〉聖誕行情再遇逆風！美債殖利率攀升、晶片戰陰影籠罩 主要指數開低 - 鉅亨網\",\n    \"url\": \"https://news.google.com/rss/articles/CBMiU0FVX3lxTFByMXpFWkJXR01hMW1Ea0dqT2VHemJnOUlVTV9iYVJSVjhCQWh4NjE2UzJObGFlRUxIdXRUaUdndGwtOThBSHpuOGlVb2hESHp5OEt3?oc=5\",\n    \"published_at\": \"Tue, 29 Dec 2026 14:45:08 GMT\",\n    \"score\": 118,\n    \"matched_keywords\": \"美債殖利率:treasury/yield/yields | 變數:TREASURY_YIELDS | 類型:DATA | 來源角色:CNYES_MACRO\"\n  },\n  {\n    \"rank\": 2,\n    \"theme\": \"Rates｜Treasury Yields / 美債殖利率\",\n    \"source\": \"MarketWatch\",\n    \"title\": \"How weak U.S. Treasury auctions are leading global bond markets lower - MarketWatch\",\n    \"url\": \"https://news.google.com/rss/articles/CBMisAFBVV95cUxPcGRYSnZQU1BoOGVMTmpsWE5tMXFOb1NrTkpSeW93WDJwb19YSjE0WUFua0hsZXdtenZPd0JIS2ctVXliTGhfMldkSGVjRDNBUVdNUTBuWWwyYnJ6VlFGZXgxWGt1LWwwLXBzaC1mckxkNDdGVGNhdmZ3VkVTMUVXVEtUd3ROVUJfcDNmRGQzZ0o0MDlYMHBvMi1FekJVY1hRZVB4LXhLcXBWaV92Q3gxbA?oc=5\",\n    \"published_at\": \"Tue, 29 Dec 2026 12:36:00 GMT\",\n    \"score\": 114,\n    \"matched_keywords\": \"美債殖利率:treasury/yield/yields/bond | 變數:TREASURY_YIELDS | 類型:REACTION | 來源角色:MARKET_REACTION\"\n  },\n  {\n    \"rank\": 3,\n    \"theme\": \"Rates｜Treasury Yields / 美債殖利率\",\n    \"source\": \"MarketWatch\",\n    \"title\": \"U.S. 7-Year Treasury Auction Draws Weaker-Than-Expected Demand - MarketWatch\",\n    \"url\": \"https://news.google.com/rss/articles/CBMipwFBVV95cUxNQWQ0aDJ4U2VmdWVOU0JmdFhrNlpUOFIwNTZCMWFnR0k3NktlQ09KZGhNbEJnSmdBUDJDdk9tUUlSUUZ1eFFJQ0REVHVRZ21IRmx4ZXpGdEpRd0xxdFV3MC01S1I0OEVvM3JIZVNXeFdZekZTY0JZUlFIemx3Vmt0RGFGc1c3MGpROTRzZG04SHdKX3FSNDBRWUluODhSQUdYWjc5ZF9HQQ?oc=5\",\n    \"published_at\": \"Tue, 29 Dec 2026 18:27:00 GMT\",\n    \"score\": 113,\n    \"matched_keywords\": \"美債殖利率:treasury/yield/yields | 變數:TREASURY_YIELDS | 類型:REACTION | 來源角色:MARKET_REACTION\"\n  },\n  {\n    \"rank\": 4,\n    \"theme\": \"FX｜Dollar / FX / 美元與匯率\",\n    \"source\": \"鉅亨網\",\n    \"title\": \"〈台幣〉匯市交投趨淡 升值0.6分收在33.025元 - 鉅亨網\",\n    \"url\": \"https://news.google.com/rss/articles/CBMiT0FVX3lxTE92M2lYSkFfRTMxRW5va2I3NVMtNW9obEpTc3R4MzZnMW9sY1ZQbzI4VnVfNEtmdkxId3pBYm1NZUtEd3psXzhqVVVIWGp6d00?oc=5\",\n    \"published_at\": \"Tue, 29 Dec 2026 11:03:01 GMT\",\n    \"score\": 112.6,\n    \"matched_keywords\": \"美元與亞洲匯率:dollar | 變數:DOLLAR_FX | 類型:DATA | 來源角色:CNYES_MACRO\"\n  },\n  {\n    \"rank\": 5,\n    \"theme\": \"Fed Policy｜Fed / 聯準會\",\n    \"source\": \"MarketWatch\",\n    \"title\": \"Opinion: Gold could bottom well before the Fed stops raising rates — if it hasn’t already - MarketWatch\",\n    \"url\": \"https://news.google.com/rss/articles/CBMivAFBVV95cUxPenpzMkJnVk1pcXlFR1ZiNGhYdVkwYi05blZCZFBLYktCdlB2d0ttUUp6d2FZTFQteFJmRERGWlczdjByOGZxem9nQWVnMmxiVjJqak90Mm9WU3ZZVmNQaVhCSDlZd01oaEFrZ3VwcEZtSVA0MnhhM3J0bXk0X2VUWGcxcklLUnJEZ3VPakVvQzAyOXRKNkFITDhUcU9ETVZFVVZpUXlHUnp1V2Npd1ZtMGs3RUNnMDFaTGsxLQ?oc=5\",\n    \"published_at\": \"Tue, 29 Dec 2026 14:41:00 GMT\",\n    \"score\": 110.4,\n    \"matched_keywords\": \"聯準會政策:fed | 能源與原物料:gold | 風險情緒／避險資金:gold | 變數:FED | 類型:REACTION | 來源角色:MARKET_REACTION\"\n  },\n  {\n    \"rank\": 6,\n    \"theme\": \"FX｜Dollar / FX / 美元與匯率\",\n    \"source\": \"鉅亨網\",\n    \"title\": \"〈紐約匯市〉美元走揚 晶片出口限制與美國空襲古巴衝擊市場 - 鉅亨網\",\n    \"url\": \"https://news.google.com/rss/articles/CBMiT0FVX3lxTE1BUVlXSU1PRDh1TUpEcVRxNWFrNG5JcnkyTEd1bW1GazdOS0hfaENzakVSTnNlT0Y5eWNOQ25KYTcxRWJqUGotb0Q5VWs0THM?oc=5\",\n    \"published_at\": \"Tue, 29 Dec 2026 03:29:25 GMT\",\n    \"score\": 109.6,\n    \"matched_keywords\": \"美元與亞洲匯率:dollar | 變數:DOLLAR_FX | 類型:DATA | 來源角色:CNYES_MACRO\"\n  },\n  {\n    \"rank\": 7,\n    \"theme\": \"FX｜Dollar / FX / 美元與匯率\",\n    \"source\": \"Reuters\",\n    \"title\": \"Gold falls as dollar firms, traders eye Fed minutes - Reuters\",\n    \"url\": \"https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMzlOR0lBbU9PZ1ppODd2R3BRalNsU0VkRUtUNDNPYzNFSWhRREVuVlA4YklzZ3l5UEtDQzRCREcta0dmTUhoR21WMlBPSUpKSFo1UHJsTGlQNlJkRW5TRENJT2pKbWljSjltSzBTVnRZcXc5Q3B6Z0tabXdjQlJ6SnY0cVpncjNlQ1d5LVVuVkpleV8xOVhjaDFNTWZXVjBxT3A2cW8wSVU?oc=5\",\n    \"published_at\": \"Tue, 29 Dec 2026 19:42:48 GMT\",\n    \"score\": 109.6,\n    \"matched_keywords\": \"聯準會政策:fed | 美元與亞洲匯率:dollar | 能源與原物料:gold | 風險情緒／避險資金:gold | 變數:DOLLAR_FX | 類型:BACKUP | 來源角色:WIRE_CONFIRMATION\"\n  },\n  {\n    \"rank\": 8,\n    \"theme\": \"FX｜Dollar / FX / 美元與匯率\",\n    \"source\": \"鉅亨網\",\n    \"title\": \"日元跌至美日聯合干預匯市以來新低，巨鯨百萬美元倉位遭清算 - 鉅亨網\",\n    \"url\": \"https://news.google.com/rss/articles/CBMiT0FVX3lxTE84d0lndDlUM0NxRnVkbURjTGRJLXZYZUNTWjA4SDIyNW0wTFhCbE1iRWp2YjcxMHpucFprTTNKTkVrNkJleFlkZ3JGZ1ZVUEU?oc=5\",\n    \"published_at\": \"Mon, 28 Dec 2026 12:05:11 GMT\",\n    \"score\": 106.6,\n    \"matched_keywords\": \"美元與亞洲匯率:dollar | 變數:DOLLAR_FX | 類型:DATA | 來源角色:CNYES_MACRO\"\n  }\n]"
     },
-    "raw_daily_summary_package": "日期：2026-12-28\n今日主線：債券供需緊縮推升強美元\n\nExecutive Summary：\n市場重新評估公債標售需求偏弱的供需壓力，推動美國10年期公債殖利率升破5.03%，壓過了機構對長線衰退的降息定價。強美元與實質利率攀升成為主導敘事，壓抑不孳息的黃金並對日圓與台幣等亞洲貨幣帶來顯著貶值壓力。油價走勢分歧與長線成長降溫疑慮則作為通膨預期多空拉鋸的修正因子，後續傳導仍待觀察。\n\n今日核心訊號：\n- 美債十載破五趴\n- 美元指數衝高破百六\n- 日圓貶破百六二\n\n核心資產重點：\nWTI｜80.12｜下行｜油價下行，可能緩和能源通膨壓力；若由需求疲弱造成，亦需視為成長降溫訊號。\nUS10Y｜5.036%｜上行｜反映公債標售買氣疲弱與長端期限溢酬擴大，短期供需壓力蓋過長線降息期待。\nDXY｜106.403｜上行｜利差優勢疊加地緣避險需求帶動美元走強，對日圓與台幣等亞洲貨幣構成顯著壓力。\n\n矛盾 / 背離：\n在地緣衝突與衰退風險警訊下，黃金未見避險買盤反而跌至3607美元，主因美債10年期殖利率升破5%與強美元施加實質利率壓迫。公債供需緊張主導利率與美元走強為今日主線，而油價內部WTI下跌與布蘭特上行的分歧，以及長線降息預期則構成通膨預期重估的修正因子，後續長天期標售買氣仍待觀察。\n\n總經傳導鏈：\n[公債標售疲弱與地緣風險] -> [美債10年期殖利率衝破5.036%] -> [利差與避險推動DXY升破106.4] -> [日圓破162.6、台幣破33、黃金承壓回檔]\n\n新聞佐證：\n- 美國財政部2年期與5年期公債標售需求疲弱，推升美國10年期公債殖利率上行至5.036%。\n- 地緣政治衝突與晶片出口限制推動市場尋求美元避險，美元指數攀升至106.403。\n- 高盛報告提及2027年衰退風險升至20%，長線降息預期與當前利率衝高形成多空拉鋸。\n- 能源市場走勢分歧，西德州原油跌至80.12美元，布蘭特原油則受供應疑慮推升至88.07美元。\n\n待觀察問題：\n- 即將登場的美國長天期公債標售買氣，確認財政部供給壓力是否持續推升殖利率。\n- 布蘭特原油是否因地緣衝突持續攀升，進而牽動綜合通膨預期反彈。\n- 美元指數於106.4上方的支撐力道，以及日圓逼近163關卡時官方的匯率干預風險。"
+    "raw_daily_summary_package": "日期：2026-12-29\n今日主線：美債供需承壓與強美元\n\nExecutive Summary：\n市場目前聚焦美債標售買氣不足推升期限溢酬，油價走跌則作為通膨預期的修正因子。公債殖利率衝高帶動美元走強，壓制無孳息資產黃金並令日圓承壓，惟台幣逆勢走升顯示亞幣傳導出現局部脫鉤分歧。\n\n今日核心訊號：\n- 美債殖利率破五\n- 美元走強金價跌\n- 亞幣走勢見分歧\n\n核心資產重點：\nWTI｜78.75｜下行｜油價下行，可能緩和能源通膨壓力；若由需求疲弱造成，亦需視為成長降溫訊號。\nUS10Y｜5.064%｜上行｜長端公債標售需求偏弱推升期限溢酬，反映利率可能維持高檔更久。\nDXY｜106.78｜偏強｜利差優勢與避險買盤支撐美元，加劇日圓等亞洲貨幣貶值壓力。\n\n矛盾 / 背離：\n主線由美債標售疲弱引發的殖利率上行與避險強美元主導；原油回落為通膨修正因子；地緣升溫下黃金未漲反跌，反映高實質利率壓制占上風；台幣逆勢偏強與日圓破底形成對比，亞幣內部傳導分歧仍屬待觀察訊號。\n\n總經傳導鏈：\n[公債標售疲弱與避險買氣] -> [美國10年期公債殖利率升至5.06%] -> [美元指數走強至106.78] -> [日圓承壓破底 / 黃金受實質利率壓制走跌 / 台幣逆勢偏強分歧]\n\n新聞佐證：\n- 美國財政部7年期公債標售買氣低於預期，推升10年期美債殖利率至5.06%。\n- WTI與Brent原油期貨同步回落，緩和短期能源通膨預期壓力，成為通膨修正因子。\n- 地緣政治擔憂與利率利差優勢提振美元指數至106.78，日圓創下干預後新低。\n- 強美元與高長端利率雙重壓制無孳息資產，導致黃金避險買盤受抑走跌至3556美元。\n\n待觀察問題：\n- 美國後續長天期公債標售買氣與財政部發債節奏是否持續推高期限溢酬。\n- 日圓續跌是否引發日本官方匯市干預或政策預期調整。\n- 地緣局勢變動是否逆轉原油跌勢並重新推升通膨預期。"
   }
 }
