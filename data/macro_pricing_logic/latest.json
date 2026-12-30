@@ -1,157 +1,162 @@
 {
-  "generated_at": "2026-12-30T07:37:21+08:00",
-  "date": "2026-12-29",
+  "generated_at": "2026-12-31T07:35:19+08:00",
+  "date": "2026-12-30",
   "mode": "macro_pricing_logic_v4",
   "logic": {
     "pricing_context": {
-      "market_was_pricing": "市場原先聚焦於高利率環境對全球資產價值的持續壓制與美債供給壓力。",
-      "new_information": "美國7年期公債標售買氣低於預期推升10年期殖利率至5.064%，油價回落至78.75美元緩和通膨預期，美元指數走強至106.78，黃金跌至3556美元，台幣與日圓走勢出現分歧。",
-      "pricing_question": "美債標售失衡導致的殖利率飆升與強美元，是否已全面主導市場，並壓壓倒地緣政治對黃金與原油的傳統避險拉動？"
+      "market_was_pricing": "市場先前持續消化聯準會維持緊縮與高利率環境的基準情境。",
+      "new_information": "聯準會會議紀錄顯示部分官員曾考慮升息2碼，政策立場極度鷹派；同時美股重挫引發避險資金湧入長端公債，原油價格雙雙走跌。",
+      "pricing_question": "在聯準會極度鷹派的訊號下，美股拋售引發的避險買債能否持續壓制高利率帶來的殖利率上行壓力？"
     },
     "input_material_mapping": {
       "inflation_materials": [
-        "WTI原油期貨價格回落至78.75美元，與Brent原油期貨同步走跌，減輕短期能源通膨壓力"
+        "WTI原油走跌至77.43美元，Brent原油同步下行",
+        "聯準會會議紀錄顯示部分官員曾考慮升息2碼，釋出強烈鷹派防範通膨訊號"
       ],
       "rate_materials": [
-        "美國財政部7年期公債標售買氣低於預期",
-        "美國10年期公債殖利率升至5.064%",
-        "美債標售需求偏弱推升期限溢酬"
+        "聯準會會議紀錄釋出極度鷹派訊號",
+        "美股重挫與死亡交叉疑慮促使避險資金湧入公債",
+        "美國10年期公債殖利率自5.1%上方回落至5.056%"
       ],
       "dollar_materials": [
-        "美元指數走強至106.78",
-        "利差優勢與地緣政治避險買盤支撐美元"
+        "美元指數上行至106.95",
+        "美股拋售引發流動性避險需求",
+        "高利率維持更久預期提供利差支撐"
       ],
       "gold_materials": [
-        "黃金受到強勢美元與高長端利率雙重壓制，下跌至3556美元",
-        "地緣政治擔憂升溫但未帶動黃金避險買盤"
+        "高利率預期與強勢美元壓迫金價回落"
       ],
       "asia_fx_materials": [
-        "日圓對美元創下官方干預後新低",
-        "台幣逆勢偏強走升，呈現亞幣內部傳導分歧"
+        "美元兌台幣走升至33.04",
+        "日圓受干預警戒與避險平倉影響逆勢走強",
+        "韓圜資料不足"
       ],
-      "mapping_summary": "今日市場素材以美債供給端標售不足為核心驅動力，引發殖利率與美元同步走高；油價下跌作為通膨修正因子；地緣避險未支撐金價，亞幣則呈現內部走勢脫鉤。"
+      "mapping_summary": "鷹派政策會議紀錄與股市避險資金交織，帶動美債殖利率回落與美元獨強，大宗商品及台幣承壓，日圓則受自身干預警戒影響出現背離。"
     },
     "inflation_expectation": {
       "energy": {
         "direction": "down",
         "importance": "medium",
         "evidence": [
-          "WTI原油期貨走跌至78.75美元",
-          "Brent原油期貨同步回落"
+          "WTI原油走跌至77.43美元，與Brent同步下行"
         ],
-        "judgment": "能源價格回落有助於緩和短期通膨預期壓力，成為今日通膨定價的修正因子。"
+        "judgment": "油價下跌緩和能源通膨壓力，為綜合通膨預期提供邊際修正力量。"
       },
       "supply_chain": {
         "direction": "unclear",
         "importance": "low",
         "evidence": [],
-        "judgment": "今日資料未提供供應鏈瓶頸或運價變動資訊。"
+        "judgment": "每日摘要未提供供應鏈或運價相關新聞與數據。"
       },
       "price_data": {
         "direction": "unclear",
         "importance": "low",
         "evidence": [],
-        "judgment": "今日無公布官方CPI、PPI或PCE數據。"
+        "judgment": "每日摘要未提供最新CPI、PPI或PCE等物價數據。"
       },
       "demand": {
-        "direction": "unclear",
-        "importance": "low",
-        "evidence": [],
-        "judgment": "油價走跌若反映需求放緩可能暗示成長降溫，但今日欠缺具體零售或訂單數據佐證。"
+        "direction": "down",
+        "importance": "medium",
+        "evidence": [
+          "美股重挫反映市場對經濟成長或流動性的隱憂"
+        ],
+        "judgment": "股市拋售隱含對實體需求放緩的擔憂，間接抑制需求端通膨預期。"
       },
       "labor_market": {
         "direction": "unclear",
         "importance": "low",
         "evidence": [],
-        "judgment": "今日無新增就業數據或聘僱消息。"
+        "judgment": "每日摘要未提供最新就業市場數據。"
       },
       "policy_expectation": {
-        "direction": "unclear",
-        "importance": "low",
-        "evidence": [],
-        "judgment": "今日無新增央行官員對通膨之特定公開表態。"
+        "direction": "up",
+        "importance": "high",
+        "evidence": [
+          "聯準會會議紀錄顯示部分官員曾考慮升息2碼"
+        ],
+        "judgment": "央行極度鷹派態度強化市場對通膨防禦與持續緊縮的政策預期。"
       },
       "summary": {
-        "overall_direction": "down",
-        "strength": "weak",
-        "dominant_force": "WTI與Brent原油期貨價格同步回落",
-        "offsetting_force": "地緣政治局勢升溫對供給端之潛在威脅",
-        "judgment": "通膨預期主要受原油價格走弱影響而邊際緩和，但僅作為輔助修正因子，未成為推動大盤主線。"
+        "overall_direction": "mixed",
+        "strength": "medium",
+        "dominant_force": "聯準會會議紀錄顯示的極度鷹派立場推升政策緊縮預期",
+        "offsetting_force": "國際油價下行與股市重挫對需求端通膨形成壓制",
+        "judgment": "政策端極度鷹派拉高通膨警戒度，但能源價格走弱與成長疑慮形成抵銷力量，使總體通膨預期呈現分歧。"
       }
     },
     "rate_pricing": {
-      "direction": "up",
-      "link_with_inflation_expectation": "利率與通膨預期呈現反向走勢；通膨預期因油價回落而緩和，但公債殖利率受供需與期限溢酬驅動逆勢上行。",
-      "fed_policy_signal": "標售結果強化了市場對政策利率維持在高檔更久的預期。",
-      "treasury_supply_demand": "美國財政部7年期公債標售買氣顯著低於預期，顯示市場對長端發債吸收能力不足。",
-      "term_premium": "長天期發債供需失衡直接推高期限溢酬，為殖利率衝高的主要動能。",
-      "safe_haven_bond_buying": "地緣政治風險引發的避險買債需求不敵長端標售供給賣壓。",
-      "growth_concern_or_cut_expectation": "殖利率破五反映高利率維持更久的定價，目前尚未轉化為降息預期大幅升溫。",
-      "dominant_force": "7年期美債標售買氣低於預期所引發的期限溢酬拉升與供需賣壓。",
-      "judgment": "美債殖利率突破5.064%完全由長端公債供需問題與期限溢酬上升所主導，並未跟隨通膨預期回落。"
+      "direction": "down",
+      "link_with_inflation_expectation": "利率走勢與政策端的通膨警戒方向背離，顯示利率定價受自身避險因子主導。",
+      "fed_policy_signal": "會議紀錄釋出強烈鷹派訊號，甚至提及升息2碼可能性，理論上推升利率。",
+      "treasury_supply_demand": "美股重挫觸發資金大量流入長端公債避險，公債買盤顯著增加。",
+      "term_premium": "待確認，每日摘要無直接數據。",
+      "safe_haven_bond_buying": "美股重挫與死亡交叉疑慮促使避險資金湧入，壓抑10年期美債殖利率自5.1%上方回落至5.056%。",
+      "growth_concern_or_cut_expectation": "股市重挫帶來的避險需求與對資產價格修正的焦慮，主導了長端殖利率的下行。",
+      "dominant_force": "股市重挫引發的公債避險買盤",
+      "judgment": "儘管聯準會政策訊號極度鷹派，美股大跌帶來的避險買盤成為長端利率的強烈修正因子，壓低10年期美債殖利率。"
     },
     "dollar_pricing": {
       "direction": "up",
-      "link_with_rates": "正向；美債殖利率突破5.064%擴大了美國與其他主要經濟體的利差優勢，拉抬美元。",
-      "safe_haven_dollar": "地緣政治緊張局勢提振了資金對美元的避險配置需求。",
-      "liquidity_demand": "長端殖利率大幅上行緊縮金融環境，強化了市場對美元流動性的需求。",
-      "other_currency_weakness": "日圓等主要非美貨幣因利差劣勢擴大而承壓破底。",
-      "us_relative_growth_or_policy": "美債高殖利率與相對經濟韌性持續提供美元買盤支撐。",
-      "dominant_force": "美債殖利率破五帶來的利差優勢與地緣政治避險需求。",
-      "judgment": "美元指數走強至106.78，高度共振於美債殖利率的上行傳導與地緣避險流向。"
+      "link_with_rates": "美元與美債殖利率出現背離；殖利率因避險買盤回落，美元則受避險需求與高利率預期支撐上行。",
+      "safe_haven_dollar": "股市拋售引發市場對美元流動性的避險需求，推升美元指數至106.95。",
+      "liquidity_demand": "美股大跌促使資金轉向美元現金與流動性資產。",
+      "other_currency_weakness": "非美貨幣普遍受壓，台幣貶值至33.04。",
+      "us_relative_growth_or_policy": "聯準會高利率維持更久甚至討論升息的預期，維持美元利差優勢。",
+      "dominant_force": "風險規避產生的流動性需求與鷹派政策預期雙重支撐",
+      "judgment": "美元未隨美債殖利率回落而走弱，反而受惠於股市去槓桿過程中的流動性避險買盤，呈現獨強格局。"
     },
     "gold_pricing": {
       "direction": "down",
-      "rate_or_real_rate_pressure": "10年期美債殖利率升至5.064%，大幅提升持有無孳息資產的機會成本與實質利率壓力。",
-      "dollar_effect": "美元指數強勢升至106.78，對以美元計價的黃金形成直接價格壓制。",
-      "safe_haven_demand": "避險買盤受制於高實質利率與強美元，未能推升金價。",
-      "central_bank_buying": "資料未提供央行買盤最新數據。",
-      "geopolitical_risk": "儘管地緣政治風險升溫，但其引發的避險效果完全被高利率與強美元所抵銷。",
-      "dominant_force": "美債殖利率破五與強勢美元對無孳息資產的雙重壓制。",
-      "judgment": "地緣避險支撐力道不足，金價在實質利率與美元壓制下走跌至3556美元。"
+      "rate_or_real_rate_pressure": "聯準會極度鷹派訊號維繫高實質利率環境，持續對黃金構成實質壓迫。",
+      "dollar_effect": "美元指數升至106.95，強勢美元直接壓制以美元計價的黃金。",
+      "safe_haven_demand": "股市拋售引發的避險資金優先流入公債與美元流動性，黃金避險功能被美元走強所遮蔽。",
+      "central_bank_buying": "待確認，每日摘要無相關數據。",
+      "geopolitical_risk": "待確認，每日摘要未提及新增地緣政治事件。",
+      "dominant_force": "強勢美元與高利率維持更久之預期",
+      "judgment": "黃金定價主要承壓於美元走強與鷹派政策預期，股市避險資金並未有效轉化為金價推升力道。"
     },
     "asia_fx_pricing": {
       "twd": {
-        "reaction": "逆勢偏強走升",
-        "consistent_with_dollar_pressure": "no",
-        "local_correction_factor": "本地資金流向或科技出口產業因素形成支撐，出現局部脫鉤分歧。",
-        "judgment": "台幣走勢未跟隨強美元承壓，顯示區域內部資金流或本地因素介入，傳導機制分歧尚待驗證。"
+        "reaction": "貶值，美元兌台幣走升至33.04",
+        "consistent_with_dollar_pressure": "yes",
+        "local_correction_factor": "美股重挫壓抑科技股與整體資產風險偏好，加劇台幣流出壓力。",
+        "judgment": "台幣走勢完全符合美元強勢與全球風險偏好降溫之傳導路徑。"
       },
       "jpy": {
-        "reaction": "承壓走貶，創官方干預後新低",
-        "consistent_with_dollar_pressure": "yes",
-        "local_correction_factor": "美日利差持續擴大，且日本自身政策修正預期尚未實質化。",
-        "judgment": "日圓走勢完全符合強美元與高美債殖利率的基準傳導路徑。"
+        "reaction": "逆勢走強",
+        "consistent_with_dollar_pressure": "no",
+        "local_correction_factor": "日本當局干預警戒與避險資金平倉需求。",
+        "judgment": "日圓受自身官方干預警戒及避險平倉驅動逆勢升值，修正了美元強勢的外部傳導壓力。"
       },
       "krw": {
-        "reaction": "資料未提供",
+        "reaction": "待確認",
         "consistent_with_dollar_pressure": "unclear",
-        "local_correction_factor": "資料不足",
-        "judgment": "缺乏資料，待後續驗證。"
+        "local_correction_factor": "每日摘要未提供韓圜具體數據。",
+        "judgment": "資料不足，無法精準評估韓圜今日定價邏輯。"
       }
     },
     "market_contradiction": {
-      "baseline_expectation": "地緣政治風險升溫通常會推升油價與黃金避險買盤，並促使資金流入公債壓低殖利率。",
-      "actual_reaction": "美債標售買氣貧乏導致殖利率衝高破5.064%，油價回落至78.75美元，黃金下挫至3556美元，亞幣中僅日圓破底而台幣逆勢偏強。",
-      "most_non_obvious_link": "地緣政治緊張情境下，黃金未漲反跌，且公債因供需失衡大幅賣壓而非發揮避險功能。",
-      "possible_explanation": "美債財政發債供需惡化引發的期限溢酬上升過於強烈，產生的高實質利率與強美元壓倒了地緣避險動能；台幣強勢則受到本地特定資金流抵銷。",
-      "is_correction_or_new_mainline": "offsetting_force",
-      "how_to_integrate_into_main_theme": "將油價與黃金回落視為「高實質利率與供需定價壓制通膨/避險敘事」的修正因子，主線確立為美債供需失衡驅動殖利率與美元強勢。",
+      "baseline_expectation": "聯準會會議紀錄顯示極度鷹派（甚至討論升息2碼），基準傳導應推升美債殖利率並帶動美元走強。",
+      "actual_reaction": "美元如預期受避險與利差支撐走強至106.95，但美債10年期殖利率卻從5.1%上方回落至5.056%。",
+      "most_non_obvious_link": "鷹派升息討論與美債殖利率下行的背離。",
+      "possible_explanation": "美股重挫引發跨資產風險規避，資金湧入長端公債鎖定高殖利率並避險，其買盤力道短線蓋過了鷹派政策對殖利率的推升效應。",
+      "is_correction_or_new_mainline": "correction_factor",
+      "how_to_integrate_into_main_theme": "將殖利率回落解釋為「鷹派政策引發股市賣壓後的次級避險修正」，說明高利率衝擊已開始顯現於風險資產，進而觸發債券避險買盤。",
       "presenter_story_angle": {
-        "opening_question": "當美國10年期公債殖利率突破5.06%，為什麼地緣局勢升溫卻無法推升黃金與原油？",
-        "normal_script": "按傳統避險劇本，地緣政治緊張應刺激原油與黃金大漲，並吸引避險資金湧入美債壓低殖利率。",
-        "where_it_breaks": "今日7年期美債標售買氣不佳，期限溢酬飆升將10年期殖利率推升至5.064%，強勢美元與高實質利率直接壓制了無孳息的金價與油價。",
-        "why_it_matters": "這代表當前市場定價完全由美債供給失衡與利率維持高檔主導，避險屬性暫時讓位於極端利差與流動性緊縮。",
-        "next_watch": "觀察後續美債標售買氣是否持續惡化、原油止跌點，以及日圓極端貶值是否引發當局實質干預。"
+        "opening_question": "聯準會會議紀錄都提到有官員考慮升息2碼了，為什麼10年期美債殖利率不升反降？",
+        "normal_script": "按照標準總經傳導，央行態度越鷹派，債券殖利率應該要越高、債券價格要下跌。",
+        "where_it_breaks": "然而今天美股大幅重挫，引發資金急流向公債避險，買債的避險力量短線壓過了鷹派政策的衝擊。",
+        "why_it_matters": "這反映市場對極度緊縮環境下的股市估值產生焦慮，轉向鎖定高殖利率美債，同時推升美元流動性需求。",
+        "next_watch": "觀察美股拋售是否進一步擴大引發信用緊縮，以及即將公布的就業與通膨硬數據能否支持央行維持極高利率。"
       }
     },
     "pricing_assessment": {
-      "dominant_market_force": "美債標售需求偏弱推升期限溢酬，引導10年期殖利率破5.064%並帶動美元指數走強至106.78。",
-      "offsetting_force": "原油期貨價格回落緩和通膨預期，台幣逆勢走強展現局部抗壓性。",
-      "most_non_obvious_signal": "地緣政治風險升溫下，黃金避險功能被高殖利率壓制而跌至3556美元，亞幣走勢呈現內部分歧。",
-      "market_question": "美債供給失衡帶來的殖利率飆升，是否會持續壓制商品與避險資產的表現？",
-      "one_sentence_takeaway": "今日市場由美債供需失衡與強美元主導，高殖利率成功壓制黃金避險需求與油價通膨預期。",
-      "next_watch": "美國後續長天期公債標售買氣、日本官方匯市干預可能性，以及原油價格是否重啟地緣溢價。"
+      "dominant_market_force": "聯準會極度鷹派紀要與美股重挫引發的跨資產避險潮",
+      "offsetting_force": "美債公債避險買盤壓低長端殖利率，原油價格回落緩和通膨壓力",
+      "most_non_obvious_signal": "美債殖利率在聯準會提及升息2碼的鷹派訊息下逆勢回落",
+      "market_question": "股市重挫帶來的避險買債需求，是否足以持續抵銷鷹派政策對長端殖利率的上行推力？",
+      "one_sentence_takeaway": "鷹派緊縮預期與股市避險激烈拉鋸，美元受流動性需求獨強，美債則逢避險買盤支撐殖利率小幅回落。",
+      "next_watch": "美股拋售是否進一步加劇，以及後續就業與通膨硬數據對鷹派政策的驗證。"
     }
   }
 }

@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-30T07:37:21+08:00",
-  "date": "2026-12-29",
+  "generated_at": "2026-12-31T07:35:19+08:00",
+  "date": "2026-12-30",
   "history_dates": [
+    "2026-12-30",
     "2026-12-29",
     "2026-12-28",
     "2026-12-24",
     "2026-12-23",
     "2026-12-22",
-    "2026-12-21",
-    "2026-12-18"
+    "2026-12-21"
   ],
   "source": "Apps Script dashboard_html_source",
-  "html_length": 1142969,
-  "index_html_length": 1155221,
+  "html_length": 1221898,
+  "index_html_length": 1234058,
   "ai_presenter": "daily_macro_podcast_v1_compact_ui_v7",
   "daily_audio": {
-    "generated_at": "2026-12-30T07:37:06+08:00",
-    "date": "2026-12-29",
-    "audio_file": "assets/audio/daily_ai_presenter_2026-12-29.mp3",
+    "generated_at": "2026-12-31T07:35:04+08:00",
+    "date": "2026-12-30",
+    "audio_file": "assets/audio/daily_ai_presenter_2026-12-30.mp3",
     "audio_exists": true,
     "audio_generated_this_run": true,
     "enabled": true,
@@ -25,7 +25,7 @@
     "rate": "-8%",
     "volume": "+0%",
     "pitch": "-5Hz",
-    "duration_seconds": 152.256,
+    "duration_seconds": 133.824,
     "attempts": [
       {
         "voice": "zh-TW-HsiaoChenNeural",

@@ -1,0 +1,64 @@
+{
+  "generated_at": "2026-12-31T07:34:13+08:00",
+  "source": "Google Sheets Today Daily Source",
+  "mode": "today_daily_source",
+  "data_status": "complete",
+  "daily_summary": {
+    "date": "2026-12-30",
+    "headline": "緊縮預期與避險需求拉鋸",
+    "executive_summary": "今日市場核心矛盾在於聯準會會議紀錄偏鷹甚至提及升息2碼，美債殖利率卻因美股重挫引發的避險公債買盤而小幅回落至5.056%。市場目前最重視利率高檔維持時間與股市回檔帶來的流動性衝擊，高利率預期疊加避險需求支撐美元走強，壓迫金價與多數亞洲貨幣。油價同步下行成為通膨預期的修正因子，整體跨資產傳導呈現部分連貫。",
+    "market_signals": [
+      "美債殖利率回落",
+      "美元避險走強",
+      "國際油價雙跌"
+    ],
+    "macro_chain": "[Fed鷹派紀要與股市避險] -> [US10Y避險買盤進駐壓低至5.056%] -> [DXY獲避險與利差雙重支撐走強至106.95] -> [黃金承壓回落、油價走跌緩和能源通膨、台幣貶值但日圓逆勢走強]",
+    "divergence": "今日關鍵背離在於「美債殖利率回落」與「美元指數上行」脫鉤。政策主線為聯準會鷹派紀要強化高利率維持更久預期，照理推升殖利率與美元；然而美股重挫引發避險資金湧入長端美債，形成壓低利率的修正因子，美元則受惠於避險流動性持續走高。此背離反映跨資產傳導僅部分連貫，後續美股拋售是否擴大為全面信用緊縮仍待觀察。",
+    "market_snapshot": "WTI｜77.43｜下行｜油價下行，可能緩和能源通膨壓力；若由需求疲弱造成，亦需視為成長降溫訊號。\nUS10Y｜5.056%｜下行｜長端利率受股市拋售引發的避險公債買盤壓抑，成為政策緊縮主線下的修正因子。\nDXY｜106.95｜上行｜美元強勢反映高利率維持更久預期與流動性避險需求，對亞洲貨幣構成顯著壓力。",
+    "news_evidence": [
+      "聯準會會議紀錄釋出強烈鷹派訊號，甚至有官員曾考慮升息2碼，強化市場對高利率維持更久的預期。",
+      "美股重挫與死亡交叉疑慮促使避險資金湧入公債，壓抑美國10年期公債殖利率盤中自5.1%上方回落至5.056%。",
+      "美元指數受鷹派政策與流動性避險需求支撐升至106.95，帶動美元兌台幣走升至33.04，但日圓因干預警戒與避險平倉逆勢偏強。",
+      "WTI與Brent原油期貨同步走跌，能源通膨壓力邊際減緩，成為修正綜合通膨預期的並行訊號。"
+    ],
+    "watchpoints": [
+      "美股回檔是否引發更大規模去槓桿與流動性擠壓，加劇長端公債避險買盤。",
+      "即將公布的就業與通膨硬數據，驗證實質經濟是否支持聯準會維持極度鷹派立場。",
+      "原油價格跌勢若持續擴大，是否進一步削弱整體通膨預期並加速殖利率下行。"
+    ],
+    "visual_note": {
+      "title": "鷹派紀要遇避險公債買盤，股債匯跨資產傳導拉鋸",
+      "file_id": "11fsv-zCpaN7hLTOIXEad70UsKxGF7GCS",
+      "url": "https://drive.google.com/file/d/11fsv-zCpaN7hLTOIXEad70UsKxGF7GCS/view?usp=drivesdk",
+      "model": "gemini-3.1-flash-image"
+    },
+    "news_narrative": {
+      "title": "高利率維持更久與避險需求拉鋸",
+      "support_level": "中",
+      "cards": [
+        {
+          "label": "驗證結果",
+          "text": "部分支持"
+        },
+        {
+          "label": "摘要",
+          "text": "今日核心矛盾在於Fed會議紀要偏鷹甚至提及升息2碼，美債殖利率卻小幅下行。主導因子為高利率維持更久預期支撐美元指數偏強，並壓迫亞洲貨幣與金價回落。然而美股重挫與死亡交叉引發避險情緒，促使公債買盤進場成為壓低利率的修正因子，使跨資產傳導呈現部分連貫。"
+        },
+        {
+          "label": "支持新聞",
+          "text": "1. 新聞重點：聯準會會議紀錄釋出強烈鷹派訊號，顯示有官員曾考慮升息2碼，強化市場對高利率維持更久與流動性緊縮的擔憂。\n2. 市場影響：推高美元指數並直接拖累黃金下行，同時對新興市場與亞洲貨幣形成顯著匯率貶值壓力。\n3. 驗證結論：資產走勢部分支持政策緊縮主線，美元走強及台幣、韓元走弱均吻合，唯美債殖利率下行反映美股拋售下的避險修正因子。"
+        },
+        {
+          "label": "異常訊號",
+          "text": "1. 美國10年期公債殖利率下行與Fed鷹派論調出現分歧：新聞顯示殖利率一度衝破5.1%，但收盤回落至5.056%，主因美股失守整數關卡、避險買盤進駐公債市場，形成短線反向壓力。\n2. 美元指數偏強與美債殖利率回落脫鉤：美元上行並非由美債利差擴大驅動，而是由會議紀錄的緊縮預期疊加美股重挫引發的美元避險流動性需求主導。\n3. 日圓逆勢走強：在美元指數走強、韓元與台幣同步偏弱的背景下，美元兌日圓不升反降，反映市場對日本官方干預水平保持高度警惕與避險平倉效應。"
+        },
+        {
+          "label": "觀察重點",
+          "text": "1. 關注後續美股是否持續重挫觸發更廣泛的金融流動性緊縮，導致美債避險買盤進一步壓低殖利率。\n2. 留意即將公布的就業數據與通膨硬指標，觀察實質經濟走勢是否支持Fed維持強硬立場。\n3. 追蹤日本官方對日圓匯率的實質干預動向，防範日圓大幅反彈引發的全球套利交易平倉壓力。\n4. 觀察國際油價在雙雙回落後是否進一步削弱整體通膨預期，提供殖利率反轉下行的持續動力。"
+        }
+      ],
+      "news_links_json": "[\n  {\n    \"rank\": 1,\n    \"theme\": \"FX｜Dollar / FX / 美元與匯率\",\n    \"source\": \"鉅亨網\",\n    \"title\": \"〈紐約匯市〉美元維持漲勢 Fed會議紀錄釋鷹派訊號 - 鉅亨網\",\n    \"url\": \"https://news.google.com/rss/articles/CBMiT0FVX3lxTE5rVTRxSDRtcVFjNXk5ekFlMk9fRHM1TzVnTUJkX0JreHNTajdOZ214RzRJdXlwSXZhYUhpYVBiazNwMjRFSFJEcTlVSDdRcW8?oc=5\",\n    \"published_at\": \"Wed, 30 Dec 2026 21:46:55 GMT\",\n    \"score\": 118.6,\n    \"matched_keywords\": \"聯準會政策:fed | 美元與亞洲匯率:dollar | 變數:DOLLAR_FX | 類型:DATA | 來源角色:CNYES_MACRO\"\n  },\n  {\n    \"rank\": 2,\n    \"theme\": \"Fed Policy｜Fed / 聯準會\",\n    \"source\": \"鉅亨網\",\n    \"title\": \"〈美股盤後〉Fed會議紀錄曝鷹訊！道瓊跌近500點失守5萬點大關 輝達挫逾2% - 鉅亨網\",\n    \"url\": \"https://news.google.com/rss/articles/CBMiT0FVX3lxTFBiQlFXMlJfZFZCaVlBNFFqNHNnQ1F5N3lPM3FtS2VfQjRXRnRrTlNMTnJPSkhKZnJkT1pBLU5IYVNDZlVwQWpnT1laXzZuTUE?oc=5\",\n    \"published_at\": \"Wed, 30 Dec 2026 21:57:32 GMT\",\n    \"score\": 116.4,\n    \"matched_keywords\": \"聯準會政策:fed | 變數:FED | 類型:DATA | 來源角色:CNYES_MACRO\"\n  },\n  {\n    \"rank\": 3,\n    \"theme\": \"Rates｜Treasury Yields / 美債殖利率\",\n    \"source\": \"鉅亨網\",\n    \"title\": \"標普500出現逾一年首見死亡交叉！美債殖利率衝破5.1%、AI股遭拋售 - 鉅亨網\",\n    \"url\": \"https://news.google.com/rss/articles/CBMiT0FVX3lxTE5KUUY5T09rcWZwWHdleTFybDI5MjZ1Qkp5T3VJRE5hOFptZkhHbGNlVXRFT3ktSEVCWGx5bEdHR0syd1Utdlo4dlNiNDlRbUk?oc=5\",\n    \"published_at\": \"Wed, 30 Dec 2026 07:40:04 GMT\",\n    \"score\": 115,\n    \"matched_keywords\": \"美債殖利率:treasury/yield/yields | 變數:TREASURY_YIELDS | 類型:DATA | 來源角色:CNYES_MACRO\"\n  },\n  {\n    \"rank\": 4,\n    \"theme\": \"Fed Policy｜Fed / 聯準會\",\n    \"source\": \"鉅亨網\",\n    \"title\": \"升息1碼還不夠？Fed會議紀要曝兩官員曾考慮升2碼 四大重點一次看 - 鉅亨網\",\n    \"url\": \"https://news.google.com/rss/articles/CBMiT0FVX3lxTFB5ckxLbC02Mm1tZmpGdmJRcURmWVcxSEF0eVpQSjYwTVZRaThiMVhaeEhzekV1djJLWFhKOXdwenpVcHBQQnpETDJIcmFIR3c?oc=5\",\n    \"published_at\": \"Wed, 30 Dec 2026 19:25:58 GMT\",\n    \"score\": 114.4,\n    \"matched_keywords\": \"聯準會政策:fed | 變數:FED | 類型:DATA | 來源角色:CNYES_MACRO\"\n  },\n  {\n    \"rank\": 5,\n    \"theme\": \"FX｜Dollar / FX / 美元與匯率\",\n    \"source\": \"鉅亨網\",\n    \"title\": \"人民幣兌美元中間價突破6.7關卡 創逾4年新高 - 鉅亨網\",\n    \"url\": \"https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ROG1HRURYWHRCSkMzSHFFX2d5MWJ1emNETzI2LV81UzJqUWx4MEF5VUFYdXg5bDZSSmlSVC1ZQUxtSG0xbjFQVE1hYWJ1Z00?oc=5\",\n    \"published_at\": \"Wed, 30 Dec 2026 06:20:04 GMT\",\n    \"score\": 109.6,\n    \"matched_keywords\": \"美元與亞洲匯率:dollar | 變數:DOLLAR_FX | 類型:DATA | 來源角色:CNYES_MACRO\"\n  },\n  {\n    \"rank\": 6,\n    \"theme\": \"FX｜Dollar / FX / 美元與匯率\",\n    \"source\": \"鉅亨網\",\n    \"title\": \"【遠東商銀】日圓近干預水平，市場保持警惕 - 鉅亨網\",\n    \"url\": \"https://news.google.com/rss/articles/CBMiT0FVX3lxTE5MMzFYd29ZZW5sWGVjSi02dVNvdFVYZ0t6QVJrUWNhQjQzdmNWOVU2S0NNa3oxR0xGWHpjckJpcElYc1pkWktiajV2dWlEWDQ?oc=5\",\n    \"published_at\": \"Wed, 30 Dec 2026 01:12:35 GMT\",\n    \"score\": 109.6,\n    \"matched_keywords\": \"美元與亞洲匯率:dollar | 變數:DOLLAR_FX | 類型:DATA | 來源角色:CNYES_MACRO\"\n  },\n  {\n    \"rank\": 7,\n    \"theme\": \"Fed Policy｜Fed / 聯準會\",\n    \"source\": \"MarketWatch\",\n    \"title\": \"AQM | Aquitaine Metals Corp. Annual Balance Sheet - MarketWatch\",\n    \"url\": \"https://news.google.com/rss/articles/CBMikAFBVV95cUxQV0tyM2Roai1yQVprOE5QMHFyOVg1V2ZIVmp5YnM0UTlxaXFMT0xWMmhZSl90aW1nek9xclpOQms2S1dIYk9sYXhqcUJVZkFfNGQ0VnhmMG1odU1LUGZmV1ZEejlLaktJWE9GSjZhc3psb0VtQzh3eE9Ob0o4RkZza1NkTWdpLTMwY1lIdDJDWjY?oc=5\",\n    \"published_at\": \"Wed, 30 Dec 2026 19:55:49 GMT\",\n    \"score\": 109.4,\n    \"matched_keywords\": \"聯準會政策:fed | 變數:FED | 類型:REACTION | 來源角色:MARKET_REACTION\"\n  },\n  {\n    \"rank\": 8,\n    \"theme\": \"FX｜Dollar / FX / 美元與匯率\",\n    \"source\": \"鉅亨網\",\n    \"title\": \"〈紐約匯市〉美元升至22個月高點 Fed會議紀錄公布在即 - 鉅亨網\",\n    \"url\": \"https://news.google.com/rss/articles/CBMiT0FVX3lxTE1QZTk2Q1V6ak9kMkNfOVBLWkIxWE1XUW9rNWtoVEhSV3FSZFc5Z2N0M0J4TDFVRk9NLWludDVjYzhBMHpUNnpmbFYxS1RQUlE?oc=5\",\n    \"published_at\": \"Tue, 29 Dec 2026 21:37:16 GMT\",\n    \"score\": 108.6,\n    \"matched_keywords\": \"聯準會政策:fed | 美元與亞洲匯率:dollar | 變數:DOLLAR_FX | 類型:DATA | 來源角色:CNYES_MACRO\"\n  }\n]"
+    },
+    "raw_daily_summary_package": "日期：2026-12-30\n今日主線：緊縮預期與避險需求拉鋸\n\nExecutive Summary：\n今日市場核心矛盾在於聯準會會議紀錄偏鷹甚至提及升息2碼，美債殖利率卻因美股重挫引發的避險公債買盤而小幅回落至5.056%。市場目前最重視利率高檔維持時間與股市回檔帶來的流動性衝擊，高利率預期疊加避險需求支撐美元走強，壓迫金價與多數亞洲貨幣。油價同步下行成為通膨預期的修正因子，整體跨資產傳導呈現部分連貫。\n\n今日核心訊號：\n- 美債殖利率回落\n- 美元避險走強\n- 國際油價雙跌\n\n核心資產重點：\nWTI｜77.43｜下行｜油價下行，可能緩和能源通膨壓力；若由需求疲弱造成，亦需視為成長降溫訊號。\nUS10Y｜5.056%｜下行｜長端利率受股市拋售引發的避險公債買盤壓抑，成為政策緊縮主線下的修正因子。\nDXY｜106.95｜上行｜美元強勢反映高利率維持更久預期與流動性避險需求，對亞洲貨幣構成顯著壓力。\n\n矛盾 / 背離：\n今日關鍵背離在於「美債殖利率回落」與「美元指數上行」脫鉤。政策主線為聯準會鷹派紀要強化高利率維持更久預期，照理推升殖利率與美元；然而美股重挫引發避險資金湧入長端美債，形成壓低利率的修正因子，美元則受惠於避險流動性持續走高。此背離反映跨資產傳導僅部分連貫，後續美股拋售是否擴大為全面信用緊縮仍待觀察。\n\n總經傳導鏈：\n[Fed鷹派紀要與股市避險] -> [US10Y避險買盤進駐壓低至5.056%] -> [DXY獲避險與利差雙重支撐走強至106.95] -> [黃金承壓回落、油價走跌緩和能源通膨、台幣貶值但日圓逆勢走強]\n\n新聞佐證：\n- 聯準會會議紀錄釋出強烈鷹派訊號，甚至有官員曾考慮升息2碼，強化市場對高利率維持更久的預期。\n- 美股重挫與死亡交叉疑慮促使避險資金湧入公債，壓抑美國10年期公債殖利率盤中自5.1%上方回落至5.056%。\n- 美元指數受鷹派政策與流動性避險需求支撐升至106.95，帶動美元兌台幣走升至33.04，但日圓因干預警戒與避險平倉逆勢偏強。\n- WTI與Brent原油期貨同步走跌，能源通膨壓力邊際減緩，成為修正綜合通膨預期的並行訊號。\n\n待觀察問題：\n- 美股回檔是否引發更大規模去槓桿與流動性擠壓，加劇長端公債避險買盤。\n- 即將公布的就業與通膨硬數據，驗證實質經濟是否支持聯準會維持極度鷹派立場。\n- 原油價格跌勢若持續擴大，是否進一步削弱整體通膨預期並加速殖利率下行。"
+  }
+}

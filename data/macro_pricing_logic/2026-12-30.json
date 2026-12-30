@@ -1,0 +1,162 @@
+{
+  "generated_at": "2026-12-31T07:35:19+08:00",
+  "date": "2026-12-30",
+  "mode": "macro_pricing_logic_v4",
+  "logic": {
+    "pricing_context": {
+      "market_was_pricing": "市場先前持續消化聯準會維持緊縮與高利率環境的基準情境。",
+      "new_information": "聯準會會議紀錄顯示部分官員曾考慮升息2碼，政策立場極度鷹派；同時美股重挫引發避險資金湧入長端公債，原油價格雙雙走跌。",
+      "pricing_question": "在聯準會極度鷹派的訊號下，美股拋售引發的避險買債能否持續壓制高利率帶來的殖利率上行壓力？"
+    },
+    "input_material_mapping": {
+      "inflation_materials": [
+        "WTI原油走跌至77.43美元，Brent原油同步下行",
+        "聯準會會議紀錄顯示部分官員曾考慮升息2碼，釋出強烈鷹派防範通膨訊號"
+      ],
+      "rate_materials": [
+        "聯準會會議紀錄釋出極度鷹派訊號",
+        "美股重挫與死亡交叉疑慮促使避險資金湧入公債",
+        "美國10年期公債殖利率自5.1%上方回落至5.056%"
+      ],
+      "dollar_materials": [
+        "美元指數上行至106.95",
+        "美股拋售引發流動性避險需求",
+        "高利率維持更久預期提供利差支撐"
+      ],
+      "gold_materials": [
+        "高利率預期與強勢美元壓迫金價回落"
+      ],
+      "asia_fx_materials": [
+        "美元兌台幣走升至33.04",
+        "日圓受干預警戒與避險平倉影響逆勢走強",
+        "韓圜資料不足"
+      ],
+      "mapping_summary": "鷹派政策會議紀錄與股市避險資金交織，帶動美債殖利率回落與美元獨強，大宗商品及台幣承壓，日圓則受自身干預警戒影響出現背離。"
+    },
+    "inflation_expectation": {
+      "energy": {
+        "direction": "down",
+        "importance": "medium",
+        "evidence": [
+          "WTI原油走跌至77.43美元，與Brent同步下行"
+        ],
+        "judgment": "油價下跌緩和能源通膨壓力，為綜合通膨預期提供邊際修正力量。"
+      },
+      "supply_chain": {
+        "direction": "unclear",
+        "importance": "low",
+        "evidence": [],
+        "judgment": "每日摘要未提供供應鏈或運價相關新聞與數據。"
+      },
+      "price_data": {
+        "direction": "unclear",
+        "importance": "low",
+        "evidence": [],
+        "judgment": "每日摘要未提供最新CPI、PPI或PCE等物價數據。"
+      },
+      "demand": {
+        "direction": "down",
+        "importance": "medium",
+        "evidence": [
+          "美股重挫反映市場對經濟成長或流動性的隱憂"
+        ],
+        "judgment": "股市拋售隱含對實體需求放緩的擔憂，間接抑制需求端通膨預期。"
+      },
+      "labor_market": {
+        "direction": "unclear",
+        "importance": "low",
+        "evidence": [],
+        "judgment": "每日摘要未提供最新就業市場數據。"
+      },
+      "policy_expectation": {
+        "direction": "up",
+        "importance": "high",
+        "evidence": [
+          "聯準會會議紀錄顯示部分官員曾考慮升息2碼"
+        ],
+        "judgment": "央行極度鷹派態度強化市場對通膨防禦與持續緊縮的政策預期。"
+      },
+      "summary": {
+        "overall_direction": "mixed",
+        "strength": "medium",
+        "dominant_force": "聯準會會議紀錄顯示的極度鷹派立場推升政策緊縮預期",
+        "offsetting_force": "國際油價下行與股市重挫對需求端通膨形成壓制",
+        "judgment": "政策端極度鷹派拉高通膨警戒度，但能源價格走弱與成長疑慮形成抵銷力量，使總體通膨預期呈現分歧。"
+      }
+    },
+    "rate_pricing": {
+      "direction": "down",
+      "link_with_inflation_expectation": "利率走勢與政策端的通膨警戒方向背離，顯示利率定價受自身避險因子主導。",
+      "fed_policy_signal": "會議紀錄釋出強烈鷹派訊號，甚至提及升息2碼可能性，理論上推升利率。",
+      "treasury_supply_demand": "美股重挫觸發資金大量流入長端公債避險，公債買盤顯著增加。",
+      "term_premium": "待確認，每日摘要無直接數據。",
+      "safe_haven_bond_buying": "美股重挫與死亡交叉疑慮促使避險資金湧入，壓抑10年期美債殖利率自5.1%上方回落至5.056%。",
+      "growth_concern_or_cut_expectation": "股市重挫帶來的避險需求與對資產價格修正的焦慮，主導了長端殖利率的下行。",
+      "dominant_force": "股市重挫引發的公債避險買盤",
+      "judgment": "儘管聯準會政策訊號極度鷹派，美股大跌帶來的避險買盤成為長端利率的強烈修正因子，壓低10年期美債殖利率。"
+    },
+    "dollar_pricing": {
+      "direction": "up",
+      "link_with_rates": "美元與美債殖利率出現背離；殖利率因避險買盤回落，美元則受避險需求與高利率預期支撐上行。",
+      "safe_haven_dollar": "股市拋售引發市場對美元流動性的避險需求，推升美元指數至106.95。",
+      "liquidity_demand": "美股大跌促使資金轉向美元現金與流動性資產。",
+      "other_currency_weakness": "非美貨幣普遍受壓，台幣貶值至33.04。",
+      "us_relative_growth_or_policy": "聯準會高利率維持更久甚至討論升息的預期，維持美元利差優勢。",
+      "dominant_force": "風險規避產生的流動性需求與鷹派政策預期雙重支撐",
+      "judgment": "美元未隨美債殖利率回落而走弱，反而受惠於股市去槓桿過程中的流動性避險買盤，呈現獨強格局。"
+    },
+    "gold_pricing": {
+      "direction": "down",
+      "rate_or_real_rate_pressure": "聯準會極度鷹派訊號維繫高實質利率環境，持續對黃金構成實質壓迫。",
+      "dollar_effect": "美元指數升至106.95，強勢美元直接壓制以美元計價的黃金。",
+      "safe_haven_demand": "股市拋售引發的避險資金優先流入公債與美元流動性，黃金避險功能被美元走強所遮蔽。",
+      "central_bank_buying": "待確認，每日摘要無相關數據。",
+      "geopolitical_risk": "待確認，每日摘要未提及新增地緣政治事件。",
+      "dominant_force": "強勢美元與高利率維持更久之預期",
+      "judgment": "黃金定價主要承壓於美元走強與鷹派政策預期，股市避險資金並未有效轉化為金價推升力道。"
+    },
+    "asia_fx_pricing": {
+      "twd": {
+        "reaction": "貶值，美元兌台幣走升至33.04",
+        "consistent_with_dollar_pressure": "yes",
+        "local_correction_factor": "美股重挫壓抑科技股與整體資產風險偏好，加劇台幣流出壓力。",
+        "judgment": "台幣走勢完全符合美元強勢與全球風險偏好降溫之傳導路徑。"
+      },
+      "jpy": {
+        "reaction": "逆勢走強",
+        "consistent_with_dollar_pressure": "no",
+        "local_correction_factor": "日本當局干預警戒與避險資金平倉需求。",
+        "judgment": "日圓受自身官方干預警戒及避險平倉驅動逆勢升值，修正了美元強勢的外部傳導壓力。"
+      },
+      "krw": {
+        "reaction": "待確認",
+        "consistent_with_dollar_pressure": "unclear",
+        "local_correction_factor": "每日摘要未提供韓圜具體數據。",
+        "judgment": "資料不足，無法精準評估韓圜今日定價邏輯。"
+      }
+    },
+    "market_contradiction": {
+      "baseline_expectation": "聯準會會議紀錄顯示極度鷹派（甚至討論升息2碼），基準傳導應推升美債殖利率並帶動美元走強。",
+      "actual_reaction": "美元如預期受避險與利差支撐走強至106.95，但美債10年期殖利率卻從5.1%上方回落至5.056%。",
+      "most_non_obvious_link": "鷹派升息討論與美債殖利率下行的背離。",
+      "possible_explanation": "美股重挫引發跨資產風險規避，資金湧入長端公債鎖定高殖利率並避險，其買盤力道短線蓋過了鷹派政策對殖利率的推升效應。",
+      "is_correction_or_new_mainline": "correction_factor",
+      "how_to_integrate_into_main_theme": "將殖利率回落解釋為「鷹派政策引發股市賣壓後的次級避險修正」，說明高利率衝擊已開始顯現於風險資產，進而觸發債券避險買盤。",
+      "presenter_story_angle": {
+        "opening_question": "聯準會會議紀錄都提到有官員考慮升息2碼了，為什麼10年期美債殖利率不升反降？",
+        "normal_script": "按照標準總經傳導，央行態度越鷹派，債券殖利率應該要越高、債券價格要下跌。",
+        "where_it_breaks": "然而今天美股大幅重挫，引發資金急流向公債避險，買債的避險力量短線壓過了鷹派政策的衝擊。",
+        "why_it_matters": "這反映市場對極度緊縮環境下的股市估值產生焦慮，轉向鎖定高殖利率美債，同時推升美元流動性需求。",
+        "next_watch": "觀察美股拋售是否進一步擴大引發信用緊縮，以及即將公布的就業與通膨硬數據能否支持央行維持極高利率。"
+      }
+    },
+    "pricing_assessment": {
+      "dominant_market_force": "聯準會極度鷹派紀要與美股重挫引發的跨資產避險潮",
+      "offsetting_force": "美債公債避險買盤壓低長端殖利率，原油價格回落緩和通膨壓力",
+      "most_non_obvious_signal": "美債殖利率在聯準會提及升息2碼的鷹派訊息下逆勢回落",
+      "market_question": "股市重挫帶來的避險買債需求，是否足以持續抵銷鷹派政策對長端殖利率的上行推力？",
+      "one_sentence_takeaway": "鷹派緊縮預期與股市避險激烈拉鋸，美元受流動性需求獨強，美債則逢避險買盤支撐殖利率小幅回落。",
+      "next_watch": "美股拋售是否進一步加劇，以及後續就業與通膨硬數據對鷹派政策的驗證。"
+    }
+  }
+}
