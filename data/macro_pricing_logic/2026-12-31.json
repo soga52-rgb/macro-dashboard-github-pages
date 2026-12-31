@@ -1,0 +1,169 @@
+{
+  "generated_at": "2027-01-01T07:39:27+08:00",
+  "date": "2026-12-31",
+  "mode": "macro_pricing_logic_v4",
+  "logic": {
+    "pricing_context": {
+      "market_was_pricing": "市場先前主要關注聯準會降息時程與就業市場降溫速度。",
+      "new_information": "聯準會12月會議紀要顯現強烈偏鷹與通膨擔憂、初領失業金降至18.8萬人展現就業韌性、WTI原油升至80.64美元且Brent升至90.26美元、中東地緣政治疑慮升溫。",
+      "pricing_question": "聯準會偏鷹立場與就業韌性推升的美債殖利率與美元，是否會受到油價上漲及地緣風險帶動的避險買盤所修正？"
+    },
+    "input_material_mapping": {
+      "inflation_materials": [
+        "WTI原油升至80.64美元、Brent原油升至90.26美元",
+        "聯準會12月會議紀要顯示強烈通膨擔憂",
+        "初領失業金人數降至18.8萬人低於預期（勞動市場韌性）",
+        "中東地緣政治風險"
+      ],
+      "rate_materials": [
+        "聯準會12月會議紀要強烈偏向更多升息與通膨擔憂",
+        "初領失業金降至18.8萬人延後降息定價",
+        "美國10年期公債殖利率突破5.20%心理關卡"
+      ],
+      "dollar_materials": [
+        "美債10年期殖利率升至5.20%維持利差優勢",
+        "美元指數攀升至107.46高檔",
+        "美國就業市場與經濟展現相對韌性"
+      ],
+      "gold_materials": [
+        "金價逆勢同步走高",
+        "中東地緣政治風險與避險需求",
+        "油價走高引發的綜合通膨預期"
+      ],
+      "asia_fx_materials": [
+        "日圓貶至162.75",
+        "台幣貶至33.12",
+        "美元走強對亞幣形成顯著匯率回貶壓力"
+      ],
+      "mapping_summary": "今日素材顯示，強勁就業與鷹派紀要共同推升美債殖利率與美元；同時能源價格與地緣政治推高通膨預期與避險需求，引發黃金逆勢上漲與亞幣承壓。"
+    },
+    "inflation_expectation": {
+      "energy": {
+        "direction": "up",
+        "importance": "high",
+        "evidence": [
+          "WTI原油升至80.64美元",
+          "Brent原油升至90.26美元"
+        ],
+        "judgment": "油價顯著走升，增添能源成本壓力與短期通膨預期的上行動能。"
+      },
+      "supply_chain": {
+        "direction": "mixed",
+        "importance": "medium",
+        "evidence": [
+          "提及中東地緣政治風險"
+        ],
+        "judgment": "地緣風險增添潛在供給端瓶頸疑慮，惟缺實質運價數據，影響尚待觀察。"
+      },
+      "price_data": {
+        "direction": "unclear",
+        "importance": "low",
+        "evidence": [],
+        "judgment": "本日無最新CPI/PPI等硬數據公布，方向尚待確認。"
+      },
+      "demand": {
+        "direction": "unclear",
+        "importance": "low",
+        "evidence": [],
+        "judgment": "日報素材未提供PMI或零售銷售等需求端新數據。"
+      },
+      "labor_market": {
+        "direction": "up",
+        "importance": "high",
+        "evidence": [
+          "初領失業金人數降至18.8萬人低於預期"
+        ],
+        "judgment": "就業市場韌性仍存，勞動需求穩健有助於支撐薪資與服務端通膨預期。"
+      },
+      "policy_expectation": {
+        "direction": "up",
+        "importance": "high",
+        "evidence": [
+          "聯準會12月會議紀要顯示強烈偏向更多升息與通膨擔憂"
+        ],
+        "judgment": "央行偏鷹態度強化市場對通膨黏性與政策緊縮持續的時間預期。"
+      },
+      "summary": {
+        "overall_direction": "up",
+        "strength": "strong",
+        "dominant_force": "油價上行與強勁就業數據共同驅動通膨預期增溫。",
+        "offsetting_force": "缺乏實質CPI/PPI硬數據支撐。",
+        "judgment": "能源與就業端訊號共振，帶動通膨預期短期向上修正。"
+      }
+    },
+    "rate_pricing": {
+      "direction": "up",
+      "link_with_inflation_expectation": "同向。油價上漲與Fed通膨擔憂推高通膨預期，市場隨之延後降息預期並定價高利率維持更久，推升長端殖利率。",
+      "fed_policy_signal": "12月會議紀要強烈偏向升息與通膨擔憂，釋出緊縮政策延長訊號。",
+      "treasury_supply_demand": "資料未提及具體標債或公債供需狀況。",
+      "term_premium": "殖利率突破5.2%心理關卡，反映市場對長期利率不確定性重新要求較高風險補償。",
+      "safe_haven_bond_buying": "地緣政治避險未顯著轉化為買債需求，利率受偏鷹政策與通膨預期主導上行。",
+      "growth_concern_or_cut_expectation": "初領失業金降至18.8萬人顯示經濟與就業韌性，削弱成長放緩與近期降息的定價。",
+      "dominant_force": "聯準會偏鷹紀要與就業數據韌性推升的高利率維持更久（Higher for Longer）定價。",
+      "judgment": "美債10年期殖利率突破5.20%，強勢反映利率定價受鷹派政策與經濟韌性主導。"
+    },
+    "dollar_pricing": {
+      "direction": "up",
+      "link_with_rates": "同向。美債殖利率衝高至5.20%擴大與其他主要經濟體利差，支撐美元買盤。",
+      "safe_haven_dollar": "中東地緣政治疑慮潛在增添美元的避險流動性需求。",
+      "liquidity_demand": "偏鷹政策預期下，市場資金維持對美利差與美元流動性的偏好。",
+      "other_currency_weakness": "亞幣如日圓與台幣普遍承壓走貶，相對強化美元偏強地位。",
+      "us_relative_growth_or_policy": "美國就業市場展現強勁韌性，相對經濟表現支撐美元走勢。",
+      "dominant_force": "美債殖利率上行與美國經濟相對韌性所帶來的利差吸引力。",
+      "judgment": "美元指數升至107.46高檔，主要由利差優勢與高利率定價所主導。"
+    },
+    "gold_pricing": {
+      "direction": "up",
+      "rate_or_real_rate_pressure": "美債殖利率升至5.20%本應形成機會成本壓力，但本日金價未受壓制。",
+      "dollar_effect": "美元指數升至107.46，常規負相關傳導機制被修正因子掩蓋。",
+      "safe_haven_demand": "中東地緣政治風險升溫，顯著引發避險資金流入黃金。",
+      "central_bank_buying": "資料未提及央行買盤最新數據。",
+      "geopolitical_risk": "中東地緣政治風險疊加油價上漲帶來的抗通膨需求，提供金價強勁支撐。",
+      "dominant_force": "地緣政治疑慮引發的避險需求與油價走高帶來的綜合通膨保值需求。",
+      "judgment": "黃金脫離常規美債殖利率與美元壓制逆勢走高，成為今日市場最顯著的避險修正因子。"
+    },
+    "asia_fx_pricing": {
+      "twd": {
+        "reaction": "貶值至33.12",
+        "consistent_with_dollar_pressure": "yes",
+        "local_correction_factor": "無顯著本地修正因子，主要承受美元走強與美債殖利率上行的回貶壓力。",
+        "judgment": "台幣匯率順應美元偏強態勢而承壓走貶。"
+      },
+      "jpy": {
+        "reaction": "貶值至162.75",
+        "consistent_with_dollar_pressure": "yes",
+        "local_correction_factor": "美日利差擴大壓力持續壓制日圓走勢。",
+        "judgment": "美債殖利率突破5.2%加劇利差劣勢，壓迫日圓貶至162.75。"
+      },
+      "krw": {
+        "reaction": "待確認",
+        "consistent_with_dollar_pressure": "unclear",
+        "local_correction_factor": "日報素材未提供韓圜相關數據。",
+        "judgment": "資料不足，韓圜反應尚待確認。"
+      }
+    },
+    "market_contradiction": {
+      "baseline_expectation": "依照固定基準路徑，當美債殖利率突破5.20%且美元指數升至107.46時，不具備利息收益的黃金應承受顯著下行壓力。",
+      "actual_reaction": "黃金未受高殖利率與強勢美元壓制，反而逆勢同步走高。",
+      "most_non_obvious_link": "美債殖利率與美元走高之際，黃金逆勢上漲。",
+      "possible_explanation": "中東地緣政治疑慮升溫引發實質避險需求，且原油價格上行強化了通膨預期，使黃金的「避險/抗通膨屬性」壓過了「高利率機會成本」的壓抑力量。",
+      "is_correction_or_new_mainline": "correction_factor",
+      "how_to_integrate_into_main_theme": "將高利率維持更久視為主要定價主線（驅動債券、美元與亞幣），黃金走強則定性為地緣與通膨風險並存下的修正因子，避免敘事自我矛盾。",
+      "presenter_story_angle": {
+        "opening_question": "當美債殖利率衝上5.2%、美元指數攀至107.46時，為什麼黃金沒有被高利率壓垮，反而逆勢大漲？",
+        "normal_script": "聯準會偏鷹紀要與降至18.8萬人的初領失業金數據，讓市場大舉定價高利率維持更久，美債殖利率與美元雙雙衝高，亞幣全面承壓。",
+        "where_it_breaks": "常理下應受利息成本打壓的黃金，今天卻擺脫了殖利率與美元的枷鎖，逆勢同步走高。",
+        "why_it_matters": "這代表市場在定價緊縮政策的同時，地緣政治風險與破80美元的油價已經引發了第二重避險與通膨保值需求。",
+        "next_watch": "關注即將公佈的非農就業報告與CPI硬數據，驗證通膨預期反彈是否獲得實質數據支持。"
+      }
+    },
+    "pricing_assessment": {
+      "dominant_market_force": "聯準會偏鷹政策紀要與就業市場韌性推動的「高利率維持更久」主軸。",
+      "offsetting_force": "地緣政治風險與能源價格上行帶來的黃金避險買盤與通膨預期修正。",
+      "most_non_obvious_signal": "美債殖利率與美元指數強勢創高的同時，金價出現逆勢同步上漲的背離現象。",
+      "market_question": "高利率對風險資產與亞幣的壓制，是否會進一步演變為地緣政治與通膨回升共振的全面避險？",
+      "one_sentence_takeaway": "市場當前由鷹派高利率定價主導美債與美元，但地緣政治與油價引發的黃金避險買盤正形成顯著的修正因子。",
+      "next_watch": "即將公布的非農就業報告、失業率、最新CPI/PPI通膨硬數據，以及中東地緣與原油續漲動能。"
+    }
+  }
+}

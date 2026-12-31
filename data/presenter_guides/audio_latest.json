@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-31T07:35:04+08:00",
-  "date": "2026-12-30",
-  "audio_file": "assets/audio/daily_ai_presenter_2026-12-30.mp3",
+  "generated_at": "2027-01-01T07:39:01+08:00",
+  "date": "2026-12-31",
+  "audio_file": "assets/audio/daily_ai_presenter_2026-12-31.mp3",
   "audio_exists": true,
   "audio_generated_this_run": true,
   "enabled": true,
@@ -9,7 +9,7 @@
   "rate": "-8%",
   "volume": "+0%",
   "pitch": "-5Hz",
-  "duration_seconds": 133.824,
+  "duration_seconds": 174.912,
   "attempts": [
     {
       "voice": "zh-TW-HsiaoChenNeural",

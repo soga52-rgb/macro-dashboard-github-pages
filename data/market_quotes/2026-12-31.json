@@ -1,0 +1,520 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-31",
+  "source_snapshot": "history/2026-12-31.html",
+  "status": "complete",
+  "assets": [
+    {
+      "code": "WTI",
+      "name": "西德州原油（WTI）",
+      "value": 80.64,
+      "value_text": "80.64",
+      "unit": "USD/bbl",
+      "change": 3.21,
+      "change_text": "+3.21",
+      "change_pct": 4.145679969004253,
+      "quote_date": "2026-12-31",
+      "source": "Yahoo:CL=F",
+      "series": [
+        {
+          "date": "2026-12-17",
+          "value": 80.64,
+          "value_text": "80.64"
+        },
+        {
+          "date": "2026-12-18",
+          "value": 80.69,
+          "value_text": "80.69"
+        },
+        {
+          "date": "2026-12-21",
+          "value": 81.81,
+          "value_text": "81.81"
+        },
+        {
+          "date": "2026-12-22",
+          "value": 84.52,
+          "value_text": "84.52"
+        },
+        {
+          "date": "2026-12-23",
+          "value": 81.18,
+          "value_text": "81.18"
+        },
+        {
+          "date": "2026-12-24",
+          "value": 80.63,
+          "value_text": "80.63"
+        },
+        {
+          "date": "2026-12-28",
+          "value": 80.12,
+          "value_text": "80.12"
+        },
+        {
+          "date": "2026-12-29",
+          "value": 78.75,
+          "value_text": "78.75"
+        },
+        {
+          "date": "2026-12-30",
+          "value": 77.43,
+          "value_text": "77.43"
+        },
+        {
+          "date": "2026-12-31",
+          "value": 80.64,
+          "value_text": "80.64"
+        }
+      ]
+    },
+    {
+      "code": "Brent",
+      "name": "布蘭特原油（Brent）",
+      "value": 90.26,
+      "value_text": "90.26",
+      "unit": "USD/bbl",
+      "change": 4.82,
+      "change_text": "+4.82",
+      "change_pct": 5.641385767790271,
+      "quote_date": "2026-12-31",
+      "source": "Yahoo:BZ=F",
+      "series": [
+        {
+          "date": "2026-12-17",
+          "value": 87.46,
+          "value_text": "87.46"
+        },
+        {
+          "date": "2026-12-18",
+          "value": 87.8,
+          "value_text": "87.8"
+        },
+        {
+          "date": "2026-12-21",
+          "value": 88.73,
+          "value_text": "88.73"
+        },
+        {
+          "date": "2026-12-22",
+          "value": 91.52,
+          "value_text": "91.52"
+        },
+        {
+          "date": "2026-12-23",
+          "value": 88.3,
+          "value_text": "88.3"
+        },
+        {
+          "date": "2026-12-24",
+          "value": 87.94,
+          "value_text": "87.94"
+        },
+        {
+          "date": "2026-12-28",
+          "value": 88.07,
+          "value_text": "88.07"
+        },
+        {
+          "date": "2026-12-29",
+          "value": 86.92,
+          "value_text": "86.92"
+        },
+        {
+          "date": "2026-12-30",
+          "value": 85.44,
+          "value_text": "85.44"
+        },
+        {
+          "date": "2026-12-31",
+          "value": 90.26,
+          "value_text": "90.26"
+        }
+      ]
+    },
+    {
+      "code": "US10Y",
+      "name": "美國10年期公債殖利率（US10Y）",
+      "value": 5.2,
+      "value_text": "5.2",
+      "unit": "%",
+      "change": 0.144,
+      "change_text": "+0.144",
+      "change_pct": null,
+      "quote_date": "2026-12-31",
+      "source": "Yahoo:^TNX",
+      "series": [
+        {
+          "date": "2026-12-17",
+          "value": 4.971,
+          "value_text": "4.971"
+        },
+        {
+          "date": "2026-12-18",
+          "value": 4.979,
+          "value_text": "4.979"
+        },
+        {
+          "date": "2026-12-21",
+          "value": 5.01,
+          "value_text": "5.01"
+        },
+        {
+          "date": "2026-12-22",
+          "value": 5.011,
+          "value_text": "5.011"
+        },
+        {
+          "date": "2026-12-23",
+          "value": 5.028,
+          "value_text": "5.028"
+        },
+        {
+          "date": "2026-12-24",
+          "value": 5.028,
+          "value_text": "5.028"
+        },
+        {
+          "date": "2026-12-28",
+          "value": 5.036,
+          "value_text": "5.036"
+        },
+        {
+          "date": "2026-12-29",
+          "value": 5.064,
+          "value_text": "5.064"
+        },
+        {
+          "date": "2026-12-30",
+          "value": 5.056,
+          "value_text": "5.056"
+        },
+        {
+          "date": "2026-12-31",
+          "value": 5.2,
+          "value_text": "5.2"
+        }
+      ]
+    },
+    {
+      "code": "DXY",
+      "name": "美元指數（DXY）",
+      "value": 107.461,
+      "value_text": "107.461",
+      "unit": "",
+      "change": 0.512,
+      "change_text": "+0.512",
+      "change_pct": 0.4787328539771297,
+      "quote_date": "2026-12-31",
+      "source": "Yahoo:DX-Y.NYB",
+      "series": [
+        {
+          "date": "2026-12-18",
+          "value": 106.29,
+          "value_text": "106.29"
+        },
+        {
+          "date": "2026-12-20",
+          "value": 106.441,
+          "value_text": "106.441"
+        },
+        {
+          "date": "2026-12-21",
+          "value": 106.148,
+          "value_text": "106.148"
+        },
+        {
+          "date": "2026-12-22",
+          "value": 106.132,
+          "value_text": "106.132"
+        },
+        {
+          "date": "2026-12-23",
+          "value": 106.337,
+          "value_text": "106.337"
+        },
+        {
+          "date": "2026-12-24",
+          "value": 106.06,
+          "value_text": "106.06"
+        },
+        {
+          "date": "2026-12-28",
+          "value": 106.403,
+          "value_text": "106.403"
+        },
+        {
+          "date": "2026-12-29",
+          "value": 106.783,
+          "value_text": "106.783"
+        },
+        {
+          "date": "2026-12-30",
+          "value": 106.949,
+          "value_text": "106.949"
+        },
+        {
+          "date": "2026-12-31",
+          "value": 107.461,
+          "value_text": "107.461"
+        }
+      ]
+    },
+    {
+      "code": "Gold",
+      "name": "黃金（Gold）",
+      "value": 3588.9,
+      "value_text": "3,588.9",
+      "unit": "USD/oz",
+      "change": 51.9,
+      "change_text": "+51.9",
+      "change_pct": 1.4673452078032256,
+      "quote_date": "2026-12-31",
+      "source": "Yahoo:GC=F",
+      "series": [
+        {
+          "date": "2026-12-17",
+          "value": 3714.2,
+          "value_text": "3,714.2"
+        },
+        {
+          "date": "2026-12-18",
+          "value": 3677.9,
+          "value_text": "3,677.9"
+        },
+        {
+          "date": "2026-12-21",
+          "value": 3634.6,
+          "value_text": "3,634.6"
+        },
+        {
+          "date": "2026-12-22",
+          "value": 3615.8,
+          "value_text": "3,615.8"
+        },
+        {
+          "date": "2026-12-23",
+          "value": 3641.4,
+          "value_text": "3,641.4"
+        },
+        {
+          "date": "2026-12-24",
+          "value": 3651.5,
+          "value_text": "3,651.5"
+        },
+        {
+          "date": "2026-12-28",
+          "value": 3607,
+          "value_text": "3,607"
+        },
+        {
+          "date": "2026-12-29",
+          "value": 3556.2,
+          "value_text": "3,556.2"
+        },
+        {
+          "date": "2026-12-30",
+          "value": 3537,
+          "value_text": "3,537"
+        },
+        {
+          "date": "2026-12-31",
+          "value": 3588.9,
+          "value_text": "3,588.9"
+        }
+      ]
+    },
+    {
+      "code": "USD/JPY",
+      "name": "美元／日圓（USD/JPY）",
+      "value": 162.75,
+      "value_text": "162.75",
+      "unit": "JPY",
+      "change": 0.435,
+      "change_text": "+0.435",
+      "change_pct": 0.26799741243877784,
+      "quote_date": "2026-12-31",
+      "source": "Yahoo:JPY=X",
+      "series": [
+        {
+          "date": "2026-12-21",
+          "value": 161.58,
+          "value_text": "161.58"
+        },
+        {
+          "date": "2026-12-22",
+          "value": 161.624,
+          "value_text": "161.624"
+        },
+        {
+          "date": "2026-12-23",
+          "value": 161.747,
+          "value_text": "161.747"
+        },
+        {
+          "date": "2026-12-24",
+          "value": 161.809,
+          "value_text": "161.809"
+        },
+        {
+          "date": "2026-12-25",
+          "value": 161.8,
+          "value_text": "161.8"
+        },
+        {
+          "date": "2026-12-27",
+          "value": 161.842,
+          "value_text": "161.842"
+        },
+        {
+          "date": "2026-12-28",
+          "value": 162.686,
+          "value_text": "162.686"
+        },
+        {
+          "date": "2026-12-29",
+          "value": 162.701,
+          "value_text": "162.701"
+        },
+        {
+          "date": "2026-12-30",
+          "value": 162.315,
+          "value_text": "162.315"
+        },
+        {
+          "date": "2026-12-31",
+          "value": 162.75,
+          "value_text": "162.75"
+        }
+      ]
+    },
+    {
+      "code": "USD/TWD",
+      "name": "美元／台幣（USD/TWD）",
+      "value": 33.117,
+      "value_text": "33.117",
+      "unit": "TWD",
+      "change": 0.074,
+      "change_text": "+0.074",
+      "change_pct": 0.22395060981145196,
+      "quote_date": "2026-12-31",
+      "source": "Yahoo:USDTWD=X",
+      "series": [
+        {
+          "date": "2026-12-22",
+          "value": 33.087,
+          "value_text": "33.087"
+        },
+        {
+          "date": "2026-12-23",
+          "value": 33.044,
+          "value_text": "33.044"
+        },
+        {
+          "date": "2026-12-24",
+          "value": 32.987,
+          "value_text": "32.987"
+        },
+        {
+          "date": "2026-12-25",
+          "value": 32.983,
+          "value_text": "32.983"
+        },
+        {
+          "date": "2026-12-26",
+          "value": 32.983,
+          "value_text": "32.983"
+        },
+        {
+          "date": "2026-12-27",
+          "value": 33,
+          "value_text": "33"
+        },
+        {
+          "date": "2026-12-28",
+          "value": 33.06,
+          "value_text": "33.06"
+        },
+        {
+          "date": "2026-12-29",
+          "value": 32.992,
+          "value_text": "32.992"
+        },
+        {
+          "date": "2026-12-30",
+          "value": 33.043,
+          "value_text": "33.043"
+        },
+        {
+          "date": "2026-12-31",
+          "value": 33.117,
+          "value_text": "33.117"
+        }
+      ]
+    },
+    {
+      "code": "USD/KRW",
+      "name": "美元／韓元（USD/KRW）",
+      "value": 1331,
+      "value_text": "1,331",
+      "unit": "KRW",
+      "change": -4.04,
+      "change_text": "-4.04",
+      "change_pct": -0.30261265580057256,
+      "quote_date": "2026-12-31",
+      "source": "Yahoo:KRW=X",
+      "series": [
+        {
+          "date": "2026-12-22",
+          "value": 1336.77,
+          "value_text": "1,336.77"
+        },
+        {
+          "date": "2026-12-23",
+          "value": 1337.15,
+          "value_text": "1,337.15"
+        },
+        {
+          "date": "2026-12-24",
+          "value": 1333,
+          "value_text": "1,333"
+        },
+        {
+          "date": "2026-12-25",
+          "value": 1332.78,
+          "value_text": "1,332.78"
+        },
+        {
+          "date": "2026-12-26",
+          "value": 1332.78,
+          "value_text": "1,332.78"
+        },
+        {
+          "date": "2026-12-27",
+          "value": 1332.78,
+          "value_text": "1,332.78"
+        },
+        {
+          "date": "2026-12-28",
+          "value": 1338.71,
+          "value_text": "1,338.71"
+        },
+        {
+          "date": "2026-12-29",
+          "value": 1331.25,
+          "value_text": "1,331.25"
+        },
+        {
+          "date": "2026-12-30",
+          "value": 1335.04,
+          "value_text": "1,335.04"
+        },
+        {
+          "date": "2026-12-31",
+          "value": 1331,
+          "value_text": "1,331"
+        }
+      ]
+    }
+  ]
+}
