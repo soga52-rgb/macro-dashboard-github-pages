@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T07:39:27+08:00",
+  "generated_at": "2027-01-02T07:38:41+08:00",
   "date": "2026-12-31",
   "history_dates": [
     "2026-12-31",
@@ -11,28 +11,23 @@
     "2026-12-22"
   ],
   "source": "Apps Script dashboard_html_source",
-  "html_length": 1384423,
-  "index_html_length": 1396789,
+  "html_length": 1248425,
+  "index_html_length": 1260735,
   "ai_presenter": "daily_macro_podcast_v1_compact_ui_v7",
   "daily_audio": {
-    "generated_at": "2027-01-01T07:39:01+08:00",
+    "generated_at": "2027-01-02T07:38:41+08:00",
     "date": "2026-12-31",
     "audio_file": "assets/audio/daily_ai_presenter_2026-12-31.mp3",
     "audio_exists": true,
-    "audio_generated_this_run": true,
+    "audio_generated_this_run": false,
     "enabled": true,
     "voice": "zh-TW-HsiaoChenNeural",
     "rate": "-8%",
     "volume": "+0%",
     "pitch": "-5Hz",
     "duration_seconds": 174.912,
-    "attempts": [
-      {
-        "voice": "zh-TW-HsiaoChenNeural",
-        "status": "ok"
-      }
-    ],
-    "status": "ok"
+    "attempts": [],
+    "status": "skipped_existing"
   },
   "gemini_model": "gemini-3.5-flash"
 }
